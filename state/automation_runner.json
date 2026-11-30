@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T21:45:11+00:00",
+  "generated_at": "2026-11-30T03:26:03+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 46271925428,
+          "id": 46313892725,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-11-29T14:16:35Z",
-          "event": "schedule"
+          "created_at": "2026-11-29T21:45:13Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 46267139961,
+          "id": 46313899551,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-11-29T13:22:45Z",
+          "created_at": "2026-11-29T21:45:17Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 46309084349,
+          "id": 46343952721,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-11-29T20:54:00Z",
+          "created_at": "2026-11-30T02:56:41Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 46285739368,
+          "id": 46320451615,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-11-29T16:44:57Z",
+          "created_at": "2026-11-29T22:55:30Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmıştır. Aynı grupta yer alan shorts-free-render.yml iş akışının ise henüz hiç çalıştırılmadığı görülmektedir. Diğer tüm otomasyonlar sorunsuz görünmektedir."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısız (failure) olmuş, shorts-free-render.yml ise hiç çalıştırılmamıştır (never_run). Diğer tüm projelerdeki (finance, knowledge, system) otomasyonlar başarılı durumdadır. Bu nedenle yalnızca video_shorts_shopify_gumroad modülündeki bu iki otomasyon sağlıksız görünmektedir."
 }
