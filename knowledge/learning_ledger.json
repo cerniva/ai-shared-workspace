@@ -2682,6 +2682,28 @@
       "fallback_history": [
         "IMF SDMX API documentation is an alternative route; access may require beta portal account for some API explorer features."
       ]
+    },
+    {
+      "learning_id": "learn_b2612c146845b611",
+      "title": "World Bank Indicators API v2: annual US GDP series returns dated, paginated JSON",
+      "domain": "finance-us-macro-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "A live World Bank Indicators API v2 request for USA indicator NY.GDP.MKTP.KD.ZG returned JSON metadata lastupdated 2026-11-11, total 66 annual observations and latest displayed values: 2025 GDP growth 2.1613819562%, 2024 2.7931871536%, 2023 2.9343632244%. The endpoint defaults to 50 rows per page.",
+      "decision": "Use this series for historical annual cross-country context, not as a substitute for current BEA quarterly GDP. Store the API lastupdated vintage and retrieval timestamp separately; use pagination before claiming full-history coverage and check revisions before backtests.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_4d85064dc179b38d"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Compare World Bank annual values with BEA annual real GDP growth vintages for the same years; quantify revisions and confirm pagination across all 66 observations before historical backtests.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use BEA National Income and Product Accounts for current US quarterly GDP and retain World Bank series for international comparability."
+      ]
     }
   ],
   "schema_version": 1,
