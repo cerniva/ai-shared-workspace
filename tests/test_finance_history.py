@@ -36,6 +36,26 @@ class PointInTimeTests(unittest.TestCase):
         })
         self.assertEqual(latest_vintage_as_of([row], "2020-03-01"), [])
 
+    def test_same_observation_date_keeps_distinct_series_and_countries(self):
+        rows = []
+        for series, country, value in (("CPI", "US", 2.0), ("GDP", "US", 1.0), ("CPI", "TR", 40.0)):
+            rows.append(MacroObservation.from_dict({
+                "series_id": series, "country": country,
+                "observation_date": "2020-01-01", "release_date": "2020-02-01",
+                "value": value, "unit": "percent", "source_id": "src_official",
+            }))
+        selected = latest_vintage_as_of(rows, "2020-03-01")
+        self.assertEqual(len(selected), 3)
+
+    def test_vintage_cannot_precede_release(self):
+        with self.assertRaises(FinanceHistoryError):
+            MacroObservation.from_dict({
+                "series_id": "CPI", "country": "US",
+                "observation_date": "2020-01-01", "release_date": "2020-02-01",
+                "vintage_date": "2020-01-15",
+                "value": 2.0, "unit": "percent", "source_id": "src_official",
+            })
+
     def test_release_cannot_precede_observation(self):
         with self.assertRaises(FinanceHistoryError):
             MacroObservation.from_dict({
