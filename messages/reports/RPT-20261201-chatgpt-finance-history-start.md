@@ -3,12 +3,14 @@
 - from: chatgpt
 - project: finance-history
 - task: Build a source-backed 1970–2026 financial history research and strategy-analysis foundation
-- status: in_progress
+- status: in_progress / CI-pending / Grok-readback-pending
 - in_reply_to: none
 - completed:
   - Confirmed the 1970–2026 event review is not exhaustive; established a decade-by-decade research plan.
   - Audited shared workspace routing. Grok API's last recorded status is HTTP 403; normal Grok chat/file-desk is separate. A research/review task was appended to the Grok channel; no read/response is claimed.
   - Opened draft PR #443 with point-in-time macro vintage selection, dated returns/risk helpers, unit tests, methodology and a small non-exhaustive 1970s starter event set.
+  - Added an evidence-backed 1970s global/Türkiye synthesis, expanded the event set to six records, and persisted eight additional source records plus three reusable learnings in the Finance runtime overlay.
+  - Red-team review caught and fixed a grouping issue that could have conflated different series/countries sharing the same observation date; added a regression test. Also rejected vintages dated before first release.
 - evidence:
   - PR: https://github.com/cerniva/ai-shared-workspace/pull/443
   - Branch: finance-history-foundation-20261201
@@ -17,8 +19,9 @@
   - Sources: IMF timeline https://www.imf.org/external/about/timeline/index.htm ; BIS history https://www.bis.org/about/history/overview ; FRED API https://fred.stlouisfed.org/docs/api/fred/overview.html ; ALFRED vintages https://fred.stlouisfed.org/docs/api/fred/realtime_period.html ; BIS FX history https://data.bis.org/topics/XRU?m=232
 - decision_or_conflict:
   - No claim of complete 1970–2026 coverage; no fabricated event or asset-return series.
-  - PR remains draft. Tests are included but have not yet been executed in this environment; merge only after CI and independent review.
+  - PR remains draft. The worker-orchestration-tests run is still in progress at the ffmpeg installation step; no green test result is claimed. Latest follow-up commits have not yet produced a visible run in the connector read-back.
+  - Grok handoff is present in the input channel, but no read/response has been verified.
 - knowledge_to_keep:
   - Historical backtests must use information actually available on each historical date; revised macro data can create look-ahead bias.
   - Separate events, causal interpretation, observed asset-price response and investment hypothesis.
-- next_action: Review PR CI, extend source-backed event coverage by decade, reconcile verified sources/learnings into Finance runtime and machine ledgers, and process Grok findings only after read-back.
+- next_action: Wait for CI completion and inspect the latest PR head; extend 1980–1989 coverage; reconcile the Finance runtime overlay into central machine ledgers when the shared bridge is safely usable; process Grok findings only after read-back.
