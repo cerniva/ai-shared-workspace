@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "handoff_id": "CI-46738654589",
+      "task": "CI failure in 'worker-orchestration-tests' run 46738654589: jobs test[Unit and integration tests]; first error: no error line matched",
+      "source": "ci-bekci",
+      "ts": "2026-12-01T20:33:17+00:00"
+    }
+  ]
+}
