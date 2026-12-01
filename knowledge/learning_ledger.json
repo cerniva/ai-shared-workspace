@@ -2567,7 +2567,7 @@
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
     },
     {
-      "learning_id": "learn_7762f1b786ed0589",
+      "learning_id": "learn_dbd218521d7adb30",
       "title": "TÜİK Q3 2026 GDP: growth composition is materially weaker than headline",
       "domain": "finance-turkey-macro",
       "plan_tags": [
@@ -2579,7 +2579,7 @@
       "evidence_status": "verified",
       "provenance": "verified",
       "source_ids": [
-        "src_20261201_tuik_gdp"
+        "src_44eb54cb34d7ad52"
       ],
       "outcome": "pending",
       "supersedes": null,
@@ -2602,7 +2602,7 @@
       "evidence_status": "verified",
       "provenance": "verified",
       "source_ids": [
-        "src_20261201_eurostat_flash"
+        "src_5a8f7bd05828a732"
       ],
       "outcome": "pending",
       "supersedes": null,
@@ -2625,7 +2625,7 @@
       "evidence_status": "verified",
       "provenance": "verified",
       "source_ids": [
-        "src_20261201_treasury_api"
+        "src_9d005c399a03afe4"
       ],
       "outcome": "pending",
       "supersedes": null,
@@ -2648,7 +2648,7 @@
       "evidence_status": "verified",
       "provenance": "verified",
       "source_ids": [
-        "src_20261201_oecd_sdmx"
+        "src_6636d322b6dd9bd4"
       ],
       "outcome": "pending",
       "supersedes": null,
@@ -2673,7 +2673,7 @@
       "evidence_status": "verified",
       "provenance": "verified",
       "source_ids": [
-        "src_20261201_imf_datamapper"
+        "src_9e3da7f625c23a7e"
       ],
       "outcome": "pending",
       "supersedes": null,
