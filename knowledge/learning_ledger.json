@@ -2748,6 +2748,52 @@
       "fallback_history": [
         "If synchronized real-yield and dollar observations are unavailable, report the article's one-day explanation as secondary commentary only."
       ]
+    },
+    {
+      "learning_id": "learn_d9f57c1372500ca9",
+      "title": "BLS API v1 is keyless but tightly limited; v2 requires registration",
+      "domain": "finance-us-labor-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "BLS Public Data API documentation states that unregistered v1 allows 25 daily queries, 25 series per query and 10 years per request; registered v2 raises these to 500 daily queries, 50 series and 20 years, requires registration and annual renewal.",
+      "decision": "Use unregistered v1 for small free read-only labor/CPI requests and cache results; request v2 registration only if the larger query ceiling is materially needed. Do not describe v2 as anonymous or keyless.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_99e57263e59071dc"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Run a bounded v1 request for CES and CPI series without a key; record status, response metadata, latest observation date and remaining request allowance. If v1 is insufficient, request user-controlled BLS v2 registration rather than storing credentials in the public repo.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use BLS downloadable flat files or public release tables when API limits or request-body support are unavailable."
+      ]
+    },
+    {
+      "learning_id": "learn_38336d15cb697bdf",
+      "title": "ALFRED vintages prevent macro backtests from seeing later revisions",
+      "domain": "finance-data-vintages",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "FRED series/observations API supports realtime_start and realtime_end for point-in-time vintages, vintage_dates for selected historical release dates, and output_type 1-4 including initial-release-only observations; API key is required.",
+      "decision": "For historical macro strategy tests, reconstruct what was actually known on each decision date using ALFRED real-time parameters or initial-release output_type=4. Never backtest a strategy on today's revised macro series as if those values were known then.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_4ae564a6ee3e67fc"
+      ],
+      "outcome": "pending",
+      "next_measurement": "With an authorized FRED API key, retrieve initial-release and latest-vintage GDP/CPI observations for a fixed historical window; quantify revision impact on a simple signal and compare point-in-time versus revised-data backtests.",
+      "failure_history": [
+        "No API key used; only official documentation reviewed."
+      ],
+      "fallback_history": [
+        "Use ALFRED public downloads or BEA/BLS archived releases if API key access is unavailable; record exact release dates and do not label an unvintaged series point-in-time."
+      ]
     }
   ],
   "schema_version": 1,
