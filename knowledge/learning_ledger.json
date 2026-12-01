@@ -2567,7 +2567,7 @@
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
     },
     {
-      "learning_id": "learn_20261201_tuik_q3_gdp",
+      "learning_id": "learn_7762f1b786ed0589",
       "title": "TÜİK Q3 2026 GDP: growth composition is materially weaker than headline",
       "domain": "finance-turkey-macro",
       "plan_tags": [
@@ -2590,7 +2590,7 @@
       ]
     },
     {
-      "learning_id": "learn_20261201_eurostat_hicp",
+      "learning_id": "learn_1858d7093d382670",
       "title": "Eurostat November 2026 flash HICP: energy-led disinflation, core still above target",
       "domain": "finance-europe-inflation",
       "plan_tags": [
@@ -2613,7 +2613,7 @@
       ]
     },
     {
-      "learning_id": "learn_20261201_treasury_api",
+      "learning_id": "learn_6d7a8cc7cbced488",
       "title": "US Treasury Fiscal Data: API response separates record date from retrieval date",
       "domain": "finance-us-rates-debt",
       "plan_tags": [
@@ -2636,7 +2636,7 @@
       ]
     },
     {
-      "learning_id": "learn_20261201_oecd_sdmx",
+      "learning_id": "learn_bfb11d12b3d4d4bc",
       "title": "OECD SDMX: data and structure queries should be paired",
       "domain": "finance-data-engineering",
       "plan_tags": [
@@ -2661,7 +2661,7 @@
       ]
     },
     {
-      "learning_id": "learn_20261201_imf_datamapper",
+      "learning_id": "learn_3a31f2a7bc1a80e3",
       "title": "IMF DataMapper API v2 supports indicator and country metadata discovery",
       "domain": "finance-global-macro-api",
       "plan_tags": [
