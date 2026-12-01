@@ -2704,6 +2704,50 @@
       "fallback_history": [
         "Use BEA National Income and Product Accounts for current US quarterly GDP and retain World Bank series for international comparability."
       ]
+    },
+    {
+      "learning_id": "learn_99719916a38be156",
+      "title": "Record November Bitcoin ETF outflows are a demand signal, not a causal price model",
+      "domain": "finance-crypto-flows",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Block reported on 1 Dec 2026, citing SoSoValue data, that US spot Bitcoin ETFs recorded about $6.2 billion of net outflows in November 2026, a record since launch; IBIT accounted for about $5.24 billion. The article attributed pressure partly to macro headwinds and expected Fed tightening.",
+      "decision": "Treat ETF outflows as an institutional demand and positioning signal, not proof that flows caused the full BTC decline. Require daily fund-level flow reconciliation, price/volume context and stablecoin liquidity before describing a capitulation or reversal. Do not convert extreme-fear sentiment into an altseason score.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_2cdd0504d08b57bd"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Reconcile SoSoValue and Farside daily November flows after final updates; test whether 5/20-day cumulative flows add out-of-sample explanatory power for BTC returns after controlling for dollar, real yields and broad risk assets.",
+      "failure_history": [],
+      "fallback_history": [
+        "If fund-flow vendors disagree or the month-end file is incomplete, label the total provisional and do not infer institutional net demand from price alone."
+      ]
+    },
+    {
+      "learning_id": "learn_d631046a986db06a",
+      "title": "Gold's daily response to higher real yields and a stronger dollar needs multi-period validation",
+      "domain": "finance-gold-cross-asset",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Wall Street Journal reported that on 1 Dec 2026 front-month Comex gold settled at $3,600.40 per troy ounce, down 1.03%, amid rising US yields and a stronger dollar; the report cited higher real rates, hawkish Fed repricing, dollar strength and liquidity-driven selling.",
+      "decision": "Use real yields and the broad dollar as candidate gold drivers, but treat this single-session explanation as a hypothesis rather than a stable rule. Keep futures settlement separate from spot and Turkish gram-gold prices; do not infer a long-term buy signal from the reported UBS targets.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_223f00abbeeecd92"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Build a daily, timestamp-aligned 2015-2026 panel of gold futures/spot, US 10-year real yield and broad dollar; test rolling correlations and regime splits with lagged inputs, transaction costs and no look-ahead.",
+      "failure_history": [],
+      "fallback_history": [
+        "If synchronized real-yield and dollar observations are unavailable, report the article's one-day explanation as secondary commentary only."
+      ]
     }
   ],
   "schema_version": 1,
