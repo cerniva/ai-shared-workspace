@@ -48,7 +48,9 @@ class MacroObservation:
             raise FinanceHistoryError("release_date cannot precede observation_date")
         vintage = row.get("vintage_date")
         if vintage:
-            _parse_date(str(vintage), "vintage_date")
+            vintage_day = _parse_date(str(vintage), "vintage_date")
+            if vintage_day < release_date:
+                raise FinanceHistoryError("vintage_date cannot precede release_date")
         try:
             value = float(row["value"])
         except (TypeError, ValueError) as exc:
@@ -82,18 +84,19 @@ def latest_vintage_as_of(
     release_date is used. This prevents revised history leaking into old backtests.
     """
     as_of = _parse_date(cutoff, "cutoff")
-    selected: dict[str, MacroObservation] = {}
+    selected: dict[tuple[str, str, str], MacroObservation] = {}
     for item in observations:
         if series_id is not None and item.series_id != series_id:
             continue
         if item.known_at > as_of:
             continue
-        current = selected.get(item.observation_date)
+        key = (item.country, item.series_id, item.observation_date)
+        current = selected.get(key)
         if current is None or item.known_at > current.known_at:
-            selected[item.observation_date] = item
+            selected[key] = item
         elif current.known_at == item.known_at and item.value != current.value:
             raise FinanceHistoryError(
-                f"conflicting values for {item.series_id} on "
+                f"conflicting values for {item.series_id} in {item.country} on "
                 f"{item.observation_date} at {item.known_at}"
             )
     return [selected[key] for key in sorted(selected)]
