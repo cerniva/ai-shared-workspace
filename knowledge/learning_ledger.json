@@ -2565,6 +2565,123 @@
       ],
       "supersedes": "learn_c26dcb3fda0b6b0c",
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
+    },
+    {
+      "learning_id": "learn_20261201_tuik_q3_gdp",
+      "title": "TÜİK Q3 2026 GDP: growth composition is materially weaker than headline",
+      "domain": "finance-turkey-macro",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "TÜİK's first estimate published 1 Dec 2026 reports real GDP +3.0% y/y in Q3; household consumption +2.9%, gross fixed capital formation -1.0%, exports -0.6%, imports -4.9%, and labor compensation +35.3% nominal y/y. Sectoral agriculture +19.0%, information/communication +7.7%, industry +1.8%.",
+      "decision": "For Turkey macro assessment, do not equate the 3.0% headline with broad-based domestic capex strength. Track fixed investment, consumption, net exports and subsequent revisions separately. Do not infer real wage growth from nominal labor compensation.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261201_tuik_gdp"
+      ],
+      "outcome": "applied_to_research_only",
+      "supersedes": null,
+      "next_measurement": "Backtest whether the component mix and later GDP revisions improve one-quarter-ahead nowcast accuracy; use only vintages available on each historical release date; report MAE against a headline-only baseline.",
+      "failure_history": [],
+      "fallback_history": [
+        "If revised series/vintages are unavailable, do not claim a valid real-time backtest; retain as qualitative context."
+      ]
+    },
+    {
+      "learning_id": "learn_20261201_eurostat_hicp",
+      "title": "Eurostat November 2026 flash HICP: energy-led disinflation, core still above target",
+      "domain": "finance-europe-inflation",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "Eurostat's 1 Dec 2026 flash estimate puts euro-area annual HICP at 3.7% in November vs 4.0% October; energy 18.1% vs 21.0%, services 3.1% vs 3.3%, core excluding energy/food/alcohol/tobacco 2.4% vs 2.6%. Monthly all-items estimate -0.6%.",
+      "decision": "Separate headline energy relief from persistent core/service inflation. Treat the November reading as flash and do not mechanically infer ECB easing; monitor final HICP, wages, services and energy base effects.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261201_eurostat_flash"
+      ],
+      "outcome": "applied_to_research_only",
+      "supersedes": null,
+      "next_measurement": "Compare flash with final November HICP on 17 Dec 2026; quantify revisions and test whether energy/core split improves ECB meeting-direction forecasts without look-ahead.",
+      "failure_history": [],
+      "fallback_history": [
+        "If final data revise materially, retain both vintages and label the revision."
+      ]
+    },
+    {
+      "learning_id": "learn_20261201_treasury_api",
+      "title": "US Treasury Fiscal Data: API response separates record date from retrieval date",
+      "domain": "finance-us-rates-debt",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "A live Fiscal Data API query to avg_interest_rates sorted by descending record_date returned record_date 2026-10-31, Treasury Bills average interest rate 4.014%, plus JSON metadata types, labels, total-count 5041 and pagination links.",
+      "decision": "Store record_date as observation date and retrieval timestamp separately. This series is an average interest-rate dataset, not a same-day secondary-market Treasury yield; never use it as a proxy for current 2Y/10Y yield.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261201_treasury_api"
+      ],
+      "outcome": "applied_to_research_only",
+      "supersedes": null,
+      "next_measurement": "Fetch full time series and compare with Treasury daily par yield curve by instrument and date; validate publication lag, missing dates and revisions before consumer integration.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use Treasury daily par yield curve for market-yield analysis; retain average interest rates for debt-cost context only."
+      ]
+    },
+    {
+      "learning_id": "learn_20261201_oecd_sdmx",
+      "title": "OECD SDMX: data and structure queries should be paired",
+      "domain": "finance-data-engineering",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "OECD API docs updated 22 Oct 2026 describe free SDMX access subject to terms, CSV/JSON/XML responses, dimension structure queries and rate limiting.",
+      "decision": "Before ingesting an OECD series, resolve its dataflow and dimensions, store the exact series key and frequency/unit metadata, and use a bounded date range. Treat docs as verified but live access as unverified until a payload/schema test passes.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261201_oecd_sdmx"
+      ],
+      "outcome": "research_only",
+      "supersedes": null,
+      "next_measurement": "Run one real OECD API series query; record HTTP status, response media type, observation count, dimensions, last observation and request limits.",
+      "failure_history": [
+        "Direct API open through current web fetch layer was inaccessible."
+      ],
+      "fallback_history": [
+        "Use OECD Data Explorer download CSV if API endpoint remains inaccessible; label as file retrieval, not API integration."
+      ]
+    },
+    {
+      "learning_id": "learn_20261201_imf_datamapper",
+      "title": "IMF DataMapper API v2 supports indicator and country metadata discovery",
+      "domain": "finance-global-macro-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "IMF DataMapper documentation identifies v2 endpoints for indicators, countries, regions, analytical groups and time series filtered by periods.",
+      "decision": "Use metadata discovery before series requests; validate indicator IDs, country IDs and periods. Documentation alone is not evidence of live endpoint availability or current quota.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261201_imf_datamapper"
+      ],
+      "outcome": "research_only",
+      "supersedes": null,
+      "next_measurement": "Execute one metadata and one time-series request; record schema, status, observation coverage and revision behavior.",
+      "failure_history": [],
+      "fallback_history": [
+        "IMF SDMX API documentation is an alternative route; access may require beta portal account for some API explorer features."
+      ]
     }
   ],
   "schema_version": 1,
