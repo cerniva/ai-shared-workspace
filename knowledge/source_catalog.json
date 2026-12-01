@@ -1565,6 +1565,20 @@
       "provenance": "verified",
       "cost_quota": "FRED API requires a registered API key; key registration is separate from this research run. No paid plan or current request quota confirmed.",
       "reliability_limits": "Documentation only; no live API request because no authorized API key was used. ALFRED vintage dates are day-level; same-day release-time strategies need exact publication timestamps from the release calendar."
+    },
+    {
+      "source_id": "src_e53eb6d5a37225a8",
+      "source_name": "Open Yale Courses — ECON 252 Financial Markets, Lecture 1 transcript",
+      "canonical": "https://oyc.yale.edu/economics/econ-252-08/lecture-1",
+      "category": "finance-education-behavioral-risk",
+      "purpose": "Open transcript for foundational risk management, behavioral finance and the social context of financial markets.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": "2026-12-01T19:32:03+00:00",
+      "access_status": "verified-public",
+      "evidence_tier": "official",
+      "provenance": "verified",
+      "cost_quota": "Free public course video, audio and transcript.",
+      "reliability_limits": "Lecture 1 transcript was read; the video itself was not watched. This is foundational education, not empirical evidence that a particular portfolio strategy performs well."
     }
   ],
   "updated_at": "2026-11-28T11:54:06+00:00"
