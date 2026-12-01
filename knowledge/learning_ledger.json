@@ -2794,6 +2794,28 @@
       "fallback_history": [
         "Use ALFRED public downloads or BEA/BLS archived releases if API key access is unavailable; record exact release dates and do not label an unvintaged series point-in-time."
       ]
+    },
+    {
+      "learning_id": "learn_65dc43853af59db4",
+      "title": "Financial risk pooling spreads risk but does not eliminate systemic risk",
+      "domain": "finance-education-behavioral-risk",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Open Yale Courses transcript for Robert Shiller's ECON 252 Lecture 1 (2008), read on 1 Dec 2026, frames finance as a global technology that should be analyzed alongside psychology, sociology and politics; it introduces risk pooling and hedging as spreading risk across participants, not making aggregate risk disappear.",
+      "decision": "Include behavioral, political and institutional context in macro-financial scenarios. In portfolio and crisis analysis, distinguish diversification of idiosyncratic risk from correlated/systemic risk; never assume correlations remain low during stress.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_e53eb6d5a37225a8"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Compare rolling asset correlations in calm and stress regimes; measure whether a portfolio's apparent diversification benefit collapses during major drawdowns after realistic transaction costs.",
+      "failure_history": [],
+      "fallback_history": [
+        "If cross-asset history is incomplete, label stress-correlation evidence unavailable rather than assume risk pooling removes systemic exposure."
+      ]
     }
   ],
   "schema_version": 1,
