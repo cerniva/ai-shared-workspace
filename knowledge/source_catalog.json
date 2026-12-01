@@ -1509,6 +1509,34 @@
       "provenance": "verified",
       "cost_quota": "Free public Indicators API v2; no API key used. A fixed request quota was not established in this check.",
       "reliability_limits": "Live JSON payload verified; metadata lastupdated 2026-11-11, 66 annual observations, default page size 50. Annual historical series can be revised and lags current quarterly GDP; preserve retrieval timestamp and compare against BEA for US current-quarter analysis."
+    },
+    {
+      "source_id": "src_2cdd0504d08b57bd",
+      "source_name": "The Block — November 2026 US spot Bitcoin ETF outflows",
+      "canonical": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-447656",
+      "category": "finance-crypto-flows",
+      "purpose": "Secondary reporting of monthly US spot Bitcoin ETF flows and macro risk-sentiment context, citing SoSoValue.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": "2026-12-01T19:32:03+00:00",
+      "access_status": "verified-public",
+      "evidence_tier": "secondary",
+      "provenance": "verified",
+      "cost_quota": "Public article; no API or account used for the accessible article text.",
+      "reliability_limits": "Secondary report citing SoSoValue; ETF flows are demand/positioning evidence, not proof of price causality. Reconcile with primary daily flow tables and final month-end data."
+    },
+    {
+      "source_id": "src_223f00abbeeecd92",
+      "source_name": "Wall Street Journal — Gold settles lower as yields and dollar rise",
+      "canonical": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
+      "category": "finance-gold-cross-asset",
+      "purpose": "Dated gold futures settlement and reported cross-asset drivers for monitoring real-rate and dollar sensitivity.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": "2026-12-01T19:32:03+00:00",
+      "access_status": "verified-public",
+      "evidence_tier": "secondary",
+      "provenance": "verified",
+      "cost_quota": "Accessible public article excerpt; no market-data API used.",
+      "reliability_limits": "Single-session market report, not a stable correlation estimate. Gold futures settlement is not spot gold or Turkish retail gram-gold pricing; verify with exchange/market data before portfolio use."
     }
   ],
   "updated_at": "2026-11-28T11:54:06+00:00"
