@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "handoff_id": "CI-46716537405",
+      "task": "CI failure in 'worker-orchestration-tests' run 46716537405: jobs test[Unit and integration tests/Knowledge integrity and race tests]; first error: test_real_repo_promotions_apply_and_are_idempotent (tests.test_knowledge_integrity.IntegrityTests.test_real_repo_promotions_apply_and_are_idempotent)",
+      "source": "ci-bekci",
+      "ts": "2026-12-01T18:36:59+00:00"
+    }
+  ]
+}
