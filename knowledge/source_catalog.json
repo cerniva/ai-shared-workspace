@@ -1495,6 +1495,20 @@
       "provenance": "verified",
       "cost_quota": "Public documentation; API access conditions and current limits not confirmed.",
       "reliability_limits": "Documentation only in this run; no live series response or history validation."
+    },
+    {
+      "source_id": "src_4d85064dc179b38d",
+      "source_name": "World Bank Indicators API v2 — US GDP growth annual series",
+      "canonical": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+      "category": "finance-us-macro-api",
+      "purpose": "Retrieve annual real GDP growth time series for cross-country historical context and macro data pipeline validation.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": "2026-12-01T19:32:03+00:00",
+      "access_status": "verified-public",
+      "evidence_tier": "official",
+      "provenance": "verified",
+      "cost_quota": "Free public Indicators API v2; no API key used. A fixed request quota was not established in this check.",
+      "reliability_limits": "Live JSON payload verified; metadata lastupdated 2026-11-11, 66 annual observations, default page size 50. Annual historical series can be revised and lags current quarterly GDP; preserve retrieval timestamp and compare against BEA for US current-quarter analysis."
     }
   ],
   "updated_at": "2026-11-28T11:54:06+00:00"
