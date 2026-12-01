@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "handoff_id": "CI-46716419601",
+      "task": "CI failure in 'knowledge-lint' run 46716419601: jobs test[Knowledge / lessons integrity + lesson-learner tests]; first error: test_real_repo_promotions_apply_and_are_idempotent (tests.test_knowledge_integrity.IntegrityTests.test_real_repo_promotions_apply_and_are_idempotent)",
+      "source": "ci-bekci",
+      "ts": "2026-12-01T18:39:29+00:00"
+    }
+  ]
+}
