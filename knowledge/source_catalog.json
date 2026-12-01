@@ -1537,6 +1537,34 @@
       "provenance": "verified",
       "cost_quota": "Accessible public article excerpt; no market-data API used.",
       "reliability_limits": "Single-session market report, not a stable correlation estimate. Gold futures settlement is not spot gold or Turkish retail gram-gold pricing; verify with exchange/market data before portfolio use."
+    },
+    {
+      "source_id": "src_99e57263e59071dc",
+      "source_name": "BLS Public Data API v1/v2 FAQ and rate limits",
+      "canonical": "https://www.bls.gov/developers/api_faqs.htm",
+      "category": "finance-us-labor-api",
+      "purpose": "Official labor, CPI and producer-price series API access, version limits and registration requirements.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": null,
+      "access_status": "verified-public",
+      "evidence_tier": "official",
+      "provenance": "verified",
+      "cost_quota": "Public API free. Unregistered v1: 25 queries/day, 25 series/query, 10 years/request. Registered v2: 500 queries/day, 50 series/query, 20 years/request; registration and annual renewal required.",
+      "reliability_limits": "Documentation only in this run; no BLS API payload queried. V2 key not available in this run. Limits may be changed by BLS; use request metadata and release calendar."
+    },
+    {
+      "source_id": "src_4ae564a6ee3e67fc",
+      "source_name": "FRED API — series observations and ALFRED vintage parameters",
+      "canonical": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
+      "category": "finance-data-vintages",
+      "purpose": "Point-in-time macroeconomic observations, vintage-date history and initial-release-only data for leakage-resistant backtests.",
+      "discovered_at": "2026-12-01T19:32:03+00:00",
+      "last_successful_use": null,
+      "access_status": "verified-public",
+      "evidence_tier": "official",
+      "provenance": "verified",
+      "cost_quota": "FRED API requires a registered API key; key registration is separate from this research run. No paid plan or current request quota confirmed.",
+      "reliability_limits": "Documentation only; no live API request because no authorized API key was used. ALFRED vintage dates are day-level; same-day release-time strategies need exact publication timestamps from the release calendar."
     }
   ],
   "updated_at": "2026-11-28T11:54:06+00:00"
