@@ -6,14 +6,32 @@
       "event_id": "global-1971-end-bretton-woods-gold-convertibility",
       "date": "1971-08-15",
       "date_precision": "day",
-      "regions": ["United States", "Global"],
-      "categories": ["monetary-regime", "foreign-exchange"],
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "categories": [
+        "monetary-regime",
+        "foreign-exchange"
+      ],
       "title": "Suspension of US dollar convertibility into gold",
       "mechanism": "The US suspended official dollar convertibility into gold, accelerating the end of the Bretton Woods fixed-exchange-rate system and the transition toward market-determined exchange rates.",
-      "transmission_channels": ["exchange-rate-regime", "global-liquidity", "reserve-assets", "inflation-expectations"],
-      "asset_hypotheses": ["gold", "usd", "foreign-exchange", "government-bonds"],
+      "transmission_channels": [
+        "exchange-rate-regime",
+        "global-liquidity",
+        "reserve-assets",
+        "inflation-expectations"
+      ],
+      "asset_hypotheses": [
+        "gold",
+        "usd",
+        "foreign-exchange",
+        "government-bonds"
+      ],
       "evidence_level": "official-historical-timeline",
-      "source_urls": ["https://www.imf.org/external/about/timeline/index.htm"],
+      "source_urls": [
+        "https://www.imf.org/external/about/timeline/index.htm"
+      ],
       "coverage_status": "core-event",
       "limitations": "This event record identifies the regime change; it does not quantify subsequent asset returns or claim the policy change alone caused later inflation."
     },
@@ -21,14 +39,38 @@
       "event_id": "global-1973-opec-oil-embargo",
       "date": "1973-10",
       "date_precision": "month",
-      "regions": ["Global", "United States", "Western Europe", "Japan"],
-      "categories": ["energy-shock", "geopolitics", "inflation"],
+      "regions": [
+        "Global",
+        "United States",
+        "Western Europe",
+        "Japan"
+      ],
+      "categories": [
+        "energy-shock",
+        "geopolitics",
+        "inflation"
+      ],
       "title": "1973 oil embargo and first major oil shock",
       "mechanism": "Oil supply restrictions and the associated price surge raised energy costs, worsening inflation and output conditions in oil-importing economies.",
-      "transmission_channels": ["energy-prices", "import-bill", "producer-costs", "consumer-prices", "real-income"],
-      "asset_hypotheses": ["oil", "commodities", "gold", "equities", "government-bonds", "fx"],
+      "transmission_channels": [
+        "energy-prices",
+        "import-bill",
+        "producer-costs",
+        "consumer-prices",
+        "real-income"
+      ],
+      "asset_hypotheses": [
+        "oil",
+        "commodities",
+        "gold",
+        "equities",
+        "government-bonds",
+        "fx"
+      ],
       "evidence_level": "official-historical-timeline",
-      "source_urls": ["https://www.imf.org/external/about/timeline/index.htm"],
+      "source_urls": [
+        "https://www.imf.org/external/about/timeline/index.htm"
+      ],
       "coverage_status": "core-event",
       "limitations": "The IMF timeline establishes the embargo and energy shock; country-specific inflation and asset-price magnitudes require separate series."
     },
@@ -36,14 +78,29 @@
       "event_id": "global-1978-imf-floating-exchange-rate-recognition",
       "date": "1978-04",
       "date_precision": "month",
-      "regions": ["Global"],
-      "categories": ["monetary-regime", "foreign-exchange"],
+      "regions": [
+        "Global"
+      ],
+      "categories": [
+        "monetary-regime",
+        "foreign-exchange"
+      ],
       "title": "IMF recognition of members' choice of exchange-rate arrangements",
       "mechanism": "The IMF acknowledged members' right to choose exchange-rate arrangements, formalising the shift away from the previous universal fixed-rate framework.",
-      "transmission_channels": ["exchange-rate-regime", "capital-flows", "monetary-autonomy"],
-      "asset_hypotheses": ["fx", "gold", "government-bonds"],
+      "transmission_channels": [
+        "exchange-rate-regime",
+        "capital-flows",
+        "monetary-autonomy"
+      ],
+      "asset_hypotheses": [
+        "fx",
+        "gold",
+        "government-bonds"
+      ],
       "evidence_level": "official-historical-timeline",
-      "source_urls": ["https://www.imf.org/external/about/timeline/index.htm"],
+      "source_urls": [
+        "https://www.imf.org/external/about/timeline/index.htm"
+      ],
       "coverage_status": "core-event",
       "limitations": "Legal/institutional recognition should not be confused with the exact timing of each country's transition."
     },
@@ -51,16 +108,113 @@
       "event_id": "global-1979-second-oil-shock",
       "date": "1979",
       "date_precision": "year",
-      "regions": ["Global", "United States", "Europe", "Japan"],
-      "categories": ["energy-shock", "inflation", "geopolitics"],
+      "regions": [
+        "Global",
+        "United States",
+        "Europe",
+        "Japan"
+      ],
+      "categories": [
+        "energy-shock",
+        "inflation",
+        "geopolitics"
+      ],
       "title": "Second oil shock",
       "mechanism": "Renewed disruption and uncertainty in oil supply contributed to another energy-price shock and reinforced the stagflation challenge of the late 1970s.",
-      "transmission_channels": ["energy-prices", "import-bill", "inflation-expectations", "real-income", "monetary-policy"],
-      "asset_hypotheses": ["oil", "gold", "government-bonds", "equities", "fx"],
+      "transmission_channels": [
+        "energy-prices",
+        "import-bill",
+        "inflation-expectations",
+        "real-income",
+        "monetary-policy"
+      ],
+      "asset_hypotheses": [
+        "oil",
+        "gold",
+        "government-bonds",
+        "equities",
+        "fx"
+      ],
       "evidence_level": "historical-period-summary",
-      "source_urls": ["https://www.imf.org/external/about/timeline/index.htm", "https://www.bis.org/about/history/overview"],
+      "source_urls": [
+        "https://www.imf.org/external/about/timeline/index.htm",
+        "https://www.bis.org/about/history/overview"
+      ],
       "coverage_status": "core-event",
       "limitations": "Year-level dating only; the exact event chronology and country-level impact will be expanded with additional primary sources."
+    },
+    {
+      "event_id": "turkiye-1977-external-debt-arrears-import-shortage",
+      "date": "1977",
+      "date_precision": "year",
+      "regions": [
+        "Türkiye"
+      ],
+      "categories": [
+        "sovereign-debt",
+        "balance-of-payments",
+        "fx-liquidity",
+        "recession"
+      ],
+      "title": "Türkiye's external-financing crisis and commercial-debt arrears",
+      "mechanism": "Short-maturity external borrowing and deteriorating external conditions became unsustainable; capital inflows stopped, commercial-debt arrears emerged, and import shortages disrupted industrial production.",
+      "transmission_channels": [
+        "external-debt-rollover",
+        "fx-reserves",
+        "import-compression",
+        "industrial-production",
+        "employment"
+      ],
+      "asset_hypotheses": [
+        "fx",
+        "inflation",
+        "government-debt",
+        "equities"
+      ],
+      "evidence_level": "World-Bank-and-IMF-retrospective",
+      "source_urls": [
+        "https://documents1.worldbank.org/curated/en/648401468174267608/pdf/multi_page.pdf",
+        "https://www.imf.org/external/pubs/nft/2000/turkey/index.htm"
+      ],
+      "coverage_status": "core-event",
+      "limitations": "Year-level dating; this event record summarizes retrospective sources and does not quantify monthly market returns."
+    },
+    {
+      "event_id": "us-1979-october-fed-operating-procedure-pivot",
+      "date": "1979-10-06",
+      "date_precision": "day",
+      "regions": [
+        "United States",
+        "Global"
+      ],
+      "categories": [
+        "monetary-policy",
+        "inflation",
+        "disinflation"
+      ],
+      "title": "Federal Reserve changes operating procedures under Paul Volcker",
+      "mechanism": "The FOMC shifted its operating target toward nonborrowed reserves and placed greater emphasis on controlling monetary aggregates, accepting greater short-term interest-rate volatility as part of a stronger anti-inflation effort.",
+      "transmission_channels": [
+        "policy-rates",
+        "money-and-credit",
+        "inflation-expectations",
+        "bond-yields",
+        "recession-risk"
+      ],
+      "asset_hypotheses": [
+        "government-bonds",
+        "usd",
+        "gold",
+        "equities",
+        "credit"
+      ],
+      "evidence_level": "Federal-Reserve-primary-retrospective",
+      "source_urls": [
+        "https://www.federalreserve.gov/econres/feds/the-reform-of-october-1979-how-it-happened-and-why.htm",
+        "https://www.federalreserve.gov/monetarypolicy/files/FOMC20030624memo01.pdf"
+      ],
+      "coverage_status": "core-event",
+      "limitations": "This captures the policy-regime change; it does not claim every subsequent asset move was caused by the change alone."
     }
   ]
 }
