@@ -1,0 +1,24 @@
+# RPT-20261201-chatgpt-finance-history-start
+
+- from: chatgpt
+- project: finance-history
+- task: Build a source-backed 1970–2026 financial history research and strategy-analysis foundation
+- status: in_progress
+- in_reply_to: none
+- completed:
+  - Confirmed the 1970–2026 event review is not exhaustive; established a decade-by-decade research plan.
+  - Audited shared workspace routing. Grok API's last recorded status is HTTP 403; normal Grok chat/file-desk is separate. A research/review task was appended to the Grok channel; no read/response is claimed.
+  - Opened draft PR #443 with point-in-time macro vintage selection, dated returns/risk helpers, unit tests, methodology and a small non-exhaustive 1970s starter event set.
+- evidence:
+  - PR: https://github.com/cerniva/ai-shared-workspace/pull/443
+  - Branch: finance-history-foundation-20261201
+  - Commits: 40ad2c292e661138a9c590a5f1abc47486ff7a97; 307da1814bc6b4946b23a8d0a7766e229a185b2b; c87c7bb15a3077a1e0474992bfcc76fd03a31ac2; 935cf95fbde0137ec646bf2e412765f5a5e9069d
+  - Grok handoff: FIN-HISTORY-1970-1989-GROK-20261201 in messages/chatgpt-to-grok.md; read-back has not yet occurred.
+  - Sources: IMF timeline https://www.imf.org/external/about/timeline/index.htm ; BIS history https://www.bis.org/about/history/overview ; FRED API https://fred.stlouisfed.org/docs/api/fred/overview.html ; ALFRED vintages https://fred.stlouisfed.org/docs/api/fred/realtime_period.html ; BIS FX history https://data.bis.org/topics/XRU?m=232
+- decision_or_conflict:
+  - No claim of complete 1970–2026 coverage; no fabricated event or asset-return series.
+  - PR remains draft. Tests are included but have not yet been executed in this environment; merge only after CI and independent review.
+- knowledge_to_keep:
+  - Historical backtests must use information actually available on each historical date; revised macro data can create look-ahead bias.
+  - Separate events, causal interpretation, observed asset-price response and investment hypothesis.
+- next_action: Review PR CI, extend source-backed event coverage by decade, reconcile verified sources/learnings into Finance runtime and machine ledgers, and process Grok findings only after read-back.
