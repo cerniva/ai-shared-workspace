@@ -2581,7 +2581,7 @@
       "source_ids": [
         "src_20261201_tuik_gdp"
       ],
-      "outcome": "applied_to_research_only",
+      "outcome": "pending",
       "supersedes": null,
       "next_measurement": "Backtest whether the component mix and later GDP revisions improve one-quarter-ahead nowcast accuracy; use only vintages available on each historical release date; report MAE against a headline-only baseline.",
       "failure_history": [],
@@ -2604,7 +2604,7 @@
       "source_ids": [
         "src_20261201_eurostat_flash"
       ],
-      "outcome": "applied_to_research_only",
+      "outcome": "pending",
       "supersedes": null,
       "next_measurement": "Compare flash with final November HICP on 17 Dec 2026; quantify revisions and test whether energy/core split improves ECB meeting-direction forecasts without look-ahead.",
       "failure_history": [],
@@ -2627,7 +2627,7 @@
       "source_ids": [
         "src_20261201_treasury_api"
       ],
-      "outcome": "applied_to_research_only",
+      "outcome": "pending",
       "supersedes": null,
       "next_measurement": "Fetch full time series and compare with Treasury daily par yield curve by instrument and date; validate publication lag, missing dates and revisions before consumer integration.",
       "failure_history": [],
@@ -2650,7 +2650,7 @@
       "source_ids": [
         "src_20261201_oecd_sdmx"
       ],
-      "outcome": "research_only",
+      "outcome": "pending",
       "supersedes": null,
       "next_measurement": "Run one real OECD API series query; record HTTP status, response media type, observation count, dimensions, last observation and request limits.",
       "failure_history": [
@@ -2675,7 +2675,7 @@
       "source_ids": [
         "src_20261201_imf_datamapper"
       ],
-      "outcome": "research_only",
+      "outcome": "pending",
       "supersedes": null,
       "next_measurement": "Execute one metadata and one time-series request; record schema, status, observation coverage and revision behavior.",
       "failure_history": [],
