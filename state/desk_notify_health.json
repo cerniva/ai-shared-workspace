@@ -1171,7 +1171,7 @@
   "new_event_keys": [],
   "delivery_path": "state/message_delivery.json",
   "read_path": "state/inbox_read.json",
-  "checked_at": "2026-12-01T08:14:44+03:00",
+  "checked_at": "2026-12-01T23:31:00+03:00",
   "historical_counts": {
     "pending": 0,
     "seen": 178,
@@ -1179,6 +1179,6 @@
     "delayed": 305
   },
   "counts_scope": "active message/report source IDs only; historical_counts preserves full ledger totals",
-  "active_source_id_count": 836,
+  "active_source_id_count": 837,
   "normalized_by": "scripts/desk_health_normalize.py"
 }
