@@ -1427,7 +1427,7 @@
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
     },
     {
-      "source_id": "src_fin_eurostat_nov2026_flash_inflation",
+      "source_id": "src_1ae58fdb1bc81614",
       "source_name": "Eurostat — Euro area annual inflation flash estimate, November 2026",
       "canonical": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
       "category": "finance-europe-inflation",
@@ -1441,7 +1441,7 @@
       "reliability_limits": "November 2026 figures are flash estimates; full HICP data scheduled 17 December 2026. Do not treat estimated figures as final or mix EA21 from Jan 2026 with older EA20 series without noting composition."
     },
     {
-      "source_id": "src_fin_bls_jolts_oct2026_release",
+      "source_id": "src_ecc7b72cf3186df1",
       "source_name": "U.S. BLS — JOLTS October 2026 release",
       "canonical": "https://www.bls.gov/news.release/jolts.htm",
       "category": "finance-us-labor",
@@ -1455,7 +1455,7 @@
       "reliability_limits": "JOLTS estimates are subject to revisions; job openings are positions open on the last business day, not unique unemployed persons. Market interpretation requires payrolls, claims and wage data."
     },
     {
-      "source_id": "src_fin_tuik_q3_2026_gdp_release",
+      "source_id": "src_44eb54cb34d7ad52",
       "source_name": "TÜİK — Quarterly GDP Q3 2026",
       "canonical": "https://veriportali.tuik.gov.tr/tr/press/58214",
       "category": "finance-turkey-gdp",
@@ -1469,7 +1469,7 @@
       "reliability_limits": "First estimate; chained-volume real growth must be separated from current-price nominal TL/USD totals; revisions may follow."
     },
     {
-      "source_id": "src_fin_tuik_oct2026_labor_release",
+      "source_id": "src_c4071aad0f6f5dde",
       "source_name": "TÜİK — Labour Force Statistics October 2026",
       "canonical": "https://veriportali.tuik.gov.tr/tr/press/57989",
       "category": "finance-turkey-labor",
@@ -1483,7 +1483,7 @@
       "reliability_limits": "Seasonally adjusted series are revised; headline unemployment omits time-related underemployment and potential labour force, so monitor labour underutilization too."
     },
     {
-      "source_id": "src_fin_tuik_oct2026_cpi_release_calendar",
+      "source_id": "src_5dfa5853987188f6",
       "source_name": "TÜİK — October 2026 CPI release and next release date",
       "canonical": "https://veriportali.tuik.gov.tr/tr/press/58291/metadata",
       "category": "finance-turkey-inflation",
@@ -1497,7 +1497,7 @@
       "reliability_limits": "October reference period only; next-release schedule can change and must be rechecked on publication day."
     },
     {
-      "source_id": "src_fin_bls_dec2026_release_calendar",
+      "source_id": "src_d2f821bbf4622b4b",
       "source_name": "U.S. BLS — December 2026 release calendar",
       "canonical": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "category": "finance-us-macro-calendar",
