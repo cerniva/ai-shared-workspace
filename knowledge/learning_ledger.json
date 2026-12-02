@@ -2653,6 +2653,29 @@
         "src_20261202_treasury_avg_rates_api"
       ],
       "supersedes": null
+    },
+    {
+      "learning_id": "learn_20261202_turkey_gdp_composition",
+      "title": "Türkiye Q3 2026 growth: headline resilience masks weak investment and exports",
+      "claim": "TÜİK's 1 Dec 2026 first estimate reports real GDP +3.0% year over year and +0.6% quarter over quarter seasonally/calendar adjusted. Household consumption rose 2.9%, gross fixed capital formation fell 1.0%, exports fell 0.6%, imports fell 4.9%; finance and insurance activity fell 2.3%.",
+      "decision": "Finance consumer: keep Türkiye growth assessment resilient but downgrade the quality/breadth signal: household demand remains positive, while investment and export volumes are weak. Do not read nominal GDP +32.8% as real growth; use chain-linked volume series. Watch Q4 investment and export revisions before raising the medium-term growth baseline.",
+      "domain": "finance-macro-growth",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [
+        "This is the first estimate and may be revised; next quarterly GDP bulletin is scheduled for 1 Mar 2027."
+      ],
+      "learned_at": "2026-12-02T10:32:00+03:00",
+      "next_measurement": "Compare Q4 2026 chained-volume GDP, investment and export components when released; record revisions to Q3.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261202_tuik_gdp_q3"
+      ],
+      "supersedes": null
     }
   ],
   "schema_version": 1,
