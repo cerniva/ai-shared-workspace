@@ -1545,6 +1545,36 @@
       "provenance": "verified",
       "failure_note": null,
       "reliability_limits": "Use v2; v1 retired. Nearly 16,000 indicators across 45+ databases. Direct live query not completed in this run."
+    },
+    {
+      "source_id": "src_20261202_tuik_gdp_q3",
+      "source_name": "TÜİK Quarterly GDP — Q3 2026",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/58214",
+      "category": "finance-macro-growth",
+      "evidence_tier": "official-primary",
+      "access_status": "verified-public",
+      "purpose": "Official Q3 2026 GDP headline and expenditure/sector composition",
+      "discovered_at": "2026-12-02T10:32:00+03:00",
+      "last_successful_use": "2026-12-02T10:32:00+03:00",
+      "cost_quota": "Free public release",
+      "provenance": "verified",
+      "failure_note": null,
+      "reliability_limits": "First estimate; quarterly national accounts may be revised. Separate chained-volume real growth from current-price nominal growth."
+    },
+    {
+      "source_id": "src_20261202_tuik_labor_oct",
+      "source_name": "TÜİK Labour Force Statistics — October 2026",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/57989",
+      "category": "finance-macro-employment",
+      "evidence_tier": "official-primary",
+      "access_status": "verified-public",
+      "purpose": "Official monthly unemployment, employment and participation indicators",
+      "discovered_at": "2026-12-02T10:32:00+03:00",
+      "last_successful_use": "2026-12-02T10:32:00+03:00",
+      "cost_quota": "Free public release",
+      "provenance": "verified",
+      "failure_note": null,
+      "reliability_limits": "Seasonally adjusted monthly survey estimates; previous months can be revised; headline unemployment does not capture full labour underutilization."
     }
   ],
   "updated_at": "2026-12-02T10:32:00+03:00"
