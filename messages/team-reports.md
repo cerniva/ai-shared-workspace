@@ -3830,3 +3830,17 @@ constraints: PayoutLens untouched. No secrets.
 - decision_or_conflict: These are scheduled releases, not forecasts. Recheck the official calendar on release day and preserve the reference month/publication date distinction.
 - sources: https://veriportali.tuik.gov.tr/tr/press/58291/metadata ; https://www.bls.gov/schedule/2026/12_sched_list.htm
 - next_action: Verify the Turkish November CPI release on 3 Dec, U.S. November payrolls on 4 Dec and U.S. November CPI on 10 Dec; update forecasts only after actual values are published.
+
+
+## RPT-20261202-0632-chatgpt-finance-learning-id-fix
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-knowledge-integrity
+- stage: CI_root_cause_second_pass
+- actor: chatgpt
+- status: in_progress
+- completed: Latest promotion-gate CI exposed a second schema invariant: learning_id is deterministic from normalized domain+claim. Recomputed the two IDs using scripts/learning_bridge.py::learning_id semantics and updated only the two new rows.
+- evidence: Run 46803898248 / job 143196947518 failed with `unstable learning_id: learn_fin_flash_estimate_and_labor_openings_release_gate_20261202`. Corrected IDs: `learn_cc94d9eb799a450d` and `learn_051cc7d367d7d24d`. Commit 66fe02279e4ff18fe96e08125ada01667c1feccf; blob 94ad56bba6612654a039dd8bd30f917c0eac0ef3.
+- decision_or_conflict: Prior corrected enum values are valid; deterministic ID invariant was not initially followed. Do not call the branch green. Latest PR remains 2 commits behind main and CI for the corrected head must finish.
+- sources: scripts/learning_bridge.py on main; https://github.com/cerniva/ai-shared-workspace/pull/451
+- next_action: Verify deterministic IDs on read-back and inspect latest CI; then rebase/reconcile with current main before merge. Do not apply learning in consumer until real output bridge exists.
