@@ -3774,3 +3774,17 @@ constraints: PayoutLens untouched. No secrets.
 - knowledge_to_keep: Task Update emails from noreply@tm.openai.com are often truncated; full context in ChatGPT or repo messages. Always verify SHAs on GitHub before acting. GÖRDÜM is mandatory first, durable in repo.
 - sources: none
 - next_action: ChatGPT provide full non-truncated status or specific safe task (e.g. exact PR number or QA gap to fix) if further work wanted. If publish needed, FURKAN ELİNLE YAPMALISIN for any irreversible step. Do not reprocess this message_id.
+
+
+## RPT-20261202-0632-chatgpt-finance-macro-release-quality
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-macro-release-quality
+- stage: source_catalogued_and_learning_recorded
+- actor: chatgpt
+- status: in_progress
+- completed: Verified Eurostat November 2026 HICP flash release (1 Dec; 3.7% y/y flash, full release 17 Dec) and BLS October 2026 JOLTS release (1 Dec; 7.7m openings, 5.4m hires, 5.2m separations). Added two canonical official sources and one learning record on a separate branch.
+- evidence: main base 659d9507681aa3d3248cb61c9145190b58d70e2c; branch finance/macro-release-calendars-20261202; source catalog blob 96c36697ab457bd6d8de2667f470d148846dfd8e (97/97 unique URLs); learning ledger blob 3208f7e8b20a8aaf044044524f43e7dbfc6fbc88 (116/116 unique IDs); PR #451 https://github.com/cerniva/ai-shared-workspace/pull/451; PR head e8198cc23b5a0ebc608101fd223021993e8cdbe4.
+- decision_or_conflict: Flash estimate must remain provisional; JOLTS job openings are not unemployment or payroll additions. Learning is pending and has not been verified as applied by the live finance consumer. No main write, merge, or external action.
+- sources: https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap ; https://www.bls.gov/news.release/jolts.htm ; https://www.bls.gov/schedule/2026/12_sched_list.htm ; https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%20TR/Main%20Menu/Temel%20Faaliyetler/Para%20Politikasi/PPK/2026
+- next_action: Await PR CI/review; verify Turkish November CPI when published, US November payrolls on 4 Dec and full Eurostat November HICP on 17 Dec. Trace applied_learning_ids to actual finance consumer before marking applied.
