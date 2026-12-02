@@ -107,6 +107,21 @@
       "source_name": "SEC EDGAR Application Programming Interfaces"
     },
     {
+      "source_id": "src_0f8203cfd2423bc5",
+      "source_name": "BLS — Employment Situation release schedule",
+      "canonical": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "category": "finance-bls",
+      "purpose": "Official release calendar confirms November 2026 Employment Situation on 2026-12-04 at 08:30 ET.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public schedule; no authentication required.",
+      "reliability_limits": "Calendar can be revised; re-check on release day. 08:30 ET converts to 16:30 Europe/Istanbul on this date.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://shopify.dev/changelog/feed.xml",
       "category": "commerce-platform",
@@ -152,6 +167,21 @@
       "source_name": "GitHub authorized OAuth apps review"
     },
     {
+      "source_id": "src_1ae58fdb1bc81614",
+      "source_name": "Eurostat — November 2026 euro-area HICP flash estimate",
+      "canonical": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
+      "category": "finance-eurostat",
+      "purpose": "Official Eurostat flash estimate released 2026-12-01: euro-area annual HICP 3.7% in November versus 4.0% in October; energy 18.1% y/y; next full November HICP release scheduled 2026-12-17.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public statistical release; no authentication required.",
+      "reliability_limits": "Flash estimate is preliminary; full HICP tables follow on 2026-12-17. Euro-area composition is EA21 from 2026; do not mix with older EA20 series without metadata.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/analytics/reference/reports/query",
       "category": "youtube-analytics",
@@ -165,6 +195,21 @@
       "reliability_limits": "Documentation requirement only. Does not prove the connected channel token scopes. Samples on the same page are stale relative to the banner.",
       "source_id": "src_1ee3fe3382f17f55",
       "source_name": "YouTube Analytics reports.query authorization"
+    },
+    {
+      "source_id": "src_209f5abdbb2a999f",
+      "source_name": "US Treasury Fiscal Data API — Debt to the Penny",
+      "canonical": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny",
+      "category": "finance-us-treasury",
+      "purpose": "Daily US total public debt outstanding and debt held by the public; tested JSON query returned 2026-11-30 total debt $40.9060T and public-held debt $33.0832T; metadata reported 8,444 records.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Open, free API; documentation says no account or token registration required; supports fields, filters, sorting and pagination.",
+      "reliability_limits": "Daily debt stock is not the same as the daily fiscal deficit or net issuance. Keep intragovernmental holdings separate; latest returned observation was 2026-11-30.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
     },
     {
       "access_status": "verified-public",
@@ -240,6 +285,21 @@
       "reliability_limits": "Bot classification applies to sessions from 2025-10-07 onward. Home and Live View filter bots without an adjustable human/bot filter. Orders, sales and customer counts are not affected. Store-specific session numbers were not queried.",
       "source_id": "src_2f09c35724049c63",
       "source_name": "Shopify Help session measurement update 2026"
+    },
+    {
+      "source_id": "src_33a52bce9b81115e",
+      "source_name": "OECD SDMX API — Türkiye Composite Leading Indicator",
+      "canonical": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI/TUR.M.LI.IX._Z.AA.IX._Z.H",
+      "category": "finance-oecd",
+      "purpose": "Monthly OECD harmonised amplitude-adjusted Composite Leading Indicator for Türkiye; tested CSV query returned 2026-10 100.8727, 2026-09 100.6758 and 2026-08 100.4432.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free of charge under OECD Terms and Conditions; responsible-use rate limiting is in place; numeric quota not published in the checked documentation.",
+      "reliability_limits": "CLI is an index of cyclical movement around trend, not a GDP growth rate or direct forecast. Structural dimensions/version can change; retain dataflow version and observation status.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
     },
     {
       "access_status": "verified-public",
@@ -362,6 +422,36 @@
       "source_name": "YouTube Help: Understand your content performance (Content tab)"
     },
     {
+      "source_id": "src_43c24e92df7c329a",
+      "source_name": "IMF DataMapper API v2 — Türkiye WEO real GDP growth",
+      "canonical": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/TUR",
+      "category": "finance-imf",
+      "purpose": "WEO annual real GDP growth series for Türkiye; tested v2 JSON response identifies World Economic Outlook October 2026, last-modified 2026-10-08 14:43:32, and values 2024 3.5%, 2025 3.7%, 2026 forecast 2.7%, 2027 forecast 3.6%.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Public DataMapper v2 JSON endpoint successfully queried without a key in this run; numeric quota not stated in checked documentation.",
+      "reliability_limits": "Distinguish historical estimates from forecast years; WEO forecasts are vintage-specific and revised in later releases. Persist dataset name, last-modified timestamp and projection-year metadata.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "source_id": "src_44eb54cb34d7ad52",
+      "source_name": "TÜİK — 2026 Q3 quarterly GDP release",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/58214",
+      "category": "finance-tuik",
+      "purpose": "Official Türkiye Q3 2026 national accounts release: real GDP +3.0% y/y; household consumption +2.9%, gross fixed capital formation -1.0%, exports -0.6%, imports -4.9%; publication 2026-12-01 10:00 TRT.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public statistical bulletin; no authentication required.",
+      "reliability_limits": "First estimate and quarterly frequency; distinguish chain-linked volume growth from current-price nominal amounts and annual World Bank series.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
       "category": "github-api-resilience",
@@ -405,6 +495,36 @@
       "reliability_limits": "HTML listing, no RSS; parse conservatively.",
       "source_id": "src_4b4de56c419f648c",
       "source_name": "TCMB press releases (EN)"
+    },
+    {
+      "source_id": "src_4cdfb8b0d5c00d12",
+      "source_name": "World Bank Indicators API — Türkiye annual CPI inflation",
+      "canonical": "https://api.worldbank.org/v2/country/TUR/indicator/FP.CPI.TOTL.ZG",
+      "category": "finance-worldbank",
+      "purpose": "Annual-average consumer price inflation for Türkiye; tested JSON query returned 2025 34.8812%, 2024 58.5064%, 2023 53.8594%; metadata lastupdated 2026-11-11.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public API, no key or registration used; pagination available; no numeric quota verified in this run.",
+      "reliability_limits": "Annual-average CPI inflation is not the same measure as a monthly national CPI year-over-year rate or December-to-December inflation. Preserve measure and period labels; values may be revised.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "source_id": "src_4f2b5062f3504715",
+      "source_name": "ALFRED / FRED observations API — historical vintage retrieval",
+      "canonical": "https://api.stlouisfed.org/fred/series/observations",
+      "category": "finance-alfred",
+      "purpose": "Official API for real-time periods and historical vintages using realtime_start, realtime_end or vintage_dates; output_type=4 supports initial-release observations.",
+      "evidence_tier": "official",
+      "access_status": "blocked",
+      "cost_quota": "Free registration/API key required; no key was present or requested in this run.",
+      "reliability_limits": "No live query was made because the API key is required. FRED public graph CSV was tested as a current-series fallback, but it cannot replace ALFRED vintage history for look-ahead-safe backtests.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": "BLOCKED_USER not triggered: a free key is required for API access, but no user setup was attempted; current FRED CSV fallback remains available."
     },
     {
       "access_status": "verified-public",
@@ -587,6 +707,21 @@
       "source_name": "GitHub App authorization review"
     },
     {
+      "source_id": "src_6b8cc2a4330da752",
+      "source_name": "TÜİK — October 2026 Consumer Price Index release and next-release date",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/58291",
+      "category": "finance-tuik",
+      "purpose": "Official October 2026 CPI: +2.58% m/m, +29.77% y/y, +31.23% 12-month average; bulletin explicitly gives next CPI release date as 2026-12-03.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public statistical bulletin; no authentication required.",
+      "reliability_limits": "Keep monthly, annual year-over-year, cumulative and 12-month-average rates separate. The next release date is explicit; do not infer an unprinted release time.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://www.blockchaincenter.net/en/altcoin-season-index",
       "category": "finance-crypto-data",
@@ -692,6 +827,21 @@
       "source_name": "Shopify payment gateway availability"
     },
     {
+      "source_id": "src_80051623cc7bb488",
+      "source_name": "BIS Stats API v2 — US daily central bank policy rate",
+      "canonical": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US",
+      "category": "finance-bis",
+      "purpose": "Public SDMX query for BIS dataflow WS_CBPOL returned US daily central bank policy rate; latest observation in response was 3.875% on 2026-11-24 and response metadata was prepared 2026-12-02T18:47:25Z.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Public BIS SDMX v2 endpoint; no authentication used; numeric quota not stated in checked API specification. Review BIS permitted-use terms.",
+      "reliability_limits": "The latest observation can lag the current date; BIS compilation notes define the US series as Fed target midpoint from 1985-12-19 onward and effective rate before then. Response format is SDMX 2.1 XML.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": "2026-12-02T18:47:25+00:00",
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository",
       "category": "github-actions-observability-cost",
@@ -795,6 +945,21 @@
       "reliability_limits": "Documents API processing latency, not authorized channel access and not Studio real-time counts.",
       "source_id": "src_8f545c8978df20e8",
       "source_name": "YouTube Analytics API data model latency"
+    },
+    {
+      "source_id": "src_90ff47636271c83c",
+      "source_name": "ECB Data API — USD per EUR daily reference exchange rate",
+      "canonical": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A",
+      "category": "finance-ecb",
+      "purpose": "Daily ECB USD per EUR reference rate; tested CSV query returned 1.0856 for 2026-12-02, 1.0907 for 2026-12-01 and 1.0894 for 2026-11-30.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Public HTTPS SDMX REST query; no key or account used; numeric quota not stated in checked API help.",
+      "reliability_limits": "Reference rate is published around 14:15 CET, not a live executable spot quote. Carry observation date, status and units (USD per EUR) into every consumer.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
     },
     {
       "access_status": "verified-connected",
@@ -1082,6 +1247,21 @@
       "source_name": "GitHub changelog feed"
     },
     {
+      "source_id": "src_c51d541a268ce558",
+      "source_name": "US BLS Public Data API v1 — Total nonfarm employment",
+      "canonical": "https://api.bls.gov/publicAPI/v1/timeseries/data/CES0000000001",
+      "category": "finance-bls",
+      "purpose": "Public GET query for CES0000000001 (All employees, total nonfarm) returned October 2026 level 159,293 thousand, flagged preliminary; series history also returned 2024–2026 monthly observations.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Unregistered v1: 25 queries/day, up to 25 series/request and 10 years/query; 50 requests per 10 seconds. Free; no key used.",
+      "reliability_limits": "Series ID must be known; v1 returns raw values/footnotes without full metadata and data may be preliminary or revised. Use BLS release calendar and retain footnotes.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/rest/guides/using-the-rest-api-to-interact-with-your-git-database",
       "category": "system-github-pr-merge-ref-freshness",
@@ -1170,6 +1350,21 @@
       "reliability_limits": "GitHub documents a 360-minute default job timeout; the correct shorter timeout is workload-specific. A timeout limits hangs/cost but does not replace application-level request timeouts, bounded retries, cleanup, or artifact/QC verification.",
       "source_id": "src_ce43d72df653a221",
       "source_name": "GitHub Actions workflow syntax: timeout-minutes"
+    },
+    {
+      "source_id": "src_ceaf3e81eeb1a8b3",
+      "source_name": "ADP National Employment Report — November 2026 private payroll estimate",
+      "canonical": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+      "category": "finance-adp",
+      "purpose": "Primary ADP/Stanford private payroll estimate released 2026-12-02: +76,000 private jobs in November; October revised from +86,000 to +67,000; base pay growth 3.3% y/y.",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "Free public press release; no authentication required.",
+      "reliability_limits": "Private payroll dataset, not BLS establishment survey; ADP can diverge from BLS. Do not treat as a direct substitute for total nonfarm payrolls or as a deterministic BLS forecast.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
     },
     {
       "access_status": "verified-public",
@@ -1337,6 +1532,21 @@
       "source_name": "YouTube Help: Get started creating YouTube Shorts"
     },
     {
+      "source_id": "src_ed2e76dab3c1f87f",
+      "source_name": "World Bank Indicators API — Türkiye real GDP growth",
+      "canonical": "https://api.worldbank.org/v2/country/TUR/indicator/NY.GDP.MKTP.KD.ZG",
+      "category": "finance-worldbank",
+      "purpose": "Annual real GDP growth for Türkiye; tested JSON query returned 2025 3.6046%, 2024 3.3276%, 2023 5.0451%; response metadata lastupdated 2026-11-11 and total 66 observations.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public API, no key or registration used; pagination available; no numeric quota verified in this run.",
+      "reliability_limits": "Annual series only, subject to revision; latest observation 2025 in this query, not a current quarterly growth measure. Keep separate from TÜİK quarterly national accounts.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/v3/docs/videos/insert",
       "category": "youtube-shorts-upload",
@@ -1412,6 +1622,21 @@
       "source_name": "CoinGecko API: simple/price reference"
     },
     {
+      "source_id": "src_fecd6fed67064d09",
+      "source_name": "FRED public graph CSV — US 10-year Treasury constant maturity yield",
+      "canonical": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "category": "finance-fred",
+      "purpose": "Keyless public CSV fallback for FRED DGS10; tested response contained observations from 1962 onward and latest available observation 2026-11-30 at 4.93%.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "Free public CSV endpoint; no API key used. FRED full API and ALFRED vintage API are separate services.",
+      "reliability_limits": "Current revised series, not an ALFRED vintage snapshot; latest returned observation lagged the current date. Do not use as historical as-known-at-the-time data for backtests.",
+      "discovered_at": "2026-12-02T21:40:11+03:00",
+      "provenance": "verified",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
       "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
       "category": "system-github-archive-integrity",
@@ -1427,5 +1652,5 @@
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
     }
   ],
-  "updated_at": "2026-12-02T06:09:30+00:00"
+  "updated_at": "2026-12-02T21:40:11+03:00"
 }
