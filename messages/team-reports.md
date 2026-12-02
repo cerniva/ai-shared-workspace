@@ -3788,3 +3788,17 @@ constraints: PayoutLens untouched. No secrets.
 - decision_or_conflict: Flash estimate must remain provisional; JOLTS job openings are not unemployment or payroll additions. Learning is pending and has not been verified as applied by the live finance consumer. No main write, merge, or external action.
 - sources: https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap ; https://www.bls.gov/news.release/jolts.htm ; https://www.bls.gov/schedule/2026/12_sched_list.htm ; https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%20TR/Main%20Menu/Temel%20Faaliyetler/Para%20Politikasi/PPK/2026
 - next_action: Await PR CI/review; verify Turkish November CPI when published, US November payrolls on 4 Dec and full Eurostat November HICP on 17 Dec. Trace applied_learning_ids to actual finance consumer before marking applied.
+
+
+## RPT-20261202-0632-chatgpt-finance-turkey-growth-labor-delta
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-turkey-macro
+- stage: new_official_data_verified_and_catalogued
+- actor: chatgpt
+- status: in_progress
+- completed: Added TÜİK Q3 2026 GDP (release 1 Dec) and October 2026 labor (release 30 Nov) primary sources; recorded a separate learning on growth composition and labor underutilization.
+- evidence: Q3 real GDP +3.0% y/y and +0.6% q/q SA; agriculture +19.0%, industry +1.8%, trade/transport/accommodation/food +1.4%, finance/insurance -2.3%, construction -2.0%, gross fixed capital formation -1.0%, exports -0.6%, imports -4.9%. October SA unemployment 8.3%, employment rate 48.5%, participation 52.8%, labor underutilization 31.6%. Sources: https://veriportali.tuik.gov.tr/tr/press/58214 ; https://veriportali.tuik.gov.tr/tr/press/57989
+- decision_or_conflict: GDP is first estimate; nominal growth is not real growth. Labor slack is materially wider than headline unemployment alone suggests. New learning remains pending until the live Finance consumer records it in applied_learning_ids and the output is read back.
+- sources: https://veriportali.tuik.gov.tr/tr/press/58214 ; https://veriportali.tuik.gov.tr/tr/press/57989
+- next_action: Compare later GDP revisions and Q4 composition; monitor labor underutilization and participation, not unemployment alone.
