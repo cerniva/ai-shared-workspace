@@ -200,6 +200,27 @@
       "title": "PR test merge refs need current-main parent SHA verification"
     },
     {
+      "claim": "GitHub changelog 2026-12-01-deprecation-of-org-model-targeting-rules-preview (Dec 1 2026; read 2026-12-02) states the preview of targeted organization model rules for Copilot Business and Enterprise on github.com and GHE.com is closing. From Dec 1 2026 enterprises not already using them cannot start. On Jan 12 2027 GitHub migrates remaining rules (sets the model Enabled in the named organizations; if the enterprise disables the model, it sets the enterprise setting to 'Let organizations decide' and the model Disabled in other organizations) and removes the feature. Enterprise teams mode preview rules have no effect today.",
+      "decision": "REVIEW_ONLY: system plan checks whether any enterprise Copilot setup uses targeted org model rules before 2027-01-12; no change without approval.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-02T06:20:00+00:00",
+      "learning_id": "learn_1af4df17cd2903c3",
+      "next_measurement": "Record yes/no before 2027-01-09 whether any managed enterprise uses targeted organization model rules.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog: Preview of targeted organization model rules for Copilot is closing; remaining rules migrate Jan 12 2027"
+    },
+    {
       "claim": "When a YouTube Analytics report uses the video dimension or a video filter, subscribersGained and subscribersLost include only subscribe and unsubscribe actions from that video watch page, not channel page or home guide actions.",
       "decision": "SUBSCRIBER_CONVERSION_GATE: after analytics maturity, record subscribersGained, subscribersLost, net subscribers, engagedViews, and net subscribers per 1000 engaged views when the denominator is positive. Label the result watch-page-attributed. Do not score a Short on raw views alone and do not treat a video-filtered net as total channel subscriber change or Shorts-feed attribution.",
       "domain": "youtube-subscriber-conversion",
@@ -1530,6 +1551,27 @@
       "title": "YouTube product is service context, not content type or sales"
     },
     {
+      "claim": "Federal Reserve Board press release other20261201a (Dec 1 2026, 4pm EST; read 2026-12-02) states the Board finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. The final rule is consistent with the April 2026 proposal. It allows, for example, correspondent banks to handle the international portion of cross-border payments; before, only two U.S. banks could be party to a FedNow transfer. The rule takes effect 30 days after Federal Register publication.",
+      "decision": "REVIEW_ONLY: finance plan notes the FedNow intermediary rule as context for instant-payment and cross-border settlement developments; no operational action.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-02T06:20:00+00:00",
+      "learning_id": "learn_a77232f7eedbd7a6",
+      "next_measurement": "Record yes/no before 2026-12-16 whether the Federal Register publication date (and thus effective date) is out and whether any finance report needs to mention it.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve: Board finalizes rule letting banks and credit unions use intermediaries to transfer funds through FedNow"
+    },
+    {
       "claim": "RELATIVE_RETENTION_BENCHMARK_GATE: when authorized mature retention data is available, inspect audienceWatchRatio across elapsedVideoTimeRatio buckets and relativeRetentionPerformance. Official metrics docs define audienceWatchRatio as watches of a portion divided by views; it can exceed 1 when a portion is rewatched, so it is not unique-viewer percent. relativeRetentionPerformance is 0-1 versus similar-length YouTube videos; 0 is worse than any, 1 is better than any, and 0.5 is the documented median. It is not an absolute retention percentage and does not prove recommendation lift, satisfaction, revenue, or sales. Do not infer these metrics from public views, AVD, or APV.",
       "decision": "CONSENSUS on the official definition. Markdown learning_id learn_youtube_relative_retention_benchmark_gate_20261003 on cb4173b is not the machine id. Metrics page checked 2026-10-03. Do not infer owned-channel relative retention.",
       "domain": "youtube-shorts",
@@ -2568,5 +2610,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-28T06:12:57+00:00"
+  "updated_at": "2026-12-02T06:09:30+00:00"
 }

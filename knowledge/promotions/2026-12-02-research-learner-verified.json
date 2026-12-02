@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_refreshes": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "verified_at": "2026-12-02T09:20:00+03:00"
+    },
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "verified_at": "2026-12-02T09:20:00+03:00"
+    }
+  ],
+  "learnings": [
+    {
+      "title": "Federal Reserve: Board finalizes rule letting banks and credit unions use intermediaries to transfer funds through FedNow",
+      "domain": "finance-news",
+      "claim": "Federal Reserve Board press release other20261201a (Dec 1 2026, 4pm EST; read 2026-12-02) states the Board finalized a rule allowing U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. The final rule is consistent with the April 2026 proposal. It allows, for example, correspondent banks to handle the international portion of cross-border payments; before, only two U.S. banks could be party to a FedNow transfer. The rule takes effect 30 days after Federal Register publication.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: finance plan notes the FedNow intermediary rule as context for instant-payment and cross-border settlement developments; no operational action.",
+      "outcome": "pending",
+      "next_measurement": "Record yes/no before 2026-12-16 whether the Federal Register publication date (and thus effective date) is out and whether any finance report needs to mention it.",
+      "learned_at": "2026-12-02T06:20:00+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null
+    },
+    {
+      "title": "GitHub changelog: Preview of targeted organization model rules for Copilot is closing; remaining rules migrate Jan 12 2027",
+      "domain": "github-platform",
+      "claim": "GitHub changelog 2026-12-01-deprecation-of-org-model-targeting-rules-preview (Dec 1 2026; read 2026-12-02) states the preview of targeted organization model rules for Copilot Business and Enterprise on github.com and GHE.com is closing. From Dec 1 2026 enterprises not already using them cannot start. On Jan 12 2027 GitHub migrates remaining rules (sets the model Enabled in the named organizations; if the enterprise disables the model, it sets the enterprise setting to 'Let organizations decide' and the model Disabled in other organizations) and removes the feature. Enterprise teams mode preview rules have no effect today.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: system plan checks whether any enterprise Copilot setup uses targeted org model rules before 2027-01-12; no change without approval.",
+      "outcome": "pending",
+      "next_measurement": "Record yes/no before 2027-01-09 whether any managed enterprise uses targeted organization model rules.",
+      "learned_at": "2026-12-02T06:20:00+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "plan_tags": [
+        "system"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null
+    }
+  ]
+}
