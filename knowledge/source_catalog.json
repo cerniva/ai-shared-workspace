@@ -1425,6 +1425,34 @@
       "reliability_limits": "Rulesets are plan/repository visibility dependent; this page does not verify that cerniva/ai-shared-workspace has an active ruleset or admin permission.",
       "source_id": "src_ffe9c68f7ae91a8c",
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
+    },
+    {
+      "source_id": "src_fin_eurostat_nov2026_flash_inflation",
+      "source_name": "Eurostat — Euro area annual inflation flash estimate, November 2026",
+      "canonical": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
+      "category": "finance-europe-inflation",
+      "evidence_tier": "official-primary-release",
+      "access_status": "verified-public",
+      "purpose": "Latest flash HICP estimate and component contributions for Euro area, with country detail and scheduled full release date.",
+      "cost_quota": "Free public release; no API key for release page.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified-public-page",
+      "reliability_limits": "November 2026 figures are flash estimates; full HICP data scheduled 17 December 2026. Do not treat estimated figures as final or mix EA21 from Jan 2026 with older EA20 series without noting composition."
+    },
+    {
+      "source_id": "src_fin_bls_jolts_oct2026_release",
+      "source_name": "U.S. BLS — JOLTS October 2026 release",
+      "canonical": "https://www.bls.gov/news.release/jolts.htm",
+      "category": "finance-us-labor",
+      "evidence_tier": "official-primary-release",
+      "access_status": "verified-public",
+      "purpose": "U.S. October 2026 job openings, hires, quits and separations; released 1 December 2026.",
+      "cost_quota": "Free public release; API key not needed for release page.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified-public-page",
+      "reliability_limits": "JOLTS estimates are subject to revisions; job openings are positions open on the last business day, not unique unemployed persons. Market interpretation requires payrolls, claims and wage data."
     }
   ],
   "updated_at": "2026-12-01T21:18:30+00:00"
