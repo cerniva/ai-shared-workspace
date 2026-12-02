@@ -3816,3 +3816,17 @@ constraints: PayoutLens untouched. No secrets.
 - decision_or_conflict: The first PR head failed; no PASS claim. Schema correction is a narrow additive fix. Await CI on corrected head. Main advanced 2 commits beyond the original branch base; rebase/reconciliation remains required before merge.
 - sources: scripts/knowledge_bridge.py and scripts/learning_bridge.py on current main; PR #451 https://github.com/cerniva/ai-shared-workspace/pull/451
 - next_action: Read corrected source/learning blobs back, confirm all enums and source references validate in CI, then reconcile branch with fresh main. Finance consumer application remains unverified under existing issue #308.
+
+
+## RPT-20261202-0632-chatgpt-upcoming-release-calendar
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-release-calendar
+- stage: calendar_sources_added
+- actor: chatgpt
+- status: in_progress
+- completed: Added official TÜİK October CPI metadata/next-release page and BLS December 2026 release calendar to the existing source catalog on the same draft branch.
+- evidence: TÜİK metadata states next CPI bulletin 3 Dec 2026: https://veriportali.tuik.gov.tr/tr/press/58291/metadata ; BLS calendar lists November payrolls 4 Dec 2026, November CPI 10 Dec 2026, November PPI 15 Dec 2026: https://www.bls.gov/schedule/2026/12_sched_list.htm .
+- decision_or_conflict: These are scheduled releases, not forecasts. Recheck the official calendar on release day and preserve the reference month/publication date distinction.
+- sources: https://veriportali.tuik.gov.tr/tr/press/58291/metadata ; https://www.bls.gov/schedule/2026/12_sched_list.htm
+- next_action: Verify the Turkish November CPI release on 3 Dec, U.S. November payrolls on 4 Dec and U.S. November CPI on 10 Dec; update forecasts only after actual values are published.
