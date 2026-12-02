@@ -1481,6 +1481,34 @@
       "last_verified": "2026-12-02T06:32:00+03:00",
       "provenance": "verified",
       "reliability_limits": "Seasonally adjusted series are revised; headline unemployment omits time-related underemployment and potential labour force, so monitor labour underutilization too."
+    },
+    {
+      "source_id": "src_fin_tuik_oct2026_cpi_release_calendar",
+      "source_name": "TÜİK — October 2026 CPI release and next release date",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/58291/metadata",
+      "category": "finance-turkey-inflation",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Official October CPI detailed metadata, core measures and next publication date (3 December 2026).",
+      "cost_quota": "Free public release/metadata page.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified",
+      "reliability_limits": "October reference period only; next-release schedule can change and must be rechecked on publication day."
+    },
+    {
+      "source_id": "src_fin_bls_dec2026_release_calendar",
+      "source_name": "U.S. BLS — December 2026 release calendar",
+      "canonical": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "category": "finance-us-macro-calendar",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Official dates for November payrolls (4 Dec), CPI (10 Dec), PPI (15 Dec) and other U.S. releases.",
+      "cost_quota": "Free public schedule; no API key.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified",
+      "reliability_limits": "Schedule may be revised; all times shown are U.S. Eastern Time. Convert carefully to Istanbul time on release day."
     }
   ],
   "updated_at": "2026-12-01T21:18:30+00:00"
