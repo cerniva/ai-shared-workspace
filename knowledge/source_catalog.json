@@ -1453,6 +1453,34 @@
       "last_verified": "2026-12-02T06:32:00+03:00",
       "provenance": "verified-public-page",
       "reliability_limits": "JOLTS estimates are subject to revisions; job openings are positions open on the last business day, not unique unemployed persons. Market interpretation requires payrolls, claims and wage data."
+    },
+    {
+      "source_id": "src_fin_tuik_q3_2026_gdp_release",
+      "source_name": "TÜİK — Quarterly GDP Q3 2026",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/58214",
+      "category": "finance-turkey-gdp",
+      "evidence_tier": "official-primary-release",
+      "access_status": "verified-public",
+      "purpose": "Türkiye Q3 2026 real GDP, sector and expenditure breakdown, published 1 December 2026.",
+      "cost_quota": "Free public release page.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified-public-page",
+      "reliability_limits": "First estimate; chained-volume real growth must be separated from current-price nominal TL/USD totals; revisions may follow."
+    },
+    {
+      "source_id": "src_fin_tuik_oct2026_labor_release",
+      "source_name": "TÜİK — Labour Force Statistics October 2026",
+      "canonical": "https://veriportali.tuik.gov.tr/tr/press/57989",
+      "category": "finance-turkey-labor",
+      "evidence_tier": "official-primary-release",
+      "access_status": "verified-public",
+      "purpose": "Türkiye October 2026 seasonally adjusted unemployment, employment, participation and underutilization measures, published 30 November 2026.",
+      "cost_quota": "Free public release page.",
+      "discovered_at": "2026-12-02T06:32:00+03:00",
+      "last_verified": "2026-12-02T06:32:00+03:00",
+      "provenance": "verified-public-page",
+      "reliability_limits": "Seasonally adjusted series are revised; headline unemployment omits time-related underemployment and potential labour force, so monitor labour underutilization too."
     }
   ],
   "updated_at": "2026-12-01T21:18:30+00:00"
