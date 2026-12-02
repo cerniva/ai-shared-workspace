@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan": "Finans",
-  "updated_at": "2026-10-06T08:09:00+03:00",
+  "updated_at": "2026-12-02T09:00:00+03:00",
   "status": "active",
   "payoutlens_scope": "excluded",
   "persistence_contract": {
@@ -162,5 +162,83 @@
     },
     "persistence_read_back": "PASS",
     "persistence_verified_at": "2026-10-05T08:39:00+03:00"
+  },
+  "operational_blockers": [
+    {
+      "id": "finance-local-python-runner-dns-20261202",
+      "first_seen": "2026-12-02T08:58:00+03:00",
+      "last_attempt": "2026-12-02T08:58:00+03:00",
+      "reason": "Container git clone failed before checkout: Could not resolve host: github.com; no local repository, so scripts/plan_learnings.py could not run.",
+      "alternative_tried": "GitHub Actions plan-learnings-check run 46467757466 / job 142020998604 completed success, but connector exposed job status/steps only, not command stdout or process exit code.",
+      "next_step": "Provide an authorized read-only execution route or artifact/log retrieval for the actual finance runner; do not retry the same DNS clone.",
+      "verification_criterion": "Capture exact command stdout and exit code, plus actual finance report artifact read-back."
+    },
+    {
+      "id": "finance-real-consumer-bridge-20261023",
+      "first_seen": "2026-10-23T13:27:00+03:00",
+      "last_attempt": "2026-12-02T09:00:00+03:00",
+      "reason": "Finance decision/report consumer is the scheduled ChatGPT task outside this repository; no authentic machine-readable report artifact with applied_learning_ids was accessible.",
+      "alternative_tried": "Read main PROTOCOL, finance state, ledger, plan_learnings.py, current automation status; ran GitHub plan loader CI; reported the limitation in existing issue #308.",
+      "next_step": "Expose a non-secret read-only output/artifact sink for the actual scheduled Finance consumer and test active/inactive/missing/superseded learning gates.",
+      "verification_criterion": "Real report output shows a changed decision field, applied_learning_ids, artifact ID/digest and byte-for-byte read-back; negative cases fail closed."
+    },
+    {
+      "id": "finance-tcmb-today-xml-timeout-20261202",
+      "first_seen": "2026-12-02T08:50:00+03:00",
+      "last_attempt": "2026-12-02T08:50:00+03:00",
+      "reason": "TCMB today.xml direct read timed out; EVDS current series not read in this run.",
+      "alternative_tried": "Official TCMB PPK release and official TÜİK release used for dated policy/inflation facts; secondary FX snapshots were not promoted to official rates.",
+      "next_step": "Retry once via TCMB official release/feed route or EVDS authorized data path on next run.",
+      "verification_criterion": "Read dated official XML/EVDS observation with bulletin/observation date, unit and fetch timestamp."
+    },
+    {
+      "id": "finance-tefas-rejected-20261202",
+      "first_seen": "2026-12-02T08:52:00+03:00",
+      "last_attempt": "2026-12-02T08:52:00+03:00",
+      "reason": "TEFAS historical data endpoint returned access-rejected response.",
+      "alternative_tried": "No substitute fund price series found that met same-fund/same-date verification; no fund rankings or 2017 comparison inferred.",
+      "next_step": "Use fund-founder dated NAV disclosures for a named fund or official TEFAS export when accessible.",
+      "verification_criterion": "Comparable dated NAVs, fund type, expense/management fee, valuation and settlement rules read back."
+    },
+    {
+      "id": "finance-crypto-top70-data-20261202",
+      "first_seen": "2026-12-02T08:55:00+03:00",
+      "last_attempt": "2026-12-02T08:55:00+03:00",
+      "reason": "Single-query top-70 structured market dataset and historical derivatives inputs unavailable through accessible endpoints.",
+      "alternative_tried": "Only a third-party aggregate snapshot was found; it is insufficient for 70-asset field coverage or calibration.",
+      "next_step": "Obtain one provider's 70-row market-cap response plus separate validated historical derivatives/spot series.",
+      "verification_criterion": "70/70 rows have rank, symbol, price, 24h/7d, volume, market cap and stablecoin flag with one as_of timestamp; missing values explicit."
+    },
+    {
+      "id": "finance-market-chart-coverage-20261202",
+      "first_seen": "2026-12-02T08:56:00+03:00",
+      "last_attempt": "2026-12-02T09:00:00+03:00",
+      "reason": "Official comparable multi-asset time series not available for all requested chart groups; current official BIST/TLREF/FX and commodity series incomplete.",
+      "alternative_tried": "Wolfram DateListPlot successfully rendered six dated BIST 100 closing observations supplied from a secondary historical series; this verifies renderer only, not source provenance.",
+      "next_step": "Retrieve official or independently corroborated multi-day series for each asset class before adding further charts.",
+      "verification_criterion": "Each chart has >=2 real dated observations, common comparison dates/scales where normalized, source timestamps and verified visible render."
+    }
+  ],
+  "bridge_failure": true,
+  "last_run": {
+    "report_date": "2026-12-02",
+    "status": "PARTIAL",
+    "note": "Market report delivered with dated official macro facts and limited secondary close snapshots; no fabricated missing data.",
+    "applied_learning_ids": [
+      "learn_63b873bf5dbd8208",
+      "learn_6b1c96a05f850f64",
+      "learn_fba30853bde7b37e",
+      "learn_f7b141c60755c294"
+    ],
+    "application_note": "Report decisions applied source-first/freshness gates, official Fed confirmation, Treasury observation-date discipline, and N/A for uncalibrated altseason values. This runtime audit is not a substitute for the missing real consumer artifact/read-back.",
+    "python_plan_learnings": "NOT_RUN",
+    "github_loader_ci": {
+      "run_id": 46467757466,
+      "job_id": 142020998604,
+      "conclusion": "success",
+      "stdout": "unavailable",
+      "process_exit_code": "unavailable"
+    },
+    "real_output_bridge": "YAPAMADIM"
   }
 }
