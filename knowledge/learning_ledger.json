@@ -2574,8 +2574,8 @@
       "domain": "finance-macro-release-quality",
       "evidence_status": "verified",
       "source_ids": [
-        "src_fin_eurostat_nov2026_flash_inflation",
-        "src_fin_bls_jolts_oct2026_release"
+        "src_1ae58fdb1bc81614",
+        "src_ecc7b72cf3186df1"
       ],
       "failure_history": [
         "Prior reporting risked treating flash estimates as final and conflating job openings with broad labor-market strength."
@@ -2600,8 +2600,8 @@
       "domain": "finance-turkey-macro",
       "evidence_status": "verified",
       "source_ids": [
-        "src_fin_tuik_q3_2026_gdp_release",
-        "src_fin_tuik_oct2026_labor_release"
+        "src_44eb54cb34d7ad52",
+        "src_c4071aad0f6f5dde"
       ],
       "failure_history": [
         "Headline GDP and unemployment can conceal weak fixed investment, sector divergence and underutilization."
