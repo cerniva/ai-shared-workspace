@@ -2565,6 +2565,32 @@
       ],
       "supersedes": "learn_c26dcb3fda0b6b0c",
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
+    },
+    {
+      "learning_id": "learn_fin_flash_estimate_and_labor_openings_release_gate_20261202",
+      "title": "Separate flash inflation estimates and JOLTS job openings from final/other labor measures",
+      "claim": "Eurostat's November 2026 HICP is a flash estimate (3.7% y/y, 4.0% in October) with full data scheduled for 17 December 2026; BLS JOLTS for October reports 7.7 million openings, 5.4 million hires and 5.2 million separations, released 1 December 2026. These are distinct release types and reference periods.",
+      "decision": "For macro consumer snapshots, label release status (flash/final/preliminary), reference month, publication date and next revision/full-release date separately. Treat JOLTS openings as unfilled positions on the last business day, not unemployment or payroll additions. Do not infer the next central-bank move from one release; cross-check services/core inflation, payrolls, claims, wages and market pricing. Use point-in-time vintages in backtests.",
+      "domain": "finance-macro-release-quality",
+      "evidence_status": "verified-primary-source",
+      "source_ids": [
+        "src_fin_eurostat_nov2026_flash_inflation",
+        "src_fin_bls_jolts_oct2026_release"
+      ],
+      "failure_history": [
+        "Prior reporting risked treating flash estimates as final and conflating job openings with broad labor-market strength."
+      ],
+      "fallback_history": [
+        "If full HICP or revised JOLTS data are not available, preserve the flash/preliminary label and do not fill missing observations."
+      ],
+      "learned_at": "2026-12-02T06:32:00+03:00",
+      "next_measurement": "On 17 December 2026 compare Eurostat full November HICP with the 1 December flash estimate; on 4 December compare November payrolls with October JOLTS without mixing reference periods.",
+      "outcome": "pending",
+      "provenance": "verified",
+      "supersedes": null,
+      "plan_tags": [
+        "finance"
+      ]
     }
   ],
   "schema_version": 1,
