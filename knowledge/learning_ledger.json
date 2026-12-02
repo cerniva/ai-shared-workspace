@@ -2607,8 +2607,54 @@
       ],
       "supersedes": "learn_c26dcb3fda0b6b0c",
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
+    },
+    {
+      "learning_id": "learn_20261202_eurostat_energy_disinflation",
+      "title": "Euro area November 2026 flash: headline easing is energy-led, core still above target",
+      "claim": "Eurostat's 1 Dec 2026 flash estimate puts euro-area annual HICP at 3.7% in November versus 4.0% in October; energy inflation is 18.1% versus 21.0%, services 3.1% versus 3.3%, and HICP excluding energy, food, alcohol and tobacco 2.4% versus 2.6%. The month-on-month all-items rate is -0.6% flash.",
+      "decision": "Finance consumer: revise the euro-area near-term inflation impulse from broad re-acceleration to energy-led easing, but retain a sticky-core caution because core is 2.4%, above the ECB 2% target. Do not infer an automatic ECB rate cut from one flash print; compare with full HICP on 17 Dec and ECB communication.",
+      "domain": "finance-macro-inflation",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [
+        "Flash estimate may be revised; full November HICP scheduled 17 Dec 2026."
+      ],
+      "learned_at": "2026-12-02T10:32:00+03:00",
+      "next_measurement": "Read the full November HICP release on 17 Dec 2026 and compare energy/core/services contributions and revisions.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261202_eurostat_nov_flash"
+      ],
+      "supersedes": null
+    },
+    {
+      "learning_id": "learn_20261202_treasury_api_freshness",
+      "title": "Treasury Fiscal Data average interest-rate API default ordering is not latest-first",
+      "claim": "A live GET to the public Treasury Fiscal Data v2 average-interest-rates endpoint returned JSON with fields record_date, security_type_desc, security_desc and avg_interest_rate_amt. The first returned observations were dated 2001-01-31, demonstrating that the unqualified default response must not be interpreted as the latest observation.",
+      "decision": "Finance consumer: require explicit descending record_date sort, bounded page size and a freshness assertion before using this endpoint in current debt-cost analysis. Until a filtered request is independently verified, use the API only for schema/liveness and do not quote a current Treasury average rate from its first row.",
+      "domain": "finance-data-quality",
+      "evidence_status": "verified-live-sample",
+      "failure_history": [],
+      "fallback_history": [
+        "Use Treasury Fiscal Data documentation and dated Treasury source tables as independent checks; a 2001 first row is historical, not current."
+      ],
+      "learned_at": "2026-12-02T10:32:00+03:00",
+      "next_measurement": "Verify a sorted, limited request and check record_date against the latest available monthly publication before promoting current values.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_20261202_treasury_avg_rates_api"
+      ],
+      "supersedes": null
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:09:30+00:00"
+  "updated_at": "2026-12-02T10:32:00+03:00"
 }
