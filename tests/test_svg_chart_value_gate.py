@@ -27,6 +27,22 @@ class SvgChartValueGateTests(unittest.TestCase):
         res = svg_chart.chart_gate(out, SERIES)
         self.assertEqual(res["status"], "PASS", res)
 
+    def test_stale_title_is_rejected(self):
+        out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
+        txt = out.read_text().replace("Kaynak: ", "Kaynak: ")
+        txt = txt.replace("<text x=\"48\" y=\"28\" font-family=\"sans-serif\" font-size=\"16\">t</text>",
+                          "<text x=\"48\" y=\"28\" font-family=\"sans-serif\" font-size=\"16\">stale</text>")
+        out.write_text(txt)
+        res = svg_chart.chart_gate(out, SERIES)
+        self.assertTrue(any("title not printed" in r for r in res.get("reasons", [])), res)
+
+    def test_stale_as_of_is_rejected(self):
+        out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
+        txt = out.read_text().replace("2026-10-17", "2026-10-16")
+        out.write_text(txt)
+        res = svg_chart.chart_gate(out, SERIES)
+        self.assertTrue(any("as_of not printed" in r for r in res.get("reasons", [])), res)
+
     def test_tampered_y_value_is_rejected(self):
         out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
         txt = out.read_text()
