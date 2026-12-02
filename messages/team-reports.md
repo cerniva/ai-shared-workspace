@@ -3802,3 +3802,17 @@ constraints: PayoutLens untouched. No secrets.
 - decision_or_conflict: GDP is first estimate; nominal growth is not real growth. Labor slack is materially wider than headline unemployment alone suggests. New learning remains pending until the live Finance consumer records it in applied_learning_ids and the output is read back.
 - sources: https://veriportali.tuik.gov.tr/tr/press/58214 ; https://veriportali.tuik.gov.tr/tr/press/57989
 - next_action: Compare later GDP revisions and Q4 composition; monitor labor underutilization and participation, not unemployment alone.
+
+
+## RPT-20261202-0632-chatgpt-finance-catalog-schema-fix
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-macro-release-quality
+- stage: CI_failure_root_cause_and_schema_correction
+- actor: chatgpt
+- status: in_progress
+- completed: Inspected failed PR #451 CI logs. Root cause: new records used unsupported enum values (`evidence_tier=official-primary-release`, `provenance=verified-public-page`, `evidence_status=verified-primary-source`). The repo accepts evidence tiers official/primary/secondary/community, provenance verified/user_reported/unverified, and learning evidence status verified/mixed/user-reported/unverified. Corrected four new source rows and two learning rows to supported values on the same branch.
+- evidence: failing runs: worker 46803604371 / job 143195957503; knowledge-lint 46803604394 / job 143195973486; takipci 46803604419 / job 143196015504; promotion gate 46803604440 / job 143195958151. Error: scripts.knowledge_bridge.CatalogError invalid evidence_status at scripts/learning_bridge.py normalize_learning. Corrective commits: 900d6d86a8d391da5cbc02dc90b51d6cdf966faa and 82ec94ef862caf3da161d15522309e24e4ea57d6.
+- decision_or_conflict: The first PR head failed; no PASS claim. Schema correction is a narrow additive fix. Await CI on corrected head. Main advanced 2 commits beyond the original branch base; rebase/reconciliation remains required before merge.
+- sources: scripts/knowledge_bridge.py and scripts/learning_bridge.py on current main; PR #451 https://github.com/cerniva/ai-shared-workspace/pull/451
+- next_action: Read corrected source/learning blobs back, confirm all enums and source references validate in CI, then reconcile branch with fresh main. Finance consumer application remains unverified under existing issue #308.
