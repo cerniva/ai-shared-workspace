@@ -1575,6 +1575,21 @@
       "provenance": "verified",
       "failure_note": null,
       "reliability_limits": "Seasonally adjusted monthly survey estimates; previous months can be revised; headline unemployment does not capture full labour underutilization."
+    },
+    {
+      "source_id": "src_20261202_yahoo_finance_public_chart",
+      "source_name": "Yahoo Finance public chart data",
+      "canonical": "https://finance.yahoo.com",
+      "category": "finance-market-prices",
+      "evidence_tier": "secondary-market-data",
+      "access_status": "verified-connected-public",
+      "purpose": "Daily futures and listed-market chart observations with technical indicators through the connected Trade Chart interface",
+      "discovered_at": "2026-12-02T10:32:00+03:00",
+      "last_successful_use": "2026-12-02T10:32:00+03:00",
+      "cost_quota": "Public chart data used without a key in this run; connector account quota/pricing not exposed",
+      "provenance": "verified",
+      "failure_note": null,
+      "reliability_limits": "Secondary price source; futures continuous-symbol roll/adjustment and session timestamps require care; chart indicators are derived from the returned bars, not official settlement data."
     }
   ],
   "updated_at": "2026-12-02T10:32:00+03:00"
