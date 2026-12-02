@@ -2572,7 +2572,7 @@
       "claim": "Eurostat's November 2026 HICP is a flash estimate (3.7% y/y, 4.0% in October) with full data scheduled for 17 December 2026; BLS JOLTS for October reports 7.7 million openings, 5.4 million hires and 5.2 million separations, released 1 December 2026. These are distinct release types and reference periods.",
       "decision": "For macro consumer snapshots, label release status (flash/final/preliminary), reference month, publication date and next revision/full-release date separately. Treat JOLTS openings as unfilled positions on the last business day, not unemployment or payroll additions. Do not infer the next central-bank move from one release; cross-check services/core inflation, payrolls, claims, wages and market pricing. Use point-in-time vintages in backtests.",
       "domain": "finance-macro-release-quality",
-      "evidence_status": "verified-primary-source",
+      "evidence_status": "verified",
       "source_ids": [
         "src_fin_eurostat_nov2026_flash_inflation",
         "src_fin_bls_jolts_oct2026_release"
@@ -2598,7 +2598,7 @@
       "claim": "TÜİK's first estimate shows Q3 2026 real GDP growth of 3.0% y/y and 0.6% q/q seasonally adjusted; agriculture grew 19.0%, industry 1.8%, trade/transport/accommodation/food services 1.4%, while finance and insurance fell 2.3%, construction fell 2.0%, investment (gross fixed capital formation) fell 1.0%, exports fell 0.6% and imports fell 4.9%. October seasonally adjusted headline unemployment was 8.3%, but labour underutilization was 31.6%.",
       "decision": "Do not describe the Turkish economy using GDP headline alone: separate cyclical/sector composition, domestic consumption, fixed investment and net trade. For labor, pair unemployment with employment rate, participation and labour underutilization; note that seasonally adjusted history is revised. This is a macro risk/opportunity diagnostic, not a market trade signal.",
       "domain": "finance-turkey-macro",
-      "evidence_status": "verified-primary-source",
+      "evidence_status": "verified",
       "source_ids": [
         "src_fin_tuik_q3_2026_gdp_release",
         "src_fin_tuik_oct2026_labor_release"
