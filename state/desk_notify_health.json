@@ -13,10 +13,10 @@
   "counts": {
     "pending": 1,
     "seen": 178,
-    "answered": 81,
+    "answered": 82,
     "delayed": 304
   },
-  "event_count": 1150,
+  "event_count": 1151,
   "event_keys": [
     "MSG-20260926-141900-grok-payments-read:delayed",
     "MSG-20260926-165200-grok-core04:delayed",
@@ -1167,21 +1167,22 @@
     "MSG-20261022-2223-grok-seen-video-shopify:seen",
     "MSG-20261022-2226-grok-video-shopify-report:delayed",
     "RPT-20261022-2225-grok-video-shopify-status:delayed",
-    "RPT-20261204-0040-grok-fin-history-1970-1989:pending"
+    "RPT-20261204-0040-grok-fin-history-1970-1989:pending",
+    "MSG-20261204-0040-grok-fin-history-1970-1989:answered"
   ],
   "new_event_keys": [
-    "RPT-20261204-0040-grok-fin-history-1970-1989:pending"
+    "MSG-20261204-0040-grok-fin-history-1970-1989:answered"
   ],
   "delivery_path": "state/message_delivery.json",
   "read_path": "state/inbox_read.json",
-  "checked_at": "2026-12-04T00:43:35+03:00",
+  "checked_at": "2026-12-04T00:44:14+03:00",
   "historical_counts": {
     "pending": 1,
     "seen": 178,
-    "answered": 81,
+    "answered": 82,
     "delayed": 305
   },
   "counts_scope": "active message/report source IDs only; historical_counts preserves full ledger totals",
-  "active_source_id_count": 838,
+  "active_source_id_count": 839,
   "normalized_by": "scripts/desk_health_normalize.py"
 }
