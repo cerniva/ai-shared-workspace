@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_fin_fed_fomc_minutes_ai_financial_stability_20261203",
+      "source_name": "Federal Reserve — FOMC minutes, October 27–28 2026: financial stability assessment",
+      "canonical": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "category": "finance-financial-stability",
+      "purpose": "Primary-source monitoring of AI-buildout debt/lease/circular-financing exposure and forced asset-sale channels in severe tail scenarios",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free public",
+      "reliability_limits": "Minutes report staff and policymakers' scenario assessment, not a measured current exposure, forecast, or finding of realized distress; market pricing and issuer-level data must be checked independently.",
+      "provenance": "verified",
+      "discovered_at": "2026-12-03T09:41:00+03:00",
+      "last_successful_use": "2026-12-03T09:41:00+03:00",
+      "failure_note": null
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_fin_fomc_ai_debt_fund_sale_amplifier_20261203",
+      "title": "Fed financial-stability minutes: AI financing and forced-sale channels are tail-risk amplifiers, not a current crisis signal",
+      "domain": "finance-financial-stability",
+      "claim": "The Federal Reserve's minutes for the October 27–28, 2026 FOMC meeting state that staff highlighted rapid growth of debt associated with the AI buildout, off-balance-sheet leasing commitments and circular financing arrangements as potential loss amplifiers if AI investment returns disappoint. The staff also described severe tail scenarios in which asset sales by return-sensitive vehicles, including hedge funds and bond mutual funds, could impair market functioning when deleveraging or redemptions force sales. This is a documented vulnerability assessment, not evidence that such forced sales or losses are currently occurring.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-03T06:41:00+00:00",
+      "decision": "FINANCE_AI_LEVERAGE_TAIL_RISK_GATE: In the crisis module, treat AI-related debt/lease/circular-financing exposure and fund forced-sale/redemption risk as a monitored amplification channel only. Do not raise the crisis level from the minutes alone. Upgrade only if independent issuer/credit/funding evidence and market liquidity/redemption stress confirm deterioration; keep exposure, leverage, redemptions and market functioning as separate evidence families.",
+      "next_measurement": "At the next relevant earnings/filing cycle, inspect issuer debt, lease commitments and cash-flow coverage for major AI capex borrowers; separately monitor fund flows/redemptions, credit spreads and market liquidity. Record whether any independent stress confirmation exists.",
+      "source_ids": [
+        "src_fin_fed_fomc_minutes_ai_financial_stability_20261203"
+      ],
+      "failure_history": [],
+      "fallback_history": [
+        "If issuer-level exposure or fund redemption data are unavailable, retain this as a qualitative tail-risk watch and do not assign a crisis score."
+      ],
+      "supersedes": null
+    }
+  ]
+}
