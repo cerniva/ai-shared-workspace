@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "purpose": "Primary FRED real yield series for 2010-2026 inflation-shock and gold/equity regime tests",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Daily TIPS yield starting 2003; unrevised market pricing.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED DFII10: 10-Year Treasury Inflation-Indexed Security Yield",
+      "canonical": "https://fred.stlouisfed.org/series/DFII10",
+      "evidence_tier": "official",
+      "source_id": "src_a7c576014bb28ec2",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary Fed stress index showing calm reading (-0.44) before March 2023 regional bank shock",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Weekly composite index; did not flag duration/deposit stress before SVB.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED STLFSI4: St. Louis Fed Financial Stress Index",
+      "canonical": "https://fred.stlouisfed.org/series/STLFSI4",
+      "evidence_tier": "official",
+      "source_id": "src_0738b14f331645b3",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary Fed balance sheet series tracking QE/QT and 2020-03-23 backstop liquidity inflection",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Weekly H.4.1 release; official Federal Reserve data.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED WALCL: Federal Reserve Total Assets",
+      "canonical": "https://fred.stlouisfed.org/series/WALCL",
+      "evidence_tier": "official",
+      "source_id": "src_5c84ccd12d9fec0c",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary Fed H.8 bank deposits series for monitoring duration/deposit-run risk during rate hikes",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Weekly H.8 release with ~1-week publication lag.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED DPSACBW027SBOG: Deposits, All Commercial Banks (H.8)",
+      "canonical": "https://fred.stlouisfed.org/series/DPSACBW027SBOG",
+      "evidence_tier": "official",
+      "source_id": "src_7e73ee81f578352f",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary BLS/FRED payrolls series for 2020 COVID real-time ALFRED vintage comparison",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Monthly series subject to benchmark and monthly revisions.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED PAYEMS: Total Nonfarm Payrolls (with ALFRED vintages)",
+      "canonical": "https://fred.stlouisfed.org/series/PAYEMS",
+      "evidence_tier": "official",
+      "source_id": "src_d37a716ae75fd6db",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary BEA/FRED real GDP series showing 2022 technical-recession ALFRED vintage revisions",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Quarterly series with substantial advance/second/third and annual revisions.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED GDPC1: Real Gross Domestic Product (with ALFRED vintages)",
+      "canonical": "https://fred.stlouisfed.org/series/GDPC1",
+      "evidence_tier": "official",
+      "source_id": "src_40fce44b3c0f8eec",
+      "last_successful_use": null,
+      "failure_note": null
+    },
+    {
+      "purpose": "Primary yield-curve spread series across 2010-2026 inversion and false-positive red-team tests",
+      "access_status": "verified-public",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "reliability_limits": "Daily constant-maturity spread; unrevised market pricing.",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "provenance": "verified",
+      "source_name": "FRED T10Y2Y: 10-Year Treasury Constant Maturity Minus 2-Year",
+      "canonical": "https://fred.stlouisfed.org/series/T10Y2Y",
+      "evidence_tier": "official",
+      "source_id": "src_0ee5139327303384",
+      "last_successful_use": null,
+      "failure_note": null
+    }
+  ],
+  "learnings": [
+    {
+      "decision": "REGIME_TAGGED_MULTI_INDICATOR_2010_2026: Require multi-indicator confirmation plus explicit regime tags (inflation vs liquidity vs growth shock) and invalidation thresholds (36m equity-bond correlation flip, CB backstop) instead of single-factor rules.",
+      "title": "2010-2026 red-team: Inflation shocks break 60/40 correlation while liquidity shocks reverse on central-bank backstops",
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "evidence_status": "verified",
+      "outcome": "pending",
+      "provenance": "verified",
+      "claim": "Live FRED/market evidence for 2010-2026 shows inflation/real-rate shocks (2022) hit stocks and bonds together while energy and USD gain; acute liquidity shocks (2020-03) hit even IG credit (LQD -21.8%) and gold (GLD -12.5%) in the first 2-4 weeks before central-bank backstops (2020-03-23, 2012-07-26 Draghi) trigger the strongest +12m risk-asset rebounds. Single-variable anchors (gold vs real yields, BTC as digital gold, curve inversion -> recession) broke down across 2010-2026.",
+      "next_measurement": "Calibrate live macro-radar [H] thresholds against 1970-2026 regime reaction windows.",
+      "domain": "finance-history",
+      "failure_history": [],
+      "fallback_history": [],
+      "plan_tags": [
+        "finance"
+      ],
+      "source_ids": [
+        "src_0ee5139327303384",
+        "src_5c84ccd12d9fec0c",
+        "src_a7c576014bb28ec2"
+      ],
+      "supersedes": null,
+      "learning_id": "learn_767c3846c47dd30b"
+    },
+    {
+      "decision": "DURATION_RISK_AND_PIT_2010_2026: Pair financial stress indexes with 6m policy-rate velocity, 2Y yields, and H.8 bank deposit flows; enforce ALFRED point-in-time vintages for all macro-based backtests.",
+      "title": "2010-2026 red-team: Rapid rate hikes create hidden bank duration risk despite calm stress indexes, and ALFRED vintages are mandatory",
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "evidence_status": "verified",
+      "outcome": "pending",
+      "provenance": "verified",
+      "claim": "Before the March 2023 US regional bank crisis, STLFSI4 stood at a calm -0.44 while KRE plunged -36.9% under rapid DFF hikes, deep curve inversion, and H.8 deposit outflows (DPSACBW027SBOG). ALFRED vintage checks confirm real-time macro prints differ materially from revised data (2022 technical-recession GDP readings; April 2020 PAYEMS -20,500k real-time -> -20,679k -> -20,469k today), proving non-PIT macro backtests carry look-ahead bias.",
+      "next_measurement": "Verify PIT vintage handling in scripts/finance_history.py before promoting any calibrated radar thresholds.",
+      "domain": "finance-history",
+      "failure_history": [],
+      "fallback_history": [],
+      "plan_tags": [
+        "finance"
+      ],
+      "source_ids": [
+        "src_0738b14f331645b3",
+        "src_40fce44b3c0f8eec",
+        "src_7e73ee81f578352f",
+        "src_d37a716ae75fd6db"
+      ],
+      "supersedes": null,
+      "learning_id": "learn_7b6a291ade26561f"
+    }
+  ]
+}
