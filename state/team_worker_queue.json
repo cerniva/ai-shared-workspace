@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "handoff_id": "HO-IMP-20261203-fail-worker-orchestration-tests",
+      "task": "[.github/workflows/worker-orchestration-tests.yml] 'worker-orchestration-tests' basarisizlik orani %82 (31/38). Son kirik kosularin logundaki ilk hatayi duzelt; flaky adima retry/timeout ekle.",
+      "source": "improvement-bot",
+      "ts": "2026-12-03T05:16:47+00:00"
+    }
+  ]
+}
