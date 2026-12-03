@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_b8b3d6169279421f",
+      "source_name": "FRED — Producer Price Index by Commodity: All Commodities (PPIACO)",
+      "canonical": "https://fred.stlouisfed.org/series/PPIACO",
+      "category": "finance-macro-radar",
+      "purpose": "Primary FRED series for US all-commodities PPI inflation early warning",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Monthly series; subject to revision and energy base effects.",
+      "discovered_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_6a9c4d75d9e2b7d2",
+      "source_name": "FRED / IMF IFS — Reserves Excluding Gold for Republic of Türkiye (TRESEGTRM052N)",
+      "canonical": "https://fred.stlouisfed.org/series/TRESEGTRM052N",
+      "category": "finance-turkiye-macro-radar",
+      "purpose": "Primary IMF IFS series via FRED for Türkiye total reserves excluding gold",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Monthly with ~1 month lag; weekly TCMB gross/net reserves require EVDS key.",
+      "discovered_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_95d38296b597018c",
+      "source_name": "FRED — Nominal Broad U.S. Dollar Index (DTWEXBGS)",
+      "canonical": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "category": "finance-fx-radar",
+      "purpose": "Primary Federal Reserve broad trade-weighted US dollar index for EM/commodity dollar-squeeze tracking",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Published with multi-day lag; intraday DXY quotes are secondary.",
+      "discovered_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_77204a59da1f9108",
+      "source_name": "FRED — Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)",
+      "canonical": "https://fred.stlouisfed.org/series/DGS10",
+      "category": "finance-rates-radar",
+      "purpose": "Primary Federal Reserve H.15 10-year Treasury yield series for rate-shock and duration risk monitoring",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Daily business-day series; intraday yields are secondary.",
+      "discovered_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "title": "Live radar baseline (2026-12-04): US PPIACO +12.79% YoY and DGS10 5.07% signal elevated inflation-rate pressure with uncalibrated thresholds",
+      "domain": "finance-live-radar",
+      "claim": "Verified FRED data pulled 2026-12-04 shows US PPIACO at 293.921 in Oct 2026 (+12.79% YoY, -0.19% MoM) and 10Y Treasury yield DGS10 at 5.07% on 2026-12-02, alongside broad dollar DTWEXBGS at 123.99 on 2026-11-27 (+4.7% in 3m). Current warning/critical thresholds are initial rule-based hypotheses ([H]) not yet backtest-calibrated.",
+      "evidence_status": "verified",
+      "decision": "RADAR_INFLATION_RATE_WATCH: Monitor consecutive monthly PPIACO prints (invalidation if MoM >= +1% for 2 straight months) and DGS10 vs 5.31% 1y high / 4.75% cool-off before treating rule-based alerts as calibrated trade signals; keep secondary Yahoo quotes (DXY/COMEX/BIST) separate from official FRED series.",
+      "outcome": "pending",
+      "next_measurement": "Re-evaluate on next FRED monthly PPIACO release and calibrate thresholds with reaction_windows.py on 1970–2026 data.",
+      "learned_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_b8b3d6169279421f",
+        "src_77204a59da1f9108",
+        "src_95d38296b597018c"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_1a4bf654ad0ea782"
+    },
+    {
+      "title": "Live radar baseline (2026-12-04): Türkiye reserves ex-gold (TRESEGTRM052N) fell -19.3% in 2 months ahead of 10 Dec 2026 TCMB MPC",
+      "domain": "finance-live-radar",
+      "claim": "Verified IMF IFS series TRESEGTRM052N via FRED (pulled 2026-12-04) shows Republic of Türkiye reserves excluding gold at 56,122M USD in Oct 2026, down -19.3% from 69,586M USD in Aug 2026 (Sep 58,975M USD). Combined with broad USD strength (DTWEXBGS 123.99), this triggers the initial uncalibrated [H] critical reserve-drawdown rule ahead of the 2026-12-10 TCMB MPC.",
+      "evidence_status": "verified",
+      "decision": "RADAR_TURKIYE_RESERVE_WATCH: Track November TRESEGTRM052N and official TCMB 2026-12-10 MPC policy decision/statement for confirmation of FX/funding stress on TL bonds, banks, and Eurobonds; invalidation requires two consecutive monthly reserve increases. Keep unverified news and secondary Yahoo BIST/USDTRY quotes explicitly marked non-primary.",
+      "outcome": "pending",
+      "next_measurement": "Verify 2026-12-10 TCMB MPC official press release and next monthly TRESEGTRM052N observation.",
+      "learned_at": "2026-12-04T01:12:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_6a9c4d75d9e2b7d2",
+        "src_95d38296b597018c"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_3b1a979651abfca3"
+    }
+  ]
+}
