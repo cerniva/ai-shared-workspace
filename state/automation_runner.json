@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T05:46:05+00:00",
+  "generated_at": "2026-12-03T07:16:33+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 46774115333,
+          "id": 47039886026,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-01T23:54:25Z",
+          "created_at": "2026-12-03T05:04:25Z",
           "event": "schedule"
         }
       },
@@ -58,10 +58,10 @@
     "knowledge": {
       "workflows": {
         "knowledge-promote.yml": {
-          "id": 46115557941,
+          "id": 46822471336,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-11-28T06:12:49Z",
+          "created_at": "2026-12-02T06:09:44Z",
           "event": "push"
         }
       },
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 46593795496,
+          "id": 46822471240,
           "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-01T06:52:11Z",
-          "event": "workflow_dispatch"
+          "conclusion": "failure",
+          "created_at": "2026-12-02T06:09:44Z",
+          "event": "push"
         },
         "handoff-audit.yml": {
-          "id": 46778231695,
+          "id": 46980725794,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-02T00:21:51Z",
+          "created_at": "2026-12-02T22:02:06Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 46779396460,
+          "id": 46981919055,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-02T00:30:01Z",
+          "created_at": "2026-12-02T22:08:52Z",
           "event": "schedule"
         }
       },
