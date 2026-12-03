@@ -1328,6 +1328,17 @@
       "status": "open",
       "created_at": "2026-12-01T23:59:44+00:00",
       "updated_at": "2026-12-01T23:59:44+00:00"
+    },
+    {
+      "id": "HO-IMP-20261203-fail-worker-orchestration-tests",
+      "from": "grok",
+      "to": "auditor",
+      "task": "[.github/workflows/worker-orchestration-tests.yml] 'worker-orchestration-tests' basarisizlik orani %82 (31/38). Son kirik kosularin logundaki ilk hatayi duzelt; flaky adima retry/timeout ekle.",
+      "reason_cannot_do": "improvement-bot gunluk hizlandirma onerisi; uygulama team-worker'a (repository_dispatch team-work)",
+      "evidence": "state/improvement_report.json day=20261203 key=fail-worker-orchestration-tests",
+      "status": "open",
+      "created_at": "2026-12-03T05:15:21+00:00",
+      "updated_at": "2026-12-03T05:15:21+00:00"
     }
   ]
 }
