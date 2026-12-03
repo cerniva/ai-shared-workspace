@@ -200,8 +200,10 @@ class CommsWatchTests(unittest.TestCase):
     def test_real_chatgpt_file_parses(self):
         parsed = cw.parse_chatgpt_messages((ROOT / "messages/chatgpt-to-grok.md").read_text(encoding="utf-8"))
         self.assertTrue(parsed)
-        # ChatGPT desk file may carry MSG- messages and RPT- report blocks (desk_bridge treats RPT- as team-reports).
-        self.assertTrue(all(p["message_id"].startswith(("MSG-", "RPT-")) for p in parsed))
+        # The append-only desk may contain routine MSG/RPT records and typed
+        # research handoffs such as FIN-HISTORY-*. Preserve every non-empty ID.
+        self.assertTrue(all(p["message_id"] for p in parsed))
+        self.assertIn("FIN-HISTORY-1970-1989-GROK-20261201", {p["message_id"] for p in parsed})
 
     def test_telegram_handoff_not_redispatched(self):
         self.write([item("TG-20261010-010000", minutes=20), item("HO-live", minutes=20)])
