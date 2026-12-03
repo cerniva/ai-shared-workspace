@@ -1225,6 +1225,29 @@
       "title": "Shopify session metrics need a post-2026-09-23 baseline"
     },
     {
+      "claim": "Live FRED/market evidence for 2010-2026 shows inflation/real-rate shocks (2022) hit stocks and bonds together while energy and USD gain; acute liquidity shocks (2020-03) hit even IG credit (LQD -21.8%) and gold (GLD -12.5%) in the first 2-4 weeks before central-bank backstops (2020-03-23, 2012-07-26 Draghi) trigger the strongest +12m risk-asset rebounds. Single-variable anchors (gold vs real yields, BTC as digital gold, curve inversion -> recession) broke down across 2010-2026.",
+      "decision": "REGIME_TAGGED_MULTI_INDICATOR_2010_2026: Require multi-indicator confirmation plus explicit regime tags (inflation vs liquidity vs growth shock) and invalidation thresholds (36m equity-bond correlation flip, CB backstop) instead of single-factor rules.",
+      "domain": "finance-history",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "learning_id": "learn_767c3846c47dd30b",
+      "next_measurement": "Calibrate live macro-radar [H] thresholds against 1970-2026 regime reaction windows.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_0ee5139327303384",
+        "src_5c84ccd12d9fec0c",
+        "src_a7c576014bb28ec2"
+      ],
+      "supersedes": null,
+      "title": "2010-2026 red-team: Inflation shocks break 60/40 correlation while liquidity shocks reverse on central-bank backstops"
+    },
+    {
       "claim": "YouTube Analytics subscribedStatus has SUBSCRIBED and UNSUBSCRIBED values that reflect subscription state at the time the user activity occurs. Channel reports can pair that dimension with engagedViews, views, estimatedMinutesWatched, averageViewDuration and averageViewPercentage only in documented combinations. The split is audience context, not proof that subscribing caused retention or watch time.",
       "decision": "SUBSCRIBED_STATUS_CONTEXT_GATE: after analytics maturity, compare like-for-like engaged viewing and watch-time quality for SUBSCRIBED versus UNSUBSCRIBED viewers only when an authorized report supports the combination. Keep the segment label and date window. Do not infer the split from public views or claim algorithmic causality.",
       "domain": "youtube-shorts-analytics",
@@ -1246,6 +1269,30 @@
       ],
       "supersedes": null,
       "title": "Subscribed status is audience context, not causality"
+    },
+    {
+      "claim": "Before the March 2023 US regional bank crisis, STLFSI4 stood at a calm -0.44 while KRE plunged -36.9% under rapid DFF hikes, deep curve inversion, and H.8 deposit outflows (DPSACBW027SBOG). ALFRED vintage checks confirm real-time macro prints differ materially from revised data (2022 technical-recession GDP readings; April 2020 PAYEMS -20,500k real-time -> -20,679k -> -20,469k today), proving non-PIT macro backtests carry look-ahead bias.",
+      "decision": "DURATION_RISK_AND_PIT_2010_2026: Pair financial stress indexes with 6m policy-rate velocity, 2Y yields, and H.8 bank deposit flows; enforce ALFRED point-in-time vintages for all macro-based backtests.",
+      "domain": "finance-history",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "learning_id": "learn_7b6a291ade26561f",
+      "next_measurement": "Verify PIT vintage handling in scripts/finance_history.py before promoting any calibrated radar thresholds.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_0738b14f331645b3",
+        "src_40fce44b3c0f8eec",
+        "src_7e73ee81f578352f",
+        "src_d37a716ae75fd6db"
+      ],
+      "supersedes": null,
+      "title": "2010-2026 red-team: Rapid rate hikes create hidden bank duration risk despite calm stress indexes, and ALFRED vintages are mandatory"
     },
     {
       "claim": "A digital product can be planned and quality-checked locally without Gumroad login, API token, payment setup, or publishing; live Gumroad product creation and sales metrics cannot be verified without account access.",
@@ -2781,5 +2828,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:18:37+00:00"
+  "updated_at": "2026-12-03T22:19:08+00:00"
 }

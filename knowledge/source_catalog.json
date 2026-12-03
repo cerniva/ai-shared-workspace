@@ -48,6 +48,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/STLFSI4",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed stress index showing calm reading (-0.44) before March 2023 regional bank shock",
+      "reliability_limits": "Weekly composite index; did not flag duration/deposit stress before SVB.",
+      "source_id": "src_0738b14f331645b3",
+      "source_name": "FRED STLFSI4: St. Louis Fed Financial Stress Index"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/reporting/revision_history",
       "category": "youtube-shorts-analytics",
       "cost_quota": "free public documentation; no API credit used",
@@ -135,6 +150,21 @@
       "reliability_limits": "Fetched page was truncated after variants; sales/webhook sections need a separate read.",
       "source_id": "src_0c18ae9733064295",
       "source_name": "Gumroad API documentation"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/T10Y2Y",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary yield-curve spread series across 2010-2026 inversion and false-positive red-team tests",
+      "reliability_limits": "Daily constant-maturity spread; unrevised market pricing.",
+      "source_id": "src_0ee5139327303384",
+      "source_name": "FRED T10Y2Y: 10-Year Treasury Constant Maturity Minus 2-Year"
     },
     {
       "access_status": "verified-public",
@@ -453,6 +483,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/GDPC1",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BEA/FRED real GDP series showing 2022 technical-recession ALFRED vintage revisions",
+      "reliability_limits": "Quarterly series with substantial advance/second/third and annual revisions.",
+      "source_id": "src_40fce44b3c0f8eec",
+      "source_name": "FRED GDPC1: Real Gross Domestic Product (with ALFRED vintages)"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/analytics/metrics",
       "category": "youtube-shorts-analytics",
       "cost_quota": "free public documentation; no API credit used",
@@ -663,6 +708,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/WALCL",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed balance sheet series tracking QE/QT and 2020-03-23 backstop liquidity inflection",
+      "reliability_limits": "Weekly H.4.1 release; official Federal Reserve data.",
+      "source_id": "src_5c84ccd12d9fec0c",
+      "source_name": "FRED WALCL: Federal Reserve Total Assets"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://support.google.com/youtube/answer/12220281",
       "category": "youtube-shorts-analytics",
       "cost_quota": "free public documentation; no API credit used",
@@ -870,6 +930,21 @@
       "reliability_limits": "Playwright recommends trace on first retry for CI tests. Trace data improves diagnosis but does not fix flaky behavior, and traces can contain page snapshots/screenshots or sensitive page state, so retention/upload must follow secret/privacy rules.",
       "source_id": "src_7da8b77b5544370e",
       "source_name": "Playwright Trace Viewer and CI tracing"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/DPSACBW027SBOG",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed H.8 bank deposits series for monitoring duration/deposit-run risk during rate hikes",
+      "reliability_limits": "Weekly H.8 release with ~1-week publication lag.",
+      "source_id": "src_7e73ee81f578352f",
+      "source_name": "FRED DPSACBW027SBOG: Deposits, All Commercial Banks (H.8)"
     },
     {
       "access_status": "verified-public",
@@ -1278,6 +1353,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/DFII10",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FRED real yield series for 2010-2026 inflation-shock and gold/equity regime tests",
+      "reliability_limits": "Daily TIPS yield starting 2003; unrevised market pricing.",
+      "source_id": "src_a7c576014bb28ec2",
+      "source_name": "FRED DFII10: 10-Year Treasury Inflation-Indexed Security Yield"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://api.coingecko.com/api/v3/global",
       "category": "finance-crypto-data",
       "cost_quota": "free public, rate-limited",
@@ -1590,6 +1680,21 @@
       "reliability_limits": "High-level institutional chronology; exact 24 January 1980 Official Gazette rate decree requires separate primary lookup.",
       "source_id": "src_d2164ca5d1f97ac8",
       "source_name": "TCMB — Banka Hakkında Tarihçe"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/PAYEMS",
+      "category": "finance-history-2010-2026",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BLS/FRED payrolls series for 2020 COVID real-time ALFRED vintage comparison",
+      "reliability_limits": "Monthly series subject to benchmark and monthly revisions.",
+      "source_id": "src_d37a716ae75fd6db",
+      "source_name": "FRED PAYEMS: Total Nonfarm Payrolls (with ALFRED vintages)"
     },
     {
       "access_status": "verified-public",
@@ -1907,5 +2012,5 @@
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
     }
   ],
-  "updated_at": "2026-12-03T22:18:37+00:00"
+  "updated_at": "2026-12-03T22:19:08+00:00"
 }
