@@ -763,6 +763,29 @@
       "title": "Cerno Shorts: football and aviation topic tests from 28-day snapshot"
     },
     {
+      "claim": "Verified IMF, World Bank P-4188-TU, and TCMB records document that Türkiye accumulated ~7.2B USD in short-term external debt by end-1978 alongside convertible lira/Dresdner liabilities and payment arrears, leading to a severe balance-of-payments stop and the 24 January 1980 stabilization and FX regime shift.",
+      "decision": "EARLY_WARNING_TURKIYE_FX_STRESS: Monitor short-term external debt rollover ratio, reserve adequacy, and inflation-FX divergence as leading indicators for Türkiye FX/rate regime shifts; evaluate all domestic asset reactions in both nominal TL, USD, and CPI-deflated real terms. Note: historical narrative is verified, while 1970s domestic asset return series remain pending primary data.",
+      "domain": "finance-history-early-warning",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "learning_id": "learn_5a1d43ac4cc83b7b",
+      "next_measurement": "Locate primary Official Gazette / TCMB archive for the exact 24 January 1980 FX decree and add TL/USD/real deflator helpers to scripts/finance_history.py.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_6d6eb85329e6f2f4",
+        "src_d2164ca5d1f97ac8",
+        "src_fe32b48f20adb755"
+      ],
+      "supersedes": null,
+      "title": "Türkiye 1977–1980 external maturity squeeze shows short-term FX debt and arrears precede sudden FX regime breaks"
+    },
+    {
       "claim": "After the 2026-08-27 public view alignment, public views count from the first frame and must not be used as a substitute for engagedViews in quality or monetization comparisons.",
       "decision": "PUBLIC_VS_ENGAGED_VIEW_GATE: use public views for reach/start exposure and engagedViews plus AVD/APV/retention for quality; store metric name and definition date.",
       "domain": "youtube-shorts-analytics",
@@ -1032,6 +1055,30 @@
       "title": "Federal Reserve Board: approval of Mutual Federal Bancorp, MHC / MFB Bancorp, Inc. applications (Order orders20261109a)"
     },
     {
+      "claim": "Verified 1971–1979 Fed History and NBER w10855 evidence shows that stagflation was not caused by oil embargoes alone: dollar convertibility suspension, expansionary demand, and eroding policy credibility preceded the 1973–74 and 1978–79 oil jumps. Oil benchmark figures also diverge by series definition (Fed History 2.90–11.65 USD vs FRED WTISPLC 4.31–10.11 USD).",
+      "decision": "EARLY_WARNING_STAGFLATION_REACTION: Track point-in-time CPI acceleration, FX regime stress, and energy supply bottlenecks jointly before a shock peaks. Separate historical narrative from quantitative return claims until primary gold/equity series are verified; never assume nominal bonds hedge supply-driven inflation.",
+      "domain": "finance-history-early-warning",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "learning_id": "learn_70eb8d5050d4485d",
+      "next_measurement": "Backtest point-in-time CPIAUCSL + WTISPLC + DGS10 early-warning thresholds on 1970–1989 with time-varying TB3MS risk-free rate once PR #457 and quant series are integrated.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_3e5fe1b083c6052d",
+        "src_7edeef90e587d8d3",
+        "src_838628dda156f1bd",
+        "src_c31d3997e81006ea"
+      ],
+      "supersedes": null,
+      "title": "1971–1979 Bretton Woods break and oil shocks: separate supply shock from pre-existing monetary inflation"
+    },
+    {
       "claim": "YouTube Help 'Get started creating YouTube Shorts' (fetched 2026-10-10) says Shorts can be up to 3 minutes, uploads max 1080p, titles max 100 characters; since 2025-03-31 Shorts views count every play or replay with no minimum watch time while the old metric is kept as Engaged views; YPP via Shorts needs 1,000 subscribers and 10 million qualified Shorts views in the last 90 days; the upload flow has a Get feedback button analysing hook and pacing.",
       "decision": "Track growth on Engaged views (not raw views) and on qualified Shorts views toward the 10M/90-day YPP gate; render at 1080p; keep titles <=100 chars; use the in-app Get feedback hook/pacing check before upload. Follow blog.youtube RSS and the YouTube Creators feed for feature changes.",
       "domain": "youtube-shorts-growth",
@@ -1284,6 +1331,30 @@
       ],
       "supersedes": null,
       "title": "GitHub changelog feed: Webhook IP ranges added to the Meta API"
+    },
+    {
+      "claim": "Verified Fed History and BIS 1982–1983 Annual Reports document that the October 1979 US monetary tightening raised real USD borrowing costs sharply, turning 1970s petrodollar bank lending into a sovereign rollover crisis culminating in Mexico's August 1982 moratorium.",
+      "decision": "EARLY_WARNING_RATE_SHOCK_CONTAGION: When core central-bank real policy rates surge alongside high short-term/floating-rate USD external debt in emerging markets, flag sovereign rollover and EM currency/credit stress early and test defensive USD liquidity or cross-asset hedges using point-in-time release dates.",
+      "domain": "finance-history-early-warning",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "learning_id": "learn_842a7c2e36ffd7ed",
+      "next_measurement": "Validate post-known_at +1m/+3m/+6m/+12m cross-asset reaction windows once PR #457 and time-varying rf helpers land.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_27bc649a2de5cc1c",
+        "src_962c94fdec42c3e4",
+        "src_c30729fbcb082fd6",
+        "src_ec56e4b6d6c54bb5"
+      ],
+      "supersedes": null,
+      "title": "1979–1982 Volcker rate shock transmitted into emerging-market sovereign debt crises via floating-rate USD debt"
     },
     {
       "claim": "GitHub changelog page 2026-11-03-github-desktop-adds-short-lived-authentication-tokens (dated November 2, 2026, Improvement; feed pubDate Tue, 03 Nov 2026 07:55:58 +0000; read 2026-11-04, HTTP 200) states that when signing in to GitHub Desktop 3.6.10 or later, eligible accounts can use short-lived, automatically refreshing authentication tokens, refreshed by Desktop for GitHub API requests and Git operations. Rollout is gradual on github.com including GitHub Enterprise Cloud, not available to everyone yet, and excludes GitHub Enterprise Server. Existing sessions stay signed in after upgrading and existing tokens are not automatically migrated; short-lived tokens are issued during sign-in once the rollout reaches the installation.",
@@ -2610,5 +2681,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-02T06:09:30+00:00"
+  "updated_at": "2026-12-03T21:47:05+00:00"
 }

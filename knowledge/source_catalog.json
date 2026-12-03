@@ -48,6 +48,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/oil-shock-of-1978-79",
+      "category": "finance-energy-inflation",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of the 1978–79 Iranian Revolution supply shock and second inflation wave",
+      "reliability_limits": "Historical narrative; pair with FRED CPIAUCSL and WTISPLC for quantitative series.",
+      "source_id": "src_09e0cb51ea511adc",
+      "source_name": "Federal Reserve History — Oil Shock of 1978–79"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/analytics-fields",
       "category": "shopify-analytics",
       "cost_quota": "public help page, no quota",
@@ -213,6 +228,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.bis.org/publications/annual-report-1983.pdf",
+      "category": "finance-sovereign-debt",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Contemporaneous BIS analysis of the 1982–83 international debt crisis and cross-border bank credit contraction",
+      "reliability_limits": "Annual report PDF; focuses on banking flows rather than daily market prices.",
+      "source_id": "src_27bc649a2de5cc1c",
+      "source_name": "BIS — 53rd Annual Report (1983)"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://support.google.com/youtube/answer/12257682",
       "category": "youtube-shopping",
       "cost_quota": "free public documentation; no API credit used",
@@ -285,6 +315,21 @@
       "reliability_limits": "Documents available creation/editing features, not causal retention gains from any editing technique. Feature availability can vary by device/app version/region; technique performance must be tested against owned analytics.",
       "source_id": "src_3bf49e7d372522c9",
       "source_name": "YouTube Enhance your Shorts editing tools"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+      "category": "finance-energy-inflation",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of the 1973–74 oil embargo, price jump, and inflation spillover",
+      "reliability_limits": "Oil price jump (2.90 to 11.65 USD) differs in benchmark definition from FRED WTISPLC (4.31 to 10.11 USD); keep series definitions separate.",
+      "source_id": "src_3e5fe1b083c6052d",
+      "source_name": "Federal Reserve History — Oil Shock of 1973–74"
     },
     {
       "access_status": "verified-public",
@@ -603,6 +648,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.imf.org/external/pubs/nft/2000/turkey/index.htm",
+      "category": "finance-turkiye-external-financing",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "IMF case study of Turkey's 1977–80 external financing crisis, Dresdner deposits, arrears, and 24 January 1980 stabilization",
+      "reliability_limits": "IMF country case; triangulate with World Bank P-4188-TU and TCMB historical records.",
+      "source_id": "src_6d6eb85329e6f2f4",
+      "source_name": "IMF — Financial Programming and Policy: The Case of Turkey"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api",
       "category": "system-github-inventory-completeness",
       "cost_quota": "free official documentation; no authenticated API usage or paid credit required",
@@ -678,6 +738,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/great-inflation",
+      "category": "finance-inflation-monetary-policy",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of 1965–1982 US inflation regime, policy lags, and credibility loss",
+      "reliability_limits": "Historical synthesis; pair with ALFRED real-time vintages to avoid look-ahead bias.",
+      "source_id": "src_7edeef90e587d8d3",
+      "source_name": "Federal Reserve History — The Great Inflation"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://help.shopify.com/en/manual/payments/third-party-providers/payment-gateway-availability",
       "category": "shopify-payments",
       "cost_quota": "free public documentation",
@@ -720,6 +795,21 @@
       "reliability_limits": "Dimension values describe the Reporting API schema. They are not this channel's device mix.",
       "source_id": "src_8114d88826736507",
       "source_name": "YouTube Reporting API dimensions"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "category": "finance-monetary-regime",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of the August 1971 Bretton Woods suspension and dollar-gold break",
+      "reliability_limits": "Historical narrative; cross-asset return series must be sourced separately.",
+      "source_id": "src_838628dda156f1bd",
+      "source_name": "Federal Reserve History — Nixon Ends Convertibility of U.S. Dollar to Gold"
     },
     {
       "access_status": "verified-public",
@@ -843,6 +933,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/recession-of-1981-82",
+      "category": "finance-monetary-policy",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of the Volcker disinflation tightening and 1981–82 contraction",
+      "reliability_limits": "Historical narrative; pair with FRED FEDFUNDS, GS10, UNRATE, and USREC.",
+      "source_id": "src_962c94fdec42c3e4",
+      "source_name": "Federal Reserve History — Recession of 1981–82"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://www.federalreserve.gov/feeds/press_all.xml",
       "category": "finance-news",
       "cost_quota": "free public feed; no API key",
@@ -900,6 +1005,21 @@
       "reliability_limits": "200 JSON from 2017-11-29; 2020-2025 coverage not verified",
       "source_id": "src_9bf84a2b744734a7",
       "source_name": "stablecoins.llama.fi (altseason input)"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+      "category": "finance-monetary-regime",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of the December 1971 realignment and its 1973 collapse",
+      "reliability_limits": "Historical narrative; does not provide monthly cross-asset price series.",
+      "source_id": "src_9d3604a0c6942515",
+      "source_name": "Federal Reserve History — The Smithsonian Agreement"
     },
     {
       "access_status": "verified-public",
@@ -1053,6 +1173,36 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis",
+      "category": "finance-sovereign-debt",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed History account of petrodollar recycling, US rate shock transmission, and the August 1982 Mexico moratorium",
+      "reliability_limits": "Historical synthesis; country-level sovereign spreads and equity series require separate primary datasets.",
+      "source_id": "src_c30729fbcb082fd6",
+      "source_name": "Federal Reserve History — Latin American Debt Crisis of the 1980s"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.nber.org/papers/w10855",
+      "category": "finance-energy-inflation",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "primary",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Red-team macroeconomic study separating oil supply shocks from pre-existing monetary/demand inflation drivers in the 1970s",
+      "reliability_limits": "Academic working paper; represents a prominent counter-argument to pure oil-shock explanations.",
+      "source_id": "src_c31d3997e81006ea",
+      "source_name": "NBER Working Paper 10855 — Barsky and Kilian (2004), Oil and the Macroeconomy Since the 1970s"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://support.google.com/youtube/answer/15424877?hl=en-GB",
       "category": "youtube-shorts-format-policy",
       "cost_quota": "free public documentation; no API credit used",
@@ -1203,6 +1353,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Banka%2BHakkinda/Tarihce",
+      "category": "finance-turkiye-monetary-policy",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Official Central Bank of the Republic of Türkiye historical overview covering the 1970s–1980s monetary and FX regime shift",
+      "reliability_limits": "High-level institutional chronology; exact 24 January 1980 Official Gazette rate decree requires separate primary lookup.",
+      "source_id": "src_d2164ca5d1f97ac8",
+      "source_name": "TCMB — Banka Hakkında Tarihçe"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://support.google.com/youtube/answer/10246996",
       "category": "youtube-analytics",
       "cost_quota": "free public documentation; no API credit used",
@@ -1338,6 +1503,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.bis.org/publications/annual-report-1982.pdf",
+      "category": "finance-global-macro",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Contemporaneous BIS analysis of 1981–82 global disinflation, high real rates, and international banking exposure",
+      "reliability_limits": "Annual report PDF; retrospective cross-checking needed for revised macro aggregates.",
+      "source_id": "src_ec56e4b6d6c54bb5",
+      "source_name": "BIS — 52nd Annual Report (1982)"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/v3/docs/videos/insert",
       "category": "youtube-shorts-upload",
       "cost_quota": "free public documentation; no API credit used",
@@ -1413,6 +1593,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://documents1.worldbank.org/curated/en/648401468174267608/pdf/multi_page.pdf",
+      "category": "finance-turkiye-external-sector",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "World Bank report on Turkey's 1970s external debt maturity squeeze (~7.2B USD short-term debt at end-1978) and 1978–80 restructuring",
+      "reliability_limits": "Retrospective annual-level report; does not contain monthly asset-price returns.",
+      "source_id": "src_fe32b48f20adb755",
+      "source_name": "World Bank — P-4188-TU Turkey Economic Stabilization and Structural Adjustment"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
       "category": "system-github-archive-integrity",
       "cost_quota": "free public docs; no API credits or secret",
@@ -1427,5 +1622,5 @@
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
     }
   ],
-  "updated_at": "2026-12-03T02:29:29+00:00"
+  "updated_at": "2026-12-03T21:47:05+00:00"
 }
