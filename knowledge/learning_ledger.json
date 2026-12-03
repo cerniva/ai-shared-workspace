@@ -200,6 +200,29 @@
       "title": "PR test merge refs need current-main parent SHA verification"
     },
     {
+      "claim": "Verified FRED data pulled 2026-12-04 shows US PPIACO at 293.921 in Oct 2026 (+12.79% YoY, -0.19% MoM) and 10Y Treasury yield DGS10 at 5.07% on 2026-12-02, alongside broad dollar DTWEXBGS at 123.99 on 2026-11-27 (+4.7% in 3m). Current warning/critical thresholds are initial rule-based hypotheses ([H]) not yet backtest-calibrated.",
+      "decision": "RADAR_INFLATION_RATE_WATCH: Monitor consecutive monthly PPIACO prints (invalidation if MoM >= +1% for 2 straight months) and DGS10 vs 5.31% 1y high / 4.75% cool-off before treating rule-based alerts as calibrated trade signals; keep secondary Yahoo quotes (DXY/COMEX/BIST) separate from official FRED series.",
+      "domain": "finance-live-radar",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:12:00+03:00",
+      "learning_id": "learn_1a4bf654ad0ea782",
+      "next_measurement": "Re-evaluate on next FRED monthly PPIACO release and calibrate thresholds with reaction_windows.py on 1970–2026 data.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_77204a59da1f9108",
+        "src_95d38296b597018c",
+        "src_b8b3d6169279421f"
+      ],
+      "supersedes": null,
+      "title": "Live radar baseline (2026-12-04): US PPIACO +12.79% YoY and DGS10 5.07% signal elevated inflation-rate pressure with uncalibrated thresholds"
+    },
+    {
       "claim": "GitHub changelog 2026-12-01-deprecation-of-org-model-targeting-rules-preview (Dec 1 2026; read 2026-12-02) states the preview of targeted organization model rules for Copilot Business and Enterprise on github.com and GHE.com is closing. From Dec 1 2026 enterprises not already using them cannot start. On Jan 12 2027 GitHub migrates remaining rules (sets the model Enabled in the named organizations; if the enterprise disables the model, it sets the enterprise setting to 'Let organizations decide' and the model Disabled in other organizations) and removes the feature. Enterprise teams mode preview rules have no effect today.",
       "decision": "REVIEW_ONLY: system plan checks whether any enterprise Copilot setup uses targeted org model rules before 2027-01-12; no change without approval.",
       "domain": "github-platform",
@@ -460,6 +483,28 @@
       ],
       "supersedes": null,
       "title": "Shopify changelog: network_access_testing dev store feature preview tests app network_access settings"
+    },
+    {
+      "claim": "Verified IMF IFS series TRESEGTRM052N via FRED (pulled 2026-12-04) shows Republic of Türkiye reserves excluding gold at 56,122M USD in Oct 2026, down -19.3% from 69,586M USD in Aug 2026 (Sep 58,975M USD). Combined with broad USD strength (DTWEXBGS 123.99), this triggers the initial uncalibrated [H] critical reserve-drawdown rule ahead of the 2026-12-10 TCMB MPC.",
+      "decision": "RADAR_TURKIYE_RESERVE_WATCH: Track November TRESEGTRM052N and official TCMB 2026-12-10 MPC policy decision/statement for confirmation of FX/funding stress on TL bonds, banks, and Eurobonds; invalidation requires two consecutive monthly reserve increases. Keep unverified news and secondary Yahoo BIST/USDTRY quotes explicitly marked non-primary.",
+      "domain": "finance-live-radar",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:12:00+03:00",
+      "learning_id": "learn_3b1a979651abfca3",
+      "next_measurement": "Verify 2026-12-10 TCMB MPC official press release and next monthly TRESEGTRM052N observation.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_6a9c4d75d9e2b7d2",
+        "src_95d38296b597018c"
+      ],
+      "supersedes": null,
+      "title": "Live radar baseline (2026-12-04): Türkiye reserves ex-gold (TRESEGTRM052N) fell -19.3% in 2 months ahead of 10 Dec 2026 TCMB MPC"
     },
     {
       "claim": "Federal Reserve press release orders20261029a (29 Oct 2026, for release 4:30 p.m. EDT, read 2026-10-31, HTTP 200) states the Board approved the application by The Bank of Nova Scotia (Toronto, Canada) to become a bank holding company by acquiring Maple Financial Holdings, Inc. (Dallas, Texas), thereby indirectly acquiring MapleMark Bank (Tulsa, Oklahoma). This is a routine bank-holding-company order, not a monetary policy action.",
@@ -2681,5 +2726,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:47:05+00:00"
+  "updated_at": "2026-12-03T22:11:49+00:00"
 }
