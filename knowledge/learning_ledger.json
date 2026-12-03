@@ -572,6 +572,33 @@
       "title": "Shopify GraphQL errors arrive with HTTP 200"
     },
     {
+      "claim": "During the 2008-08->11 liquidity/margin-call phase gold fell -9.3% and silver -32.2% while only UST10 (+8.7%), broad USD (+11.7%), and JPY protected; gold outperformed only in phase two (2008-11->2009-02 +23.9%). In Turkey 1994/2001 and Asia 1997, strong GDP growth (+7.65%, +6.99%) and high nominal carry did not prevent currency crashes; real-time precursors were current-account deficits (-3.6% GDP), short-term debt/reserves (236% in 1993, 123% in 2000), BIS REER appreciation (+22.6% into Jan 2001), and money-market rate spikes.",
+      "decision": "LIQUIDITY_AND_EM_PRECURSORS_1990_2009: Separate phase-1 liquidity shocks (favoring UST/USD/JPY) from phase-2 real-rate easing (favoring gold/EM); track EM external balance and reserves rather than US VIX alone.",
+      "domain": "finance-history",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "learning_id": "learn_3f4f40c025726f9d",
+      "next_measurement": "Monitor current Turkey TRESEGTRM052N reserves and DTWEXBGS dollar regime ahead of 2026-12-10 TCMB MPC.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_0bdf93a8b5adf819",
+        "src_0f41b9bbc9268745",
+        "src_6fa64d75d95a2117",
+        "src_9a871962692f89bd",
+        "src_9b15bac6f22db37f",
+        "src_f59282b13f5f975a",
+        "src_f9e6fce432bf1bc8"
+      ],
+      "supersedes": null,
+      "title": "1990-2009 red-team: Gold fails in acute liquidity shocks and EM crises are led by external-balance deterioration"
+    },
+    {
       "claim": "GitHub push rulesets can restrict file paths and also apply to REST API create blob, create tree, and create or update file contents endpoints; private/internal push rulesets require an eligible plan and can block legitimate append writers without a tested bypass.",
       "decision": "ARCHIVE_REST_PUSH_RULESET_GATE: Verify repository visibility, plan, ruleset availability and writer permissions before proposing enforcement. Evaluate mode is NON-BLOCKING telemetry and must never be treated as a successful rejection test. If an eligible push ruleset can be activated safely with explicit approval, validate blocking only on disposable synthetic paths and confirm legitimate append writers remain operational; do not attempt a destructive overwrite of live archives. Until enforcement is proven, use append-only prewrite validation, expected blob SHA, prefix/length checks, and postwrite read-back; CI alone does not prevent direct API overwrite.",
       "domain": "github-archive-push-ruleset",
@@ -806,6 +833,34 @@
       ],
       "supersedes": null,
       "title": "Cerno Shorts: football and aviation topic tests from 28-day snapshot"
+    },
+    {
+      "claim": "Live FRED/CRSP/ALFRED analysis for 1990-2009 shows yield-curve inversion leads NBER recessions by 14-23 months (1989->1990, 2000->2001, 2006->2008; 1998 false positive), followed by SLOOS/BAA10Y turn and TED/VIX spike. First Fed cuts rallied equities in non-recession insurance cycles (1995/1998, 75bp total) but preceded 24m CRSP drawdowns of -30.0% (2001) and -25.8% (2007) when recessions and spread widening followed. ALFRED GDPC1 vintages (2001-Q1 +2.0% real-time vs -1.3% revised; 2008-Q3 -0.3% vs -2.1%) prove GDP signals require point-in-time vintages.",
+      "decision": "SIGNAL_HIERARCHY_1990_2009: Treat yield-curve inversion as a 12-24m regime warning rather than an immediate sell trigger; require credit-spread/SLOOS confirmation and ALFRED PIT vintages in any macro backtest.",
+      "domain": "finance-history",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-04T01:15:00+03:00",
+      "learning_id": "learn_55e1460556da8adc",
+      "next_measurement": "Cross-validate with 1950-1969 and 2010-2026 reaction windows in unified scripts/finance_history.py suite.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_06e81f9983d6f822",
+        "src_10e9fb55cba03ac3",
+        "src_1a1d2b06802ae8f9",
+        "src_45b760eccb0c6822",
+        "src_9ffc05e539377f71",
+        "src_c10e96f99bd3b69d",
+        "src_e663e5686d0942a2",
+        "src_f9ee797486bb01cd"
+      ],
+      "supersedes": null,
+      "title": "1990-2009 red-team: Fed first rate cuts and early-warning signal hierarchy are regime-conditional"
     },
     {
       "claim": "Verified IMF, World Bank P-4188-TU, and TCMB records document that Türkiye accumulated ~7.2B USD in short-term external debt by end-1978 alongside convertible lira/Dresdner liabilities and payment arrears, leading to a severe balance-of-payments stop and the 24 January 1980 stabilization and FX regime shift.",
@@ -2726,5 +2781,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:11:49+00:00"
+  "updated_at": "2026-12-03T22:18:37+00:00"
 }

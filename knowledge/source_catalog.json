@@ -33,6 +33,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreserve.gov/fomc/minutes/19980929.htm",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FOMC minutes during LTCM/Russia liquidity shock and insurance cut",
+      "reliability_limits": "Official Fed archive HTML; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_06e81f9983d6f822",
+      "source_name": "FOMC Minutes Sep 29 1998"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://developers.google.com/youtube/reporting/revision_history",
       "category": "youtube-shorts-analytics",
       "cost_quota": "free public documentation; no API credit used",
@@ -75,6 +90,21 @@
       "reliability_limits": "Definition only. Store values were not read. Help page also shows a typical range of 20-40 percent; that range is not this store.",
       "source_id": "src_0acc40a4a170ff80",
       "source_name": "Shopify Help Analytics fields: returning customer rate"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/asian-financial-crisis",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Federal Reserve historical synthesis of 1997-98 Asian currency/debt crisis",
+      "reliability_limits": "Institutional historical essay; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_0bdf93a8b5adf819",
+      "source_name": "Federal Reserve History: Asian Financial Crisis"
     },
     {
       "access_status": "verified-public",
@@ -123,6 +153,36 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.bis.org/publications/annual-report-1997.pdf",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BIS annual report covering pre-Asian-crisis EM capital flows and imbalances",
+      "reliability_limits": "Annual institutional PDF; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_0f41b9bbc9268745",
+      "source_name": "BIS Annual Report 1997"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/DFEDTAR",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FRED policy rate series used for 1990-2008 first-cut red-team analysis",
+      "reliability_limits": "Discontinued after Dec 2008 (replaced by DFEDTARU/L); live-fetched 2026-12-04.",
+      "source_id": "src_10e9fb55cba03ac3",
+      "source_name": "FRED DFEDTAR: Federal Funds Target Rate (1982-2008)"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://shopify.dev/changelog/feed.xml",
       "category": "commerce-platform",
       "cost_quota": "free public feed; no API key",
@@ -150,6 +210,21 @@
       "reliability_limits": "Playwright Python APIRequestContext defaults to a 30-second request timeout and zero retries. max_retries currently retries only ECONNRESET and does not retry HTTP status codes; provider-specific 429/403/402 handling and idempotency rules remain separate concerns.",
       "source_id": "src_178a9fb90b64508e",
       "source_name": "Playwright Python APIRequestContext timeout and max_retries"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/BAA10Y",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FRED credit spread series for 1990-2009 stress and bottoming lead-time",
+      "reliability_limits": "Daily market spread starting 1986; unrevised market pricing.",
+      "source_id": "src_1a1d2b06802ae8f9",
+      "source_name": "FRED BAA10Y: Moody's Baa Corporate Bond Yield Relative to 10-Year Treasury"
     },
     {
       "access_status": "verified-public",
@@ -405,6 +480,21 @@
       "reliability_limits": "Studio report definitions only; no channel data read. Initial-seconds threshold for Stayed to watch is not published.",
       "source_id": "src_42b25db004a4fad7",
       "source_name": "YouTube Help: Understand your content performance (Content tab)"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Official NBER recession chronology for 1990-91, 2001, and 2007-09 cycles",
+      "reliability_limits": "Official NBER chronology (retrospective dating); HTTP 200 verified 2026-12-04.",
+      "source_id": "src_45b760eccb0c6822",
+      "source_name": "NBER US Business Cycle Expansions and Contractions"
     },
     {
       "access_status": "verified-public",
@@ -675,6 +765,21 @@
       "reliability_limits": "IMF country case; triangulate with World Bank P-4188-TU and TCMB historical records.",
       "source_id": "src_6d6eb85329e6f2f4",
       "source_name": "IMF — Financial Programming and Policy: The Case of Turkey"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/RBTRBIS",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BIS real effective exchange rate series for 1994/2001/2008 Turkey shock analysis",
+      "reliability_limits": "Monthly index starting 1994; higher value = TL real appreciation.",
+      "source_id": "src_6fa64d75d95a2117",
+      "source_name": "FRED RBTRBIS: Real Broad Effective Exchange Rate for Turkey (BIS)"
     },
     {
       "access_status": "verified-public",
@@ -1023,6 +1128,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.bis.org/publications/annual-report-1999.pdf",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BIS annual report covering 1998 Russia default and LTCM liquidity crisis",
+      "reliability_limits": "Annual institutional PDF; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_9a871962692f89bd",
+      "source_name": "BIS Annual Report 1999"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://www.sec.gov/about/developer-resources",
       "category": "finance-news-primary",
       "cost_quota": "free public documentation; no API credit used",
@@ -1035,6 +1155,21 @@
       "reliability_limits": "Policy page; exact User-Agent rule lives in the Developer FAQ, not read here.",
       "source_id": "src_9adcb84311014626",
       "source_name": "SEC Developer Resources (fair access)"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1995/01/oecd-economic-surveys-turkey-1995_g1g17231/eco_surveys-tur-1995-en.pdf",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary OECD survey documenting the April 5 1994 Turkish currency/fiscal crisis",
+      "reliability_limits": "Official OECD PDF; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_9b15bac6f22db37f",
+      "source_name": "OECD Economic Surveys: Turkey 1995"
     },
     {
       "access_status": "verified-public",
@@ -1065,6 +1200,21 @@
       "reliability_limits": "Historical narrative; does not provide monthly cross-asset price series.",
       "source_id": "src_9d3604a0c6942515",
       "source_name": "Federal Reserve History — The Smithsonian Agreement"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/DRTSCILM",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary Fed SLOOS credit-standards series for recession and spread lead-time hierarchy",
+      "reliability_limits": "Quarterly survey starting 1990; published with reporting lag.",
+      "source_id": "src_9ffc05e539377f71",
+      "source_name": "FRED DRTSCILM: Net Percentage of Domestic Banks Tightening Standards (SLOOS)"
     },
     {
       "access_status": "verified-public",
@@ -1230,6 +1380,21 @@
       "reliability_limits": "Feed index only; individual feed URLs and update times must be checked per feed.",
       "source_id": "src_bf181b2640d372b6",
       "source_name": "Federal Reserve Board RSS Feeds"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://fred.stlouisfed.org/series/VIXCLS",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FRED/CBOE volatility series for low-VIX complacency red-team tests",
+      "reliability_limits": "Daily close starting 1990-01-02; unrevised market pricing.",
+      "source_id": "src_c10e96f99bd3b69d",
+      "source_name": "FRED VIXCLS: CBOE Volatility Index"
     },
     {
       "access_status": "verified-public",
@@ -1518,6 +1683,21 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.federalreserve.gov/fomc/19940204default.htm",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FOMC announcement starting the 1994 Fed tightening cycle",
+      "reliability_limits": "Official Fed archive HTML; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_e663e5686d0942a2",
+      "source_name": "FOMC Statement Feb 4 1994"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations",
       "category": "github-actions-artifact-provenance",
       "cost_quota": "free public documentation; artifact attestations are available for public repositories on current GitHub plans",
@@ -1638,6 +1818,51 @@
     },
     {
       "access_status": "verified-public",
+      "canonical": "https://www.bis.org/publications/annual-report-1994.pdf",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary BIS annual report covering 1994 bond selloff and global tightening",
+      "reliability_limits": "Annual institutional PDF; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_f59282b13f5f975a",
+      "source_name": "BIS Annual Report 1994"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Federal Reserve historical synthesis of 1998 LTCM leverage and liquidity shock",
+      "reliability_limits": "Institutional historical essay; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_f9e6fce432bf1bc8",
+      "source_name": "Federal Reserve History: Near Failure of LTCM"
+    },
+    {
+      "access_status": "verified-public",
+      "canonical": "https://www.federalreserve.gov/fomc/minutes/19981117.htm",
+      "category": "finance-history-1990-2009",
+      "cost_quota": "free",
+      "discovered_at": "2026-12-04T01:15:00+03:00",
+      "evidence_tier": "official",
+      "failure_note": null,
+      "last_successful_use": null,
+      "provenance": "verified",
+      "purpose": "Primary FOMC minutes concluding the 75bp 1998 insurance easing cycle",
+      "reliability_limits": "Official Fed archive HTML; HTTP 200 verified 2026-12-04.",
+      "source_id": "src_f9ee797486bb01cd",
+      "source_name": "FOMC Minutes Nov 17 1998"
+    },
+    {
+      "access_status": "verified-public",
       "canonical": "https://docs.coingecko.com/reference/simple-price",
       "category": "finance-crypto-data",
       "cost_quota": "free public, keyless; no API credit used",
@@ -1682,5 +1907,5 @@
       "source_name": "GitHub repository rulesets: available rules and path restrictions"
     }
   ],
-  "updated_at": "2026-12-03T22:11:49+00:00"
+  "updated_at": "2026-12-03T22:18:37+00:00"
 }
