@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan": "Finans",
-  "updated_at": "2026-10-06T08:09:00+03:00",
+  "updated_at": "2026-12-03T09:41:00+03:00",
   "status": "active",
   "payoutlens_scope": "excluded",
   "persistence_contract": {
@@ -162,5 +162,24 @@
     },
     "persistence_read_back": "PASS",
     "persistence_verified_at": "2026-10-05T08:39:00+03:00"
-  }
+  },
+  "repeated_blockers": [
+    {
+      "blocker_id": "finance-production-learning-bridge",
+      "first_seen_at": "2026-10-23T07:30:56Z",
+      "last_attempt_at": "2026-12-03T09:41:00+03:00",
+      "status": "open",
+      "reason": "The scheduled Finance consumer has no accessible authenticated execution or verified output sink in this run. Local public Git clone failed DNS (exit 128); Vercel project discovery was denied by team-scope 403. GitHub read-only file access works, but cannot execute the scheduled consumer or prove its applied_learning_ids.",
+      "attempted": [
+        "container git clone + python3 scripts/plan_learnings.py finance --require: failed before checkout; script NOT_RUN",
+        "Vercel list_projects: 403 forbidden for team scope team_6tuo3kPf6UMH0bRmeJtHTnJ0"
+      ],
+      "alternatives": [
+        "Read-only GitHub main file fetch and existing issue #308 history",
+        "Previously observed plan-learnings-check run 46467757466 succeeded as a loader check only; no stdout or real consumer artifact read-back"
+      ],
+      "next_concrete_step": "Run the exact plan_learnings command in an authorized runner with repository checkout; then exercise the real scheduled Finance consumer's positive and inactive/missing/superseded negative paths and persist applied_learning_ids in its genuine output.",
+      "validation_criteria": "Capture exact stdout and exit code; show a real decision field changed by an active learning; record actual output artifact ID/digest; independently read back the artifact and applied_learning_ids; confirm negative tests fail closed. A staged promotion or synthetic manifest is not sufficient."
+    }
+  ]
 }
