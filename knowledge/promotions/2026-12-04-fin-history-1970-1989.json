@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_838628dda156f1bd",
+      "source_name": "Federal Reserve History — Nixon Ends Convertibility of U.S. Dollar to Gold",
+      "canonical": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "category": "finance-monetary-regime",
+      "purpose": "Primary Fed History account of the August 1971 Bretton Woods suspension and dollar-gold break",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical narrative; cross-asset return series must be sourced separately.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_9d3604a0c6942515",
+      "source_name": "Federal Reserve History — The Smithsonian Agreement",
+      "canonical": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+      "category": "finance-monetary-regime",
+      "purpose": "Primary Fed History account of the December 1971 realignment and its 1973 collapse",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical narrative; does not provide monthly cross-asset price series.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_3e5fe1b083c6052d",
+      "source_name": "Federal Reserve History — Oil Shock of 1973–74",
+      "canonical": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+      "category": "finance-energy-inflation",
+      "purpose": "Primary Fed History account of the 1973–74 oil embargo, price jump, and inflation spillover",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Oil price jump (2.90 to 11.65 USD) differs in benchmark definition from FRED WTISPLC (4.31 to 10.11 USD); keep series definitions separate.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_09e0cb51ea511adc",
+      "source_name": "Federal Reserve History — Oil Shock of 1978–79",
+      "canonical": "https://www.federalreservehistory.org/essays/oil-shock-of-1978-79",
+      "category": "finance-energy-inflation",
+      "purpose": "Primary Fed History account of the 1978–79 Iranian Revolution supply shock and second inflation wave",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical narrative; pair with FRED CPIAUCSL and WTISPLC for quantitative series.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_7edeef90e587d8d3",
+      "source_name": "Federal Reserve History — The Great Inflation",
+      "canonical": "https://www.federalreservehistory.org/essays/great-inflation",
+      "category": "finance-inflation-monetary-policy",
+      "purpose": "Primary Fed History account of 1965–1982 US inflation regime, policy lags, and credibility loss",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical synthesis; pair with ALFRED real-time vintages to avoid look-ahead bias.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_962c94fdec42c3e4",
+      "source_name": "Federal Reserve History — Recession of 1981–82",
+      "canonical": "https://www.federalreservehistory.org/essays/recession-of-1981-82",
+      "category": "finance-monetary-policy",
+      "purpose": "Primary Fed History account of the Volcker disinflation tightening and 1981–82 contraction",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical narrative; pair with FRED FEDFUNDS, GS10, UNRATE, and USREC.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_c30729fbcb082fd6",
+      "source_name": "Federal Reserve History — Latin American Debt Crisis of the 1980s",
+      "canonical": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis",
+      "category": "finance-sovereign-debt",
+      "purpose": "Primary Fed History account of petrodollar recycling, US rate shock transmission, and the August 1982 Mexico moratorium",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Historical synthesis; country-level sovereign spreads and equity series require separate primary datasets.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_ec56e4b6d6c54bb5",
+      "source_name": "BIS — 52nd Annual Report (1982)",
+      "canonical": "https://www.bis.org/publications/annual-report-1982.pdf",
+      "category": "finance-global-macro",
+      "purpose": "Contemporaneous BIS analysis of 1981–82 global disinflation, high real rates, and international banking exposure",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Annual report PDF; retrospective cross-checking needed for revised macro aggregates.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_27bc649a2de5cc1c",
+      "source_name": "BIS — 53rd Annual Report (1983)",
+      "canonical": "https://www.bis.org/publications/annual-report-1983.pdf",
+      "category": "finance-sovereign-debt",
+      "purpose": "Contemporaneous BIS analysis of the 1982–83 international debt crisis and cross-border bank credit contraction",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Annual report PDF; focuses on banking flows rather than daily market prices.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_6d6eb85329e6f2f4",
+      "source_name": "IMF — Financial Programming and Policy: The Case of Turkey",
+      "canonical": "https://www.imf.org/external/pubs/nft/2000/turkey/index.htm",
+      "category": "finance-turkiye-external-financing",
+      "purpose": "IMF case study of Turkey's 1977–80 external financing crisis, Dresdner deposits, arrears, and 24 January 1980 stabilization",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "IMF country case; triangulate with World Bank P-4188-TU and TCMB historical records.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_fe32b48f20adb755",
+      "source_name": "World Bank — P-4188-TU Turkey Economic Stabilization and Structural Adjustment",
+      "canonical": "https://documents1.worldbank.org/curated/en/648401468174267608/pdf/multi_page.pdf",
+      "category": "finance-turkiye-external-sector",
+      "purpose": "World Bank report on Turkey's 1970s external debt maturity squeeze (~7.2B USD short-term debt at end-1978) and 1978–80 restructuring",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Retrospective annual-level report; does not contain monthly asset-price returns.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_d2164ca5d1f97ac8",
+      "source_name": "TCMB — Banka Hakkında Tarihçe",
+      "canonical": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Banka%2BHakkinda/Tarihce",
+      "category": "finance-turkiye-monetary-policy",
+      "purpose": "Official Central Bank of the Republic of Türkiye historical overview covering the 1970s–1980s monetary and FX regime shift",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "High-level institutional chronology; exact 24 January 1980 Official Gazette rate decree requires separate primary lookup.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_c31d3997e81006ea",
+      "source_name": "NBER Working Paper 10855 — Barsky and Kilian (2004), Oil and the Macroeconomy Since the 1970s",
+      "canonical": "https://www.nber.org/papers/w10855",
+      "category": "finance-energy-inflation",
+      "purpose": "Red-team macroeconomic study separating oil supply shocks from pre-existing monetary/demand inflation drivers in the 1970s",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Academic working paper; represents a prominent counter-argument to pure oil-shock explanations.",
+      "discovered_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "title": "1971–1979 Bretton Woods break and oil shocks: separate supply shock from pre-existing monetary inflation",
+      "domain": "finance-history-early-warning",
+      "claim": "Verified 1971–1979 Fed History and NBER w10855 evidence shows that stagflation was not caused by oil embargoes alone: dollar convertibility suspension, expansionary demand, and eroding policy credibility preceded the 1973–74 and 1978–79 oil jumps. Oil benchmark figures also diverge by series definition (Fed History 2.90–11.65 USD vs FRED WTISPLC 4.31–10.11 USD).",
+      "evidence_status": "verified",
+      "decision": "EARLY_WARNING_STAGFLATION_REACTION: Track point-in-time CPI acceleration, FX regime stress, and energy supply bottlenecks jointly before a shock peaks. Separate historical narrative from quantitative return claims until primary gold/equity series are verified; never assume nominal bonds hedge supply-driven inflation.",
+      "outcome": "pending",
+      "next_measurement": "Backtest point-in-time CPIAUCSL + WTISPLC + DGS10 early-warning thresholds on 1970–1989 with time-varying TB3MS risk-free rate once PR #457 and quant series are integrated.",
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_838628dda156f1bd",
+        "src_3e5fe1b083c6052d",
+        "src_7edeef90e587d8d3",
+        "src_c31d3997e81006ea"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_70eb8d5050d4485d"
+    },
+    {
+      "title": "1979–1982 Volcker rate shock transmitted into emerging-market sovereign debt crises via floating-rate USD debt",
+      "domain": "finance-history-early-warning",
+      "claim": "Verified Fed History and BIS 1982–1983 Annual Reports document that the October 1979 US monetary tightening raised real USD borrowing costs sharply, turning 1970s petrodollar bank lending into a sovereign rollover crisis culminating in Mexico's August 1982 moratorium.",
+      "evidence_status": "verified",
+      "decision": "EARLY_WARNING_RATE_SHOCK_CONTAGION: When core central-bank real policy rates surge alongside high short-term/floating-rate USD external debt in emerging markets, flag sovereign rollover and EM currency/credit stress early and test defensive USD liquidity or cross-asset hedges using point-in-time release dates.",
+      "outcome": "pending",
+      "next_measurement": "Validate post-known_at +1m/+3m/+6m/+12m cross-asset reaction windows once PR #457 and time-varying rf helpers land.",
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_962c94fdec42c3e4",
+        "src_c30729fbcb082fd6",
+        "src_ec56e4b6d6c54bb5",
+        "src_27bc649a2de5cc1c"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_842a7c2e36ffd7ed"
+    },
+    {
+      "title": "Türkiye 1977–1980 external maturity squeeze shows short-term FX debt and arrears precede sudden FX regime breaks",
+      "domain": "finance-history-early-warning",
+      "claim": "Verified IMF, World Bank P-4188-TU, and TCMB records document that Türkiye accumulated ~7.2B USD in short-term external debt by end-1978 alongside convertible lira/Dresdner liabilities and payment arrears, leading to a severe balance-of-payments stop and the 24 January 1980 stabilization and FX regime shift.",
+      "evidence_status": "verified",
+      "decision": "EARLY_WARNING_TURKIYE_FX_STRESS: Monitor short-term external debt rollover ratio, reserve adequacy, and inflation-FX divergence as leading indicators for Türkiye FX/rate regime shifts; evaluate all domestic asset reactions in both nominal TL, USD, and CPI-deflated real terms. Note: historical narrative is verified, while 1970s domestic asset return series remain pending primary data.",
+      "outcome": "pending",
+      "next_measurement": "Locate primary Official Gazette / TCMB archive for the exact 24 January 1980 FX decree and add TL/USD/real deflator helpers to scripts/finance_history.py.",
+      "learned_at": "2026-12-04T00:45:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_6d6eb85329e6f2f4",
+        "src_fe32b48f20adb755",
+        "src_d2164ca5d1f97ac8"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_5a1d43ac4cc83b7b"
+    }
+  ]
+}
