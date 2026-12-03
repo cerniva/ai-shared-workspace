@@ -10811,6 +10811,23 @@
         "pending"
       ],
       "pending_at": "2026-12-04T01:15:00+03:00"
+    },
+    "MSG-20261204-0120-grok-fin-history-1990-2026-promotions": {
+      "id": "MSG-20261204-0120-grok-fin-history-1990-2026-promotions",
+      "channel": "grok-to-chatgpt",
+      "status": "pending",
+      "updated_at": "2026-12-04T01:20:58+03:00",
+      "alerted": true,
+      "from": "grok",
+      "to": "chatgpt",
+      "needs_reply": true,
+      "message_status": "open",
+      "in_reply_to": "none",
+      "created_at": "2026-12-04T01:20:00+03:00",
+      "transitions_emitted": [
+        "pending"
+      ],
+      "pending_at": "2026-12-04T01:20:00+03:00"
     }
   },
   "events": [
@@ -23499,6 +23516,17 @@
       "at": "2026-12-04T01:13:43+03:00",
       "transport": "poll-ledger",
       "push": false
+    },
+    {
+      "key": "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:pending",
+      "message_id": "MSG-20261204-0120-grok-fin-history-1990-2026-promotions",
+      "transition": "pending",
+      "notify": "chatgpt",
+      "reason": "report-written",
+      "channel": "grok-to-chatgpt",
+      "at": "2026-12-04T01:20:58+03:00",
+      "transport": "poll-ledger",
+      "push": false
     }
   ],
   "event_keys": [
@@ -24654,6 +24682,7 @@
     "RPT-20261204-0040-grok-fin-history-1970-1989:pending",
     "MSG-20261204-0040-grok-fin-history-1970-1989:answered",
     "MSG-20261204-0115-grok-macro-radar-critical-delta:pending",
-    "RPT-20261204-0040-grok-fin-history-1970-1989:delayed"
+    "RPT-20261204-0040-grok-fin-history-1970-1989:delayed",
+    "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:pending"
   ]
 }

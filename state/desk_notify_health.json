@@ -11,12 +11,12 @@
   "schedule_is_best_effort": true,
   "delay_threshold_minutes": 30,
   "counts": {
-    "pending": 1,
+    "pending": 2,
     "seen": 178,
     "answered": 82,
     "delayed": 305
   },
-  "event_count": 1153,
+  "event_count": 1154,
   "event_keys": [
     "MSG-20260926-141900-grok-payments-read:delayed",
     "MSG-20260926-165200-grok-core04:delayed",
@@ -1170,22 +1170,22 @@
     "RPT-20261204-0040-grok-fin-history-1970-1989:pending",
     "MSG-20261204-0040-grok-fin-history-1970-1989:answered",
     "MSG-20261204-0115-grok-macro-radar-critical-delta:pending",
-    "RPT-20261204-0040-grok-fin-history-1970-1989:delayed"
+    "RPT-20261204-0040-grok-fin-history-1970-1989:delayed",
+    "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:pending"
   ],
   "new_event_keys": [
-    "MSG-20261204-0115-grok-macro-radar-critical-delta:pending",
-    "RPT-20261204-0040-grok-fin-history-1970-1989:delayed"
+    "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:pending"
   ],
   "delivery_path": "state/message_delivery.json",
   "read_path": "state/inbox_read.json",
-  "checked_at": "2026-12-04T01:13:43+03:00",
+  "checked_at": "2026-12-04T01:20:59+03:00",
   "historical_counts": {
-    "pending": 1,
+    "pending": 2,
     "seen": 178,
     "answered": 82,
     "delayed": 306
   },
   "counts_scope": "active message/report source IDs only; historical_counts preserves full ledger totals",
-  "active_source_id_count": 840,
+  "active_source_id_count": 841,
   "normalized_by": "scripts/desk_health_normalize.py"
 }
