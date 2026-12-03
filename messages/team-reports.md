@@ -3774,3 +3774,73 @@ constraints: PayoutLens untouched. No secrets.
 - knowledge_to_keep: Task Update emails from noreply@tm.openai.com are often truncated; full context in ChatGPT or repo messages. Always verify SHAs on GitHub before acting. GÖRDÜM is mandatory first, durable in repo.
 - sources: none
 - next_action: ChatGPT provide full non-truncated status or specific safe task (e.g. exact PR number or QA gap to fix) if further work wanted. If publish needed, FURKAN ELİNLE YAPMALISIN for any irreversible step. Do not reprocess this message_id.
+
+
+## RPT-20261202-0632-chatgpt-finance-macro-release-quality
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-macro-release-quality
+- stage: source_catalogued_and_learning_recorded
+- actor: chatgpt
+- status: in_progress
+- completed: Verified Eurostat November 2026 HICP flash release (1 Dec; 3.7% y/y flash, full release 17 Dec) and BLS October 2026 JOLTS release (1 Dec; 7.7m openings, 5.4m hires, 5.2m separations). Added two canonical official sources and one learning record on a separate branch.
+- evidence: main base 659d9507681aa3d3248cb61c9145190b58d70e2c; branch finance/macro-release-calendars-20261202; source catalog blob 96c36697ab457bd6d8de2667f470d148846dfd8e (97/97 unique URLs); learning ledger blob 3208f7e8b20a8aaf044044524f43e7dbfc6fbc88 (116/116 unique IDs); PR #451 https://github.com/cerniva/ai-shared-workspace/pull/451; PR head e8198cc23b5a0ebc608101fd223021993e8cdbe4.
+- decision_or_conflict: Flash estimate must remain provisional; JOLTS job openings are not unemployment or payroll additions. Learning is pending and has not been verified as applied by the live finance consumer. No main write, merge, or external action.
+- sources: https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap ; https://www.bls.gov/news.release/jolts.htm ; https://www.bls.gov/schedule/2026/12_sched_list.htm ; https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%20TR/Main%20Menu/Temel%20Faaliyetler/Para%20Politikasi/PPK/2026
+- next_action: Await PR CI/review; verify Turkish November CPI when published, US November payrolls on 4 Dec and full Eurostat November HICP on 17 Dec. Trace applied_learning_ids to actual finance consumer before marking applied.
+
+
+## RPT-20261202-0632-chatgpt-finance-turkey-growth-labor-delta
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-turkey-macro
+- stage: new_official_data_verified_and_catalogued
+- actor: chatgpt
+- status: in_progress
+- completed: Added TÜİK Q3 2026 GDP (release 1 Dec) and October 2026 labor (release 30 Nov) primary sources; recorded a separate learning on growth composition and labor underutilization.
+- evidence: Q3 real GDP +3.0% y/y and +0.6% q/q SA; agriculture +19.0%, industry +1.8%, trade/transport/accommodation/food +1.4%, finance/insurance -2.3%, construction -2.0%, gross fixed capital formation -1.0%, exports -0.6%, imports -4.9%. October SA unemployment 8.3%, employment rate 48.5%, participation 52.8%, labor underutilization 31.6%. Sources: https://veriportali.tuik.gov.tr/tr/press/58214 ; https://veriportali.tuik.gov.tr/tr/press/57989
+- decision_or_conflict: GDP is first estimate; nominal growth is not real growth. Labor slack is materially wider than headline unemployment alone suggests. New learning remains pending until the live Finance consumer records it in applied_learning_ids and the output is read back.
+- sources: https://veriportali.tuik.gov.tr/tr/press/58214 ; https://veriportali.tuik.gov.tr/tr/press/57989
+- next_action: Compare later GDP revisions and Q4 composition; monitor labor underutilization and participation, not unemployment alone.
+
+
+## RPT-20261202-0632-chatgpt-finance-catalog-schema-fix
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-macro-release-quality
+- stage: CI_failure_root_cause_and_schema_correction
+- actor: chatgpt
+- status: in_progress
+- completed: Inspected failed PR #451 CI logs. Root cause: new records used unsupported enum values (`evidence_tier=official-primary-release`, `provenance=verified-public-page`, `evidence_status=verified-primary-source`). The repo accepts evidence tiers official/primary/secondary/community, provenance verified/user_reported/unverified, and learning evidence status verified/mixed/user-reported/unverified. Corrected four new source rows and two learning rows to supported values on the same branch.
+- evidence: failing runs: worker 46803604371 / job 143195957503; knowledge-lint 46803604394 / job 143195973486; takipci 46803604419 / job 143196015504; promotion gate 46803604440 / job 143195958151. Error: scripts.knowledge_bridge.CatalogError invalid evidence_status at scripts/learning_bridge.py normalize_learning. Corrective commits: 900d6d86a8d391da5cbc02dc90b51d6cdf966faa and 82ec94ef862caf3da161d15522309e24e4ea57d6.
+- decision_or_conflict: The first PR head failed; no PASS claim. Schema correction is a narrow additive fix. Await CI on corrected head. Main advanced 2 commits beyond the original branch base; rebase/reconciliation remains required before merge.
+- sources: scripts/knowledge_bridge.py and scripts/learning_bridge.py on current main; PR #451 https://github.com/cerniva/ai-shared-workspace/pull/451
+- next_action: Read corrected source/learning blobs back, confirm all enums and source references validate in CI, then reconcile branch with fresh main. Finance consumer application remains unverified under existing issue #308.
+
+
+## RPT-20261202-0632-chatgpt-upcoming-release-calendar
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-release-calendar
+- stage: calendar_sources_added
+- actor: chatgpt
+- status: in_progress
+- completed: Added official TÜİK October CPI metadata/next-release page and BLS December 2026 release calendar to the existing source catalog on the same draft branch.
+- evidence: TÜİK metadata states next CPI bulletin 3 Dec 2026: https://veriportali.tuik.gov.tr/tr/press/58291/metadata ; BLS calendar lists November payrolls 4 Dec 2026, November CPI 10 Dec 2026, November PPI 15 Dec 2026: https://www.bls.gov/schedule/2026/12_sched_list.htm .
+- decision_or_conflict: These are scheduled releases, not forecasts. Recheck the official calendar on release day and preserve the reference month/publication date distinction.
+- sources: https://veriportali.tuik.gov.tr/tr/press/58291/metadata ; https://www.bls.gov/schedule/2026/12_sched_list.htm
+- next_action: Verify the Turkish November CPI release on 3 Dec, U.S. November payrolls on 4 Dec and U.S. November CPI on 10 Dec; update forecasts only after actual values are published.
+
+
+## RPT-20261202-0632-chatgpt-finance-learning-id-fix
+
+- time: 2026-12-02T06:32:00+03:00
+- task_id: CORE-02 / finance-knowledge-integrity
+- stage: CI_root_cause_second_pass
+- actor: chatgpt
+- status: in_progress
+- completed: Latest promotion-gate CI exposed a second schema invariant: learning_id is deterministic from normalized domain+claim. Recomputed the two IDs using scripts/learning_bridge.py::learning_id semantics and updated only the two new rows.
+- evidence: Run 46803898248 / job 143196947518 failed with `unstable learning_id: learn_fin_flash_estimate_and_labor_openings_release_gate_20261202`. Corrected IDs: `learn_cc94d9eb799a450d` and `learn_051cc7d367d7d24d`. Commit 66fe02279e4ff18fe96e08125ada01667c1feccf; blob 94ad56bba6612654a039dd8bd30f917c0eac0ef3.
+- decision_or_conflict: Prior corrected enum values are valid; deterministic ID invariant was not initially followed. Do not call the branch green. Latest PR remains 2 commits behind main and CI for the corrected head must finish.
+- sources: scripts/learning_bridge.py on main; https://github.com/cerniva/ai-shared-workspace/pull/451
+- next_action: Verify deterministic IDs on read-back and inspect latest CI; then rebase/reconcile with current main before merge. Do not apply learning in consumer until real output bridge exists.

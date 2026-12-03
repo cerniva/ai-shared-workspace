@@ -2607,6 +2607,58 @@
       ],
       "supersedes": "learn_c26dcb3fda0b6b0c",
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
+    },
+    {
+      "learning_id": "learn_cc94d9eb799a450d",
+      "title": "Separate flash inflation estimates and JOLTS job openings from final/other labor measures",
+      "claim": "Eurostat's November 2026 HICP is a flash estimate (3.7% y/y, 4.0% in October) with full data scheduled for 17 December 2026; BLS JOLTS for October reports 7.7 million openings, 5.4 million hires and 5.2 million separations, released 1 December 2026. These are distinct release types and reference periods.",
+      "decision": "For macro consumer snapshots, label release status (flash/final/preliminary), reference month, publication date and next revision/full-release date separately. Treat JOLTS openings as unfilled positions on the last business day, not unemployment or payroll additions. Do not infer the next central-bank move from one release; cross-check services/core inflation, payrolls, claims, wages and market pricing. Use point-in-time vintages in backtests.",
+      "domain": "finance-macro-release-quality",
+      "evidence_status": "verified",
+      "source_ids": [
+        "src_1ae58fdb1bc81614",
+        "src_ecc7b72cf3186df1"
+      ],
+      "failure_history": [
+        "Prior reporting risked treating flash estimates as final and conflating job openings with broad labor-market strength."
+      ],
+      "fallback_history": [
+        "If full HICP or revised JOLTS data are not available, preserve the flash/preliminary label and do not fill missing observations."
+      ],
+      "learned_at": "2026-12-02T06:32:00+03:00",
+      "next_measurement": "On 17 December 2026 compare Eurostat full November HICP with the 1 December flash estimate; on 4 December compare November payrolls with October JOLTS without mixing reference periods.",
+      "outcome": "pending",
+      "provenance": "verified",
+      "supersedes": null,
+      "plan_tags": [
+        "finance"
+      ]
+    },
+    {
+      "learning_id": "learn_051cc7d367d7d24d",
+      "title": "Read Turkey growth composition together with labor underutilization",
+      "claim": "TÜİK's first estimate shows Q3 2026 real GDP growth of 3.0% y/y and 0.6% q/q seasonally adjusted; agriculture grew 19.0%, industry 1.8%, trade/transport/accommodation/food services 1.4%, while finance and insurance fell 2.3%, construction fell 2.0%, investment (gross fixed capital formation) fell 1.0%, exports fell 0.6% and imports fell 4.9%. October seasonally adjusted headline unemployment was 8.3%, but labour underutilization was 31.6%.",
+      "decision": "Do not describe the Turkish economy using GDP headline alone: separate cyclical/sector composition, domestic consumption, fixed investment and net trade. For labor, pair unemployment with employment rate, participation and labour underutilization; note that seasonally adjusted history is revised. This is a macro risk/opportunity diagnostic, not a market trade signal.",
+      "domain": "finance-turkey-macro",
+      "evidence_status": "verified",
+      "source_ids": [
+        "src_44eb54cb34d7ad52",
+        "src_c4071aad0f6f5dde"
+      ],
+      "failure_history": [
+        "Headline GDP and unemployment can conceal weak fixed investment, sector divergence and underutilization."
+      ],
+      "fallback_history": [
+        "If the detailed breakdown or revisions are unavailable, report the headline with a scope warning; do not infer demand strength from nominal GDP."
+      ],
+      "learned_at": "2026-12-02T06:32:00+03:00",
+      "next_measurement": "Compare Q4 2026 GDP composition with this first estimate and track whether labor underutilization and participation improve alongside headline unemployment.",
+      "outcome": "pending",
+      "provenance": "verified",
+      "supersedes": null,
+      "plan_tags": [
+        "finance"
+      ]
     }
   ],
   "schema_version": 1,
