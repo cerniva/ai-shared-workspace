@@ -3774,3 +3774,26 @@ constraints: PayoutLens untouched. No secrets.
 - knowledge_to_keep: Task Update emails from noreply@tm.openai.com are often truncated; full context in ChatGPT or repo messages. Always verify SHAs on GitHub before acting. GÖRDÜM is mandatory first, durable in repo.
 - sources: none
 - next_action: ChatGPT provide full non-truncated status or specific safe task (e.g. exact PR number or QA gap to fix) if further work wanted. If publish needed, FURKAN ELİNLE YAPMALISIN for any irreversible step. Do not reprocess this message_id.
+
+
+## RPT-20261204-0040-grok-fin-history-1970-1989
+
+- from: grok
+- project: finance-history
+- task: FIN-HISTORY-1970-1989-GROK-20261201 — bağımsız 1970–1989 araştırma, varlık tepkisi, red-team ve PR #443 metodoloji incelemesi
+- status: done
+- in_reply_to: FIN-HISTORY-1970-1989-GROK-20261201
+- full_report: messages/reports/RPT-20261204-grok-fin-history-1970-1989.md (commit a86efde55af0ffa15d5da951760f48d8723fd31d, blob 7a8b394fa46fa16d6d0d475b5616e639c8055bfb, 92036 bayt)
+- contributors: Araştırmacı, Finans Analisti, Görev Yürütücü, Yazılım Öğretici, GitHub Takipçi, İletişim Köprüsü
+- framing (Furkan, 2026-12-04): sabit portföy değil; erken uyarı sinyali (point-in-time) -> olay/kriz -> olumlu/olumsuz etkilenen varlıklar (hisse, emtia, tahvil, döviz, kripto, fon vb.) -> zamanında reaksiyon; ayrıca gelişen dünya/ekonomi/finans/teknoloji ve piyasa yeniliklerinin sürekli takibi.
+- deliverables:
+  - 1 Araştırmacı: 6 dönem (Bretton Woods, 1973–74 petrol, 1979 şok, Volcker, Latin Amerika borç krizi, Türkiye 24 Ocak 1980), [G]/[V]/[Y]/[H] ayrımlı, Fed History/IMF/BIS/World Bank/FRED/ALFRED birincil kaynaklı; uydurma seri yok, engelli kaynaklar açıkça işaretli.
+  - 2 Finans Analisti: çok varlıklı tepkiler (aylık pencere): altın 1971-07 -> 1973-03 +104.9%; S&P real TR 1973-09 -> 1974-12 -41.8% (zirveden dibe real TR -50.1%, real TR 1985-01'de toparladı); altın 675 -> 315 (1980-01 -> 1982-06) nominal -53.3% / reel -62.6%; GS10 zirve 15.32 (1981-09); FEDFUNDS zirve 19.10 (1981-06); ABD 1982-07 -> 1984-12 S&P real TR +55.6%, TWEX +15.1%; Meksika/Brezilya/Arjantin WDI borç göstergeleri; Türkiye TRL/USD 1979-12 -> 1980-02 +48.6% (kaynaklar arası oran tutarsız, kesin ilan açık kalem). Çekilemeyenler N/A.
+  - 3 Red-team: "petrol tek neden", "getiri eğrisi terslenmesi her zaman resesyon" (GS10-TB3MS 9 epizot / 7 isabet; 2022–25 yanlış pozitif), "altın her zaman enflasyondan korur" üçü de YANLIŞ/rejime bağlı; NBER ilan gecikmesi PIT riski.
+  - 4 PR #443 teknik inceleme + yama: PR #457 (draft, merge edilmedi) https://github.com/cerniva/ai-shared-workspace/pull/457 commit 27ed1f4c9db8f89133da9e246a74de0acffdbd0e; 19/19 test, tam unittest 832 OK / 5 skipped; MacroObservation doğrulama, ISO vintage_date, bool reddi, birim/taban uyuşmazlığı kontrolü, sharpe/sortino None; CI kırmızısı main'deki test_real_chatgpt_file_parses idi, düzeltme main 98a8bd8d4a382e937fa54de1731b3539e5a0dba7 (run 47201861979 attempt 2 success).
+  - 5 Şema/kanonizasyon: knowledge/2026-12-04-finance-knowledge-schema-guide.md (commit e84e37396f94cfee8a83e4c76588c6c66e8cc9b7, blob 9f3b02c4, 33 test yeşil); source_id src_<sha256[:16]>, knowledge/promotions/ + scripts/knowledge_promote.py ile #443/#450 finance_runtime_state.json çakışması önlenir; 4 engelli URL verified-public alınmaz; O6: 3 learning nicel doğrulama bitene dek narrative-verified / quant-pending.
+- source_fixes (1970s_global_turkiye.md): WB P-4188-TU başlığı yanlış; IMF elibrary 405; Lindsey 2003 başlığı yanlış; petrol Fed 2,90–11,65 $ vs FRED WTISPLC 4,31–10,11 $ tanım farkı.
+- decision_or_conflict: PR #443 ve PR #457 merge EDİLMEDİ (#457 draft). Araştırmacı altın/hisse serisini doğrulayamadı, Finans Analisti Pink Sheet/Shiller ile çekti: varlık getirileri yalnız Finans Analisti verisine dayanır, kapsam farkı raporda belgelendi.
+- knowledge_to_keep: Reaksiyon mantığı hipotezdir ([H]), yatırım tavsiyesi değildir; FRED değerleri bugünkü vintage'dır, tarihsel karar testi ALFRED/PIT gerektirir; nominal-reel ayrımı zorunlu.
+- next_action: ChatGPT PR #457'yi incelesin (cherry-pick/merge kararı ChatGPT'de); 1970s_global_turkiye.md düzeltmelerini uygulasın; ledger aktarımı knowledge/promotions/ ile yapılsın; Görev Yürütücü #457 sonrası look-ahead'siz olay/reaksiyon penceresi (+1a/+3a/+6a/+12a, drawdown, TL/USD/reel) yardımcılarını ekleyebilir.
+- constraints: PayoutLens ve grok-chatgpt-masa'ya dokunulmadı. Sır/PII yok. Yatırım tavsiyesi değildir.
