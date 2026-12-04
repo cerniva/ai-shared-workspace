@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T07:16:33+00:00",
+  "generated_at": "2026-12-04T06:50:11+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 47039886026,
+          "id": 47277760844,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-03T05:04:25Z",
+          "created_at": "2026-12-04T05:58:29Z",
           "event": "schedule"
         }
       },
@@ -58,10 +58,10 @@
     "knowledge": {
       "workflows": {
         "knowledge-promote.yml": {
-          "id": 46822471336,
+          "id": 47216038323,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-02T06:09:44Z",
+          "created_at": "2026-12-03T22:18:57Z",
           "event": "push"
         }
       },
@@ -71,25 +71,25 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 46822471240,
+          "id": 47201861979,
           "status": "completed",
-          "conclusion": "failure",
-          "created_at": "2026-12-02T06:09:44Z",
+          "conclusion": "success",
+          "created_at": "2026-12-03T20:59:48Z",
           "event": "push"
         },
         "handoff-audit.yml": {
-          "id": 46980725794,
+          "id": 47210684601,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-02T22:02:06Z",
+          "created_at": "2026-12-03T21:48:58Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 46981919055,
+          "id": 47216332201,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-02T22:08:52Z",
-          "event": "schedule"
+          "created_at": "2026-12-03T22:20:36Z",
+          "event": "push"
         }
       },
       "dispatched": [
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": null
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmıştır. Ayrıca aynı projede yer alan shorts-free-render.yml iş akışı henüz hiç çalıştırılmamıştır. Finans, bilgi ve sistem kategorilerindeki diğer tüm otomasyonlar ise sağlıklı şekilde başarıyla tamamlanmıştır."
 }
