@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan": "Finans",
-  "updated_at": "2026-10-06T08:09:00+03:00",
+  "updated_at": "2026-12-04T08:57:00+03:00",
   "status": "active",
   "payoutlens_scope": "excluded",
   "persistence_contract": {
@@ -162,5 +162,24 @@
     },
     "persistence_read_back": "PASS",
     "persistence_verified_at": "2026-10-05T08:39:00+03:00"
-  }
+  },
+  "last_run_blockers": [
+    {
+      "id": "finance-primary-series-access-2026-12-04",
+      "first_seen": "2026-12-04T08:57:00+03:00",
+      "last_attempt": "2026-12-04T08:57:00+03:00",
+      "status": "open",
+      "reason": "EVDS/TLREF/TEFAS and several official market data surfaces were not readable through this run; no authenticated EVDS key or verified alternative historical data path was available.",
+      "attempted": [
+        "TCMB today.xml direct open (inaccessible)",
+        "FRED public series pages (available for TRESEGTRM052N and DGS10)",
+        "official Treasury curve table and BLS/Eurostat calendars"
+      ],
+      "alternative": "Use public FRED/IMF monthly reserve aggregate and dated Treasury/FRED observations; keep missing weekly TCMB reserve, TLREF, TEFAS and live FX fields N/A rather than proxy them.",
+      "next_concrete_step": "Obtain read-only EVDS access through an authorized key/connector; query weekly reserve components, policy/market rates, FX and TLREF; retrieve TEFAS historical prices and compare a common as-of date.",
+      "verification_criterion": "Record exact observation date, units and series codes; independently reconcile weekly gross/net reserve components and TEFAS NAV dates; write and read back the real finance consumer manifest.",
+      "scope": "finance",
+      "payoutlens_scope": "excluded"
+    }
+  ]
 }
