@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_6a9c4d75d9e2b7d2",
+      "source_name": "FRED / IMF IFS — Reserves Excluding Gold for Republic of Türkiye (TRESEGTRM052N)",
+      "canonical": "https://fred.stlouisfed.org/series/TRESEGTRM052N",
+      "category": "finance-turkiye-macro-radar",
+      "purpose": "Monthly total reserves excluding gold; not a weekly usable-net-reserves proxy.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free",
+      "reliability_limits": "Monthly, one-month lag; does not provide weekly TCMB gross/net reserves or isolate valuation and balance-sheet flows.",
+      "discovered_at": "2026-12-04T08:57:00+03:00",
+      "provenance": "verified"
+    },
+    {
+      "source_id": "src_010d0572b6b8827a",
+      "source_name": "TCMB indicative exchange rates XML (today.xml)",
+      "canonical": "https://www.tcmb.gov.tr/kurlar/today.xml",
+      "category": "finance-tcmb",
+      "purpose": "Official daily indicative FX bulletin; this run's direct XML open was inaccessible, so no 4 Dec quote is asserted.",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "cost_quota": "free public, keyless",
+      "reliability_limits": "Business-day bulletin; indicative rather than tradable.",
+      "discovered_at": "2026-12-04T08:57:00+03:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_20d6d7c910cd10ed",
+      "title": "Do not equate monthly IMF reserves excluding gold with weekly usable net FX reserves",
+      "claim": "TRESEGTRM052N is a monthly IMF International Financial Statistics aggregate of Türkiye reserves excluding gold, published via FRED with a lag. It establishes a monthly aggregate change but not weekly usable net reserves, intervention capacity, swap-adjusted reserves, or the cause of a decline.",
+      "decision": "FINANCE_RESERVE_SCOPE_GATE: Label TRESEGTRM052N as monthly total reserves excluding gold and preserve its observation month. Do not call it net reserves or infer an FX-liquidity crisis from this series alone. Pair with TCMB weekly gross/net reserve components, swaps/FX liabilities, valuation effects and external financing/rollover data before escalating a Türkiye FX-risk signal. If EVDS access is unavailable, mark those confirmation fields unavailable and keep the signal at watch/data-limited.",
+      "domain": "finance-turkiye-macro-radar",
+      "evidence_status": "verified",
+      "outcome": "pending",
+      "learned_at": "2026-12-04T08:57:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_6a9c4d75d9e2b7d2",
+        "src_010d0572b6b8827a"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [
+        "Prior interpretation risk: treating a monthly ex-gold aggregate as equivalent to weekly usable net reserves."
+      ],
+      "fallback_history": [
+        "If EVDS weekly components cannot be accessed, retain the monthly series with its lag and do not infer reserve usability or intervention capacity."
+      ],
+      "supersedes": null,
+      "next_measurement": "On the next weekly TCMB reserve release, reconcile gross FX, gold, net international reserves, swaps/FX liabilities and observation date; keep the monthly IMF series separately labeled."
+    }
+  ]
+}
