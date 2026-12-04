@@ -1,0 +1,38 @@
+{
+  "handoff_id": "CI-47279038309",
+  "source": "ci-bekci",
+  "run_id": "47279119813",
+  "task": "CI failure in 'backup-supervisor' run 47279038309: jobs supervise[Persist status and intake patches only]; first error: Process completed with exit code 1.",
+  "generated_at": "2026-12-04T06:09:44+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47279038309",
+    "evidence": [
+      {
+        "path": ".github/workflows/backup-supervisor.yml",
+        "note": "Workflow definition for backup-supervisor containing the 'supervise' job matrix"
+      }
+    ],
+    "factual_findings": [
+      "Run 47279038309 of the workflow defined in '.github/workflows/backup-supervisor.yml' failed with exit code 1 during job 'supervise[Persist status and intake patches only]'.",
+      "The initial step failure occurred within the execution environment configured by '.github/workflows/backup-supervisor.yml'."
+    ],
+    "hypotheses": [
+      "A command or test script executed within the 'supervise[Persist status and intake patches only]' matrix job in '.github/workflows/backup-supervisor.yml' exited with status code 1 due to an unhandled failure during patch intake processing.",
+      "Status persistence or intake validation logic invoked by '.github/workflows/backup-supervisor.yml' encountered missing inputs or unhandled state transitions."
+    ],
+    "recommendation": "Inspect step-level execution logs from run 47279038309 corresponding to '.github/workflows/backup-supervisor.yml' to pinpoint the specific failing command line and error trace.",
+    "confidence": 0.85,
+    "next_action": "Fetch the raw step log output for GitHub Actions run 47279038309 and cross-reference the failing step with '.github/workflows/backup-supervisor.yml'.",
+    "timing": {
+      "started_at": "2026-12-04T06:09:48.216736+00:00",
+      "duration_ms": 24561
+    },
+    "usage": {
+      "input_tokens": 140,
+      "output_tokens": 352,
+      "total_tokens": 2431
+    }
+  }
+}
