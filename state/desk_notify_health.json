@@ -1175,13 +1175,10 @@
     "MSG-20261204-0115-grok-macro-radar-critical-delta:delayed",
     "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:delayed"
   ],
-  "new_event_keys": [
-    "MSG-20261204-0115-grok-macro-radar-critical-delta:delayed",
-    "MSG-20261204-0120-grok-fin-history-1990-2026-promotions:delayed"
-  ],
+  "new_event_keys": [],
   "delivery_path": "state/message_delivery.json",
   "read_path": "state/inbox_read.json",
-  "checked_at": "2026-12-04T13:50:28+03:00",
+  "checked_at": "2026-12-04T22:29:07+03:00",
   "historical_counts": {
     "pending": 0,
     "seen": 178,
