@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "handoff_id": "CI-47546400781",
+      "task": "CI failure in 'provider-health' run 47546400781: jobs check[Persist state/provider_health.json only]; first error: Process completed with exit code 1.",
+      "source": "ci-bekci",
+      "ts": "2026-12-05T17:12:55+00:00"
+    }
+  ]
+}
