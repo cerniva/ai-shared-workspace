@@ -17,7 +17,7 @@ Zaman: 2026-12-05 22:30 TRT
   - system: staged → intake/promotions/2026-12-05-research-learner-system.json
 
 ## Günlük (son 24 sa)
-- Rapor sayısı: 16; en yüksek gecikmiş: 52; aşamalanan promotion: 6
+- Rapor sayısı: 17; en yüksek gecikmiş: 52; aşamalanan promotion: 8
 
 Not: Ajanlar main'deki koda yazmaz; yalnız state/, messages/ ve intake/ altına yazar. Yayın/upload/ödeme workflow'ları yalnız gözlenir (dry-run).
 
