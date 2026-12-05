@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T10:40:59+00:00",
+  "generated_at": "2026-12-05T20:28:23+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 47458028661,
+          "id": 47530275227,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T00:57:01Z",
-          "event": "workflow_dispatch"
+          "created_at": "2026-12-05T14:23:39Z",
+          "event": "schedule"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 47458036557,
+          "id": 47510625011,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T00:57:05Z",
+          "created_at": "2026-12-05T10:41:03Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 47468852903,
+          "id": 47559889909,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T02:39:43Z",
+          "created_at": "2026-12-05T19:29:34Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 47465589967,
+          "id": 47560462200,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T02:07:11Z",
+          "created_at": "2026-12-05T19:35:24Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmıştır. Aynı projede yer alan shorts-free-render.yml iş akışı ise henüz hiç çalıştırılmamıştır. Diğer projelerdeki otomasyonlar ise sorunsuz tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml akışı başarısız olduğu ve shorts-free-render.yml akışı henüz hiç çalışmadığı için bu otomasyonlar sağlıksız görünmektedir. finance, knowledge ve system alanlarındaki diğer tüm akışlar ise sorunsuz şekilde başarıyla tamamlanmıştır."
 }
