@@ -137,6 +137,9 @@ def chart_gate(svg_path: Path, series: dict[str, Any]) -> dict[str, Any]:
                 ys = {p.split(",")[1] for p in pts if "," in p}
                 if len(ys) < 2 and len(set(v for _, v in series.get("points") or [])) > 1:
                     reasons.append("flat line for non-flat data")
-            if series.get("source_url") and series["source_url"] not in "".join(root.itertext()):
+            rendered_text = "".join(root.itertext())
+            if series.get("source_url") and series["source_url"] not in rendered_text:
                 reasons.append("source not printed on chart")
+            if series.get("as_of") and str(series["as_of"]) not in rendered_text:
+                reasons.append("as_of not printed on chart")
     return {"status": "FAIL" if reasons else "PASS", "reasons": reasons, "path": str(path)}
