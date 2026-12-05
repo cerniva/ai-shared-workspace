@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T00:57:00+00:00",
+  "generated_at": "2026-12-05T10:40:59+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 47382032116,
+          "id": 47458028661,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-04T16:59:19Z",
+          "created_at": "2026-12-05T00:57:01Z",
           "event": "workflow_dispatch"
         }
       },
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 47382043716,
+          "id": 47458036557,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-04T16:59:23Z",
+          "created_at": "2026-12-05T00:57:05Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 47412953295,
+          "id": 47468852903,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-04T19:53:27Z",
+          "created_at": "2026-12-05T02:39:43Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 47408741986,
+          "id": 47465589967,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-04T19:28:59Z",
+          "created_at": "2026-12-05T02:07:11Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki 'youtube-upload.yml' iş akışı başarısız sonuçlanmış ve 'shorts-free-render.yml' henüz hiç çalıştırılmamıştır. Ayrıca finance projesinde esas finans runner iş akışının depoda bulunmadığı gözlenmektedir. Diğer projelerdeki (knowledge ve system) tüm iş akışları ise başarılı şekilde tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmıştır. Aynı projede yer alan shorts-free-render.yml iş akışı ise henüz hiç çalıştırılmamıştır. Diğer projelerdeki otomasyonlar ise sorunsuz tamamlanmıştır."
 }
