@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan": "Finans",
-  "updated_at": "2026-10-06T08:09:00+03:00",
+  "updated_at": "2026-12-02T04:33:00+03:00",
   "status": "active",
   "payoutlens_scope": "excluded",
   "persistence_contract": {
@@ -65,6 +65,36 @@
       "purpose": "Separate crude-flow recovery from refined-product and logistics bottlenecks",
       "last_verified": "2026-10-06T08:09:00+03:00",
       "reliability_limits": "Reuters synthesis of shipping data; flow recovery is volatile and does not prove logistics/refining normalization."
+    },
+    {
+      "source_id": "src_fin_worldbank_indicators_api_20261202",
+      "source_name": "World Bank Indicators API v2",
+      "canonical": "https://api.worldbank.org/v2/country/{country}/indicator/{indicator}?format=json",
+      "category": "finance-macro-crosscountry",
+      "evidence_tier": "official-live-api",
+      "access_status": "verified-public",
+      "purpose": "Keyless country-level annual macro indicators; this run verified Türkiye CPI inflation and US real GDP growth series, including lastupdated metadata and historical observations.",
+      "last_verified": "2026-12-02T04:33:00+03:00",
+      "reliability_limits": "Annual frequency and publication lag; series revisions and methodological differences versus national monthly releases matter. Not suitable as a substitute for current monthly CPI or real-time GDP tracking.",
+      "provenance": "verified",
+      "cost_quota": "Free public API; no API key required; respect World Bank API terms.",
+      "failure_note": null,
+      "last_successful_use": "2026-12-02T04:33:00+03:00"
+    },
+    {
+      "source_id": "src_fin_us_treasury_debt_to_penny_api_20261202",
+      "source_name": "U.S. Treasury Fiscal Data — Debt to the Penny API",
+      "canonical": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny",
+      "category": "finance-us-fiscal-debt",
+      "evidence_tier": "official-live-api",
+      "access_status": "verified-public",
+      "purpose": "Daily US total public debt outstanding, debt held by public and intragovernmental holdings. Live query returned record_date 2026-11-30 and full metadata.",
+      "last_verified": "2026-12-02T04:33:00+03:00",
+      "reliability_limits": "Debt definitions differ across Treasury datasets; Debt to the Penny TPDO includes Federal Financing Bank in intragovernmental holdings. Use dataset-specific metadata and avoid mixing with DTS/MSPD without reconciliation.",
+      "provenance": "verified",
+      "cost_quota": "Free public REST API; keyless; no numeric request quota found in the inspected official documentation; use fair request rates.",
+      "failure_note": null,
+      "last_successful_use": "2026-12-02T04:33:00+03:00"
     }
   ],
   "learnings": [
@@ -144,6 +174,28 @@
       ],
       "outcome": "active",
       "next_measurement": "Compare Gulf crude/refined flows, freight/insurance and Brent/WTI on the next run."
+    },
+    {
+      "learning_id": "learn_fin_macro_api_revision_and_debt_definition_20261202",
+      "title": "Use official macro API vintage metadata and Treasury debt definitions before comparing or backtesting",
+      "claim": "World Bank Indicators API responses expose lastupdated and annual observation periods; the live query returned Türkiye 2025 CPI inflation 34.8812% and US 2025 real GDP growth 2.1614%, with dataset lastupdated 2026-11-11. Treasury Debt to the Penny returned 2026-11-30 total public debt outstanding $40.906T, split into $33.083T debt held by the public and $7.823T intragovernmental holdings.",
+      "decision": "For macro comparisons, retain source publication/lastupdated date, observation period, frequency and revision metadata separately. Do not treat World Bank annual CPI as current monthly TÜİK CPI. For US debt, use Debt to the Penny for TPDO and preserve its component definitions; do not substitute DTS cash/debt tables without reconciling the Federal Financing Bank and rounding rules. For historical backtests, use only values available as of the decision date; current revised annual series must not be backfilled into earlier information sets.",
+      "domain": "finance-macro-data-quality",
+      "evidence_status": "verified-live-api",
+      "source_ids": [
+        "src_fin_worldbank_indicators_api_20261202",
+        "src_fin_us_treasury_debt_to_penny_api_20261202"
+      ],
+      "failure_history": [
+        "World Bank and Treasury API endpoints had not previously been present in the canonical source catalog; earlier research could mix annual cross-country series with monthly national releases or mix Treasury debt definitions."
+      ],
+      "fallback_history": [
+        "If a point-in-time vintage cannot be retrieved, label the backtest as revised-data rather than point-in-time. For current Türkiye inflation use TÜİK/TCMB releases; for Treasury debt definitions use the dataset-specific official metadata and monthly statements as a cross-check."
+      ],
+      "outcome": "active",
+      "next_measurement": "At next macro report, record World Bank lastupdated and observation year alongside TÜİK monthly CPI release date; reconcile latest Debt to the Penny components with the corresponding Treasury monthly statement and preserve the retrieval timestamp.",
+      "learned_at": "2026-12-02T04:33:00+03:00",
+      "provenance": "verified"
     }
   ],
   "verification": {
