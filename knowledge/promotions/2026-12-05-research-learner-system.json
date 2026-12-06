@@ -10,8 +10,8 @@
       "evidence_tier": "primary",
       "access_status": "verified-public",
       "cost_quota": "free public feed; no API key",
-      "reliability_limits": "Feed headline only; 2026-12-06 reviewer re-fetched the feed and confirmed it is reachable (HTTP 200) and lists the item; item body not read.",
-      "discovered_at": "2026-12-05T14:40:10+00:00",
+      "reliability_limits": "Feed and item page fetched and read in full on 2026-10-25 (newest item 2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode). Changelog items describe GitHub product changes only; they do not prove this workspace uses the feature.",
+      "discovered_at": "2026-10-25T06:03:22+00:00",
       "provenance": "verified"
     }
   ],
