@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "source_name": "GitHub changelog feed",
+      "canonical": "https://github.blog/changelog/feed",
+      "category": "github-platform",
+      "purpose": "Keyless primary feed for system research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed headline only; 2026-12-06 reviewer re-fetched the feed and confirmed it is reachable (HTTP 200) and lists the item; item body not read.",
+      "discovered_at": "2026-12-05T14:40:10+00:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_9dfd6f96cdedbf29",
+      "title": "GitHub changelog feed: Billing contact email verification is now available",
+      "domain": "github-platform",
+      "claim": "GitHub changelog feed fetched 2026-12-05 lists as newest item: \"Billing contact email verification is now available\" (Fri, 04 Dec 2026 23:13:59 +0000). Re-fetched by intake reviewer 2026-12-06 (HTTP 200): item is still listed as newest.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The system plan should review the newly available billing contact email verification feature to evaluate its operational impact and determine whether any system settings, account workflows, or documentation require updates.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-05T14:40:10+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "plan_tags": [
+        "system"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ]
+}

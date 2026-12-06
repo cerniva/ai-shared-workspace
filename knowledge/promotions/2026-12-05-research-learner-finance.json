@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "source_name": "Federal Reserve Board press releases RSS",
+      "canonical": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "category": "finance-news",
+      "purpose": "Keyless primary feed for finance research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed headline only; 2026-12-06 reviewer re-fetched the feed and confirmed it is reachable (HTTP 200) and lists the item; item body not read.",
+      "discovered_at": "2026-12-05T14:40:10+00:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_2df705002e59ab01",
+      "title": "Federal Reserve Board press releases RSS: Federal Reserve Board announces approval of application by First Bancorp",
+      "domain": "finance-news",
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-05 lists as newest item: \"Federal Reserve Board announces approval of application by First Bancorp\" (Fri, 4 Dec 2026 21:30:00 GMT). Re-fetched by intake reviewer 2026-12-06 (HTTP 200): item is still listed as newest.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The finance plan should review the regulatory approval of First Bancorp's application to track industry trends and market positioning, while taking no operational action.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-05T14:40:10+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ]
+}
