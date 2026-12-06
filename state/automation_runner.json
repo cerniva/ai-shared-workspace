@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T13:28:39+00:00",
+  "generated_at": "2026-12-06T21:52:09+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 47617092485,
+          "id": 47660848904,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-06T06:16:32Z",
-          "event": "workflow_run"
+          "created_at": "2026-12-06T14:26:26Z",
+          "event": "schedule"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 47602269379,
+          "id": 47655203467,
           "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-06T03:15:01Z",
+          "conclusion": "failure",
+          "created_at": "2026-12-06T13:28:45Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 47633258549,
+          "id": 47684030999,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-06T09:28:02Z",
+          "created_at": "2026-12-06T18:14:41Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 47633563156,
+          "id": 47684538901,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-06T09:31:25Z",
+          "created_at": "2026-12-06T18:19:33Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "Sağlıksız görünen otomasyonlar 'video_shorts_shopify_gumroad' ve 'knowledge' kategorilerinde yer almaktadır. Bu alanlardaki 'youtube-upload.yml' ve 'knowledge-promote.yml' iş akışları başarısız olmuş (failure), 'shorts-free-render.yml' ise hiç çalıştırılmamıştır. 'finance' ve 'system' modüllerindeki otomasyonlar ise sorunsuz görünmektedir."
+  "model_summary": "Sağlıksız görünen otomasyonlar; video_shorts_shopify_gumroad modülündeki başarısız olan youtube-upload.yml ile hiç çalışmamış olan shorts-free-render.yml'dir. Ayrıca knowledge modülündeki knowledge-promote.yml ve system modülündeki worker-orchestration-tests.yml iş akışları da başarısızlıkla sonuçlanmıştır. Bu dört otomasyonun incelenip düzeltilmesi gerekmektedir."
 }
