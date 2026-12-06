@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T20:28:23+00:00",
+  "generated_at": "2026-12-06T03:14:55+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 47530275227,
+          "id": 47565599801,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T14:23:39Z",
-          "event": "schedule"
+          "created_at": "2026-12-05T20:28:24Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 47510625011,
+          "id": 47565604955,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T10:41:03Z",
+          "created_at": "2026-12-05T20:28:28Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 47559889909,
+          "id": 47592031054,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T19:29:34Z",
+          "created_at": "2026-12-06T01:14:24Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 47560462200,
+          "id": 47592361153,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-05T19:35:24Z",
+          "created_at": "2026-12-06T01:18:02Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml akışı başarısız olduğu ve shorts-free-render.yml akışı henüz hiç çalışmadığı için bu otomasyonlar sağlıksız görünmektedir. finance, knowledge ve system alanlarındaki diğer tüm akışlar ise sorunsuz şekilde başarıyla tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad projesi altındaki youtube-upload.yml workflow'u başarısız olduğu için ve shorts-free-render.yml hiç çalışmadığı için sağlıksız görünmektedir. Diğer tüm projelerdeki (finance, knowledge, system) otomasyonlar sorunsuz bir şekilde tamamlanmıştır. Başarısız olan youtube-upload.yml akışının logları kontrol edilerek hata giderilmelidir."
 }
