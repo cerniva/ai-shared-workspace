@@ -1,0 +1,38 @@
+{
+  "handoff_id": "CI-47647067094",
+  "source": "ci-bekci",
+  "run_id": "47647113482",
+  "task": "CI failure in 'knowledge-freshness' run 47647067094: jobs freshness[Stage refresh promotion and merge it through knowledge-promote]; first error: Process completed with exit code 1.",
+  "generated_at": "2026-12-06T12:03:57+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47647067094",
+    "evidence": [
+      {
+        "path": ".github/workflows/knowledge-freshness.yml",
+        "detail": "Workflow job 'freshness' failed at step 'Stage refresh promotion and merge it through knowledge-promote' in run 47647067094 with exit code 1."
+      }
+    ],
+    "factual_findings": [
+      "CI run 47647067094 for workflow 'knowledge-freshness' failed in job 'freshness'.",
+      "The step 'Stage refresh promotion and merge it through knowledge-promote' terminated with exit code 1."
+    ],
+    "hypotheses": [
+      "The promotion process encountered git merge conflicts while attempting to merge the staged refresh branch into the destination branch.",
+      "The promotion script or workflow step failed due to missing/invalid GitHub token credentials or API rate limits during pull request/merge creation."
+    ],
+    "recommendation": "Examine the full workflow log of run 47647067094 for `.github/workflows/knowledge-freshness.yml` to identify the precise command failure in the promotion step.",
+    "confidence": 0.85,
+    "next_action": "Fetch and review the detailed stdout/stderr logs for run 47647067094 step 'Stage refresh promotion and merge it through knowledge-promote'.",
+    "timing": {
+      "started_at": "2026-12-06T12:04:00.702644+00:00",
+      "duration_ms": 9968
+    },
+    "usage": {
+      "input_tokens": 144,
+      "output_tokens": 319,
+      "total_tokens": 1801
+    }
+  }
+}
