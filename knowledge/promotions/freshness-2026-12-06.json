@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_refreshes": [
+    {
+      "source_id": "src_14818279e16364ff",
+      "verified_at": "2026-12-06T21:59:56+00:00"
+    },
+    {
+      "source_id": "src_407897ce4f74ec61",
+      "verified_at": "2026-12-06T21:59:56+00:00"
+    },
+    {
+      "source_id": "src_75ded79c688f9594",
+      "verified_at": "2026-12-06T21:59:56+00:00"
+    }
+  ]
+}
