@@ -2825,6 +2825,257 @@
       ],
       "supersedes": "learn_c26dcb3fda0b6b0c",
       "title": "reports.query scope docs are inconsistent; do not reauthorize from the banner alone"
+    },
+    {
+      "learning_id": "learn_7762f1b786ed0589",
+      "title": "TÜİK Q3 2026 GDP: growth composition is materially weaker than headline",
+      "domain": "finance-turkey-macro",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "TÜİK's first estimate published 1 Dec 2026 reports real GDP +3.0% y/y in Q3; household consumption +2.9%, gross fixed capital formation -1.0%, exports -0.6%, imports -4.9%, and labor compensation +35.3% nominal y/y. Sectoral agriculture +19.0%, information/communication +7.7%, industry +1.8%.",
+      "decision": "For Turkey macro assessment, do not equate the 3.0% headline with broad-based domestic capex strength. Track fixed investment, consumption, net exports and subsequent revisions separately. Do not infer real wage growth from nominal labor compensation.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_44eb54cb34d7ad52"
+      ],
+      "outcome": "pending",
+      "supersedes": null,
+      "next_measurement": "Backtest whether the component mix and later GDP revisions improve one-quarter-ahead nowcast accuracy; use only vintages available on each historical release date; report MAE against a headline-only baseline.",
+      "failure_history": [],
+      "fallback_history": [
+        "If revised series/vintages are unavailable, do not claim a valid real-time backtest; retain as qualitative context."
+      ]
+    },
+    {
+      "learning_id": "learn_1858d7093d382670",
+      "title": "Eurostat November 2026 flash HICP: energy-led disinflation, core still above target",
+      "domain": "finance-europe-inflation",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "Eurostat's 1 Dec 2026 flash estimate puts euro-area annual HICP at 3.7% in November vs 4.0% October; energy 18.1% vs 21.0%, services 3.1% vs 3.3%, core excluding energy/food/alcohol/tobacco 2.4% vs 2.6%. Monthly all-items estimate -0.6%.",
+      "decision": "Separate headline energy relief from persistent core/service inflation. Treat the November reading as flash and do not mechanically infer ECB easing; monitor final HICP, wages, services and energy base effects.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_5a8f7bd05828a732"
+      ],
+      "outcome": "pending",
+      "supersedes": null,
+      "next_measurement": "Compare flash with final November HICP on 17 Dec 2026; quantify revisions and test whether energy/core split improves ECB meeting-direction forecasts without look-ahead.",
+      "failure_history": [],
+      "fallback_history": [
+        "If final data revise materially, retain both vintages and label the revision."
+      ]
+    },
+    {
+      "learning_id": "learn_6d7a8cc7cbced488",
+      "title": "US Treasury Fiscal Data: API response separates record date from retrieval date",
+      "domain": "finance-us-rates-debt",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "A live Fiscal Data API query to avg_interest_rates sorted by descending record_date returned record_date 2026-10-31, Treasury Bills average interest rate 4.014%, plus JSON metadata types, labels, total-count 5041 and pagination links.",
+      "decision": "Store record_date as observation date and retrieval timestamp separately. This series is an average interest-rate dataset, not a same-day secondary-market Treasury yield; never use it as a proxy for current 2Y/10Y yield.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_9d005c399a03afe4"
+      ],
+      "outcome": "pending",
+      "supersedes": null,
+      "next_measurement": "Fetch full time series and compare with Treasury daily par yield curve by instrument and date; validate publication lag, missing dates and revisions before consumer integration.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use Treasury daily par yield curve for market-yield analysis; retain average interest rates for debt-cost context only."
+      ]
+    },
+    {
+      "learning_id": "learn_bfb11d12b3d4d4bc",
+      "title": "OECD SDMX: data and structure queries should be paired",
+      "domain": "finance-data-engineering",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "OECD API docs updated 22 Oct 2026 describe free SDMX access subject to terms, CSV/JSON/XML responses, dimension structure queries and rate limiting.",
+      "decision": "Before ingesting an OECD series, resolve its dataflow and dimensions, store the exact series key and frequency/unit metadata, and use a bounded date range. Treat docs as verified but live access as unverified until a payload/schema test passes.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_6636d322b6dd9bd4"
+      ],
+      "outcome": "pending",
+      "supersedes": null,
+      "next_measurement": "Run one real OECD API series query; record HTTP status, response media type, observation count, dimensions, last observation and request limits.",
+      "failure_history": [
+        "Direct API open through current web fetch layer was inaccessible."
+      ],
+      "fallback_history": [
+        "Use OECD Data Explorer download CSV if API endpoint remains inaccessible; label as file retrieval, not API integration."
+      ]
+    },
+    {
+      "learning_id": "learn_3a31f2a7bc1a80e3",
+      "title": "IMF DataMapper API v2 supports indicator and country metadata discovery",
+      "domain": "finance-global-macro-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T18:33:20Z",
+      "claim": "IMF DataMapper documentation identifies v2 endpoints for indicators, countries, regions, analytical groups and time series filtered by periods.",
+      "decision": "Use metadata discovery before series requests; validate indicator IDs, country IDs and periods. Documentation alone is not evidence of live endpoint availability or current quota.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_9e3da7f625c23a7e"
+      ],
+      "outcome": "pending",
+      "supersedes": null,
+      "next_measurement": "Execute one metadata and one time-series request; record schema, status, observation coverage and revision behavior.",
+      "failure_history": [],
+      "fallback_history": [
+        "IMF SDMX API documentation is an alternative route; access may require beta portal account for some API explorer features."
+      ]
+    },
+    {
+      "learning_id": "learn_b2612c146845b611",
+      "title": "World Bank Indicators API v2: annual US GDP series returns dated, paginated JSON",
+      "domain": "finance-us-macro-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "A live World Bank Indicators API v2 request for USA indicator NY.GDP.MKTP.KD.ZG returned JSON metadata lastupdated 2026-11-11, total 66 annual observations and latest displayed values: 2025 GDP growth 2.1613819562%, 2024 2.7931871536%, 2023 2.9343632244%. The endpoint defaults to 50 rows per page.",
+      "decision": "Use this series for historical annual cross-country context, not as a substitute for current BEA quarterly GDP. Store the API lastupdated vintage and retrieval timestamp separately; use pagination before claiming full-history coverage and check revisions before backtests.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_4d85064dc179b38d"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Compare World Bank annual values with BEA annual real GDP growth vintages for the same years; quantify revisions and confirm pagination across all 66 observations before historical backtests.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use BEA National Income and Product Accounts for current US quarterly GDP and retain World Bank series for international comparability."
+      ]
+    },
+    {
+      "learning_id": "learn_99719916a38be156",
+      "title": "Record November Bitcoin ETF outflows are a demand signal, not a causal price model",
+      "domain": "finance-crypto-flows",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Block reported on 1 Dec 2026, citing SoSoValue data, that US spot Bitcoin ETFs recorded about $6.2 billion of net outflows in November 2026, a record since launch; IBIT accounted for about $5.24 billion. The article attributed pressure partly to macro headwinds and expected Fed tightening.",
+      "decision": "Treat ETF outflows as an institutional demand and positioning signal, not proof that flows caused the full BTC decline. Require daily fund-level flow reconciliation, price/volume context and stablecoin liquidity before describing a capitulation or reversal. Do not convert extreme-fear sentiment into an altseason score.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_2cdd0504d08b57bd"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Reconcile SoSoValue and Farside daily November flows after final updates; test whether 5/20-day cumulative flows add out-of-sample explanatory power for BTC returns after controlling for dollar, real yields and broad risk assets.",
+      "failure_history": [],
+      "fallback_history": [
+        "If fund-flow vendors disagree or the month-end file is incomplete, label the total provisional and do not infer institutional net demand from price alone."
+      ]
+    },
+    {
+      "learning_id": "learn_ac2fd3c79191d4de",
+      "title": "Gold's daily response to higher real yields and a stronger dollar needs multi-period validation",
+      "domain": "finance-gold-cross-asset",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Wall Street Journal reported that on 1 Dec 2026 front-month Comex gold settled at $3,600.40 per troy ounce, down 1.03%, amid rising US yields and a stronger dollar; the report cited higher real rates, hawkish Fed repricing, dollar strength and liquidity-driven selling.",
+      "decision": "Use real yields and the broad dollar as candidate gold drivers, but treat this single-session explanation as a hypothesis rather than a stable rule. Keep futures settlement separate from spot and Turkish gram-gold prices; do not infer a long-term buy signal from the reported UBS targets.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_223f00abbeeecd92"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Build a daily, timestamp-aligned 2015-2026 panel of gold futures/spot, US 10-year real yield and broad dollar; test rolling correlations and regime splits with lagged inputs, transaction costs and no look-ahead.",
+      "failure_history": [],
+      "fallback_history": [
+        "If synchronized real-yield and dollar observations are unavailable, report the article's one-day explanation as secondary commentary only."
+      ]
+    },
+    {
+      "learning_id": "learn_d9f57c1372500ca9",
+      "title": "BLS API v1 is keyless but tightly limited; v2 requires registration",
+      "domain": "finance-us-labor-api",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "BLS Public Data API documentation states that unregistered v1 allows 25 daily queries, 25 series per query and 10 years per request; registered v2 raises these to 500 daily queries, 50 series and 20 years, requires registration and annual renewal.",
+      "decision": "Use unregistered v1 for small free read-only labor/CPI requests and cache results; request v2 registration only if the larger query ceiling is materially needed. Do not describe v2 as anonymous or keyless.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_99e57263e59071dc"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Run a bounded v1 request for CES and CPI series without a key; record status, response metadata, latest observation date and remaining request allowance. If v1 is insufficient, request user-controlled BLS v2 registration rather than storing credentials in the public repo.",
+      "failure_history": [],
+      "fallback_history": [
+        "Use BLS downloadable flat files or public release tables when API limits or request-body support are unavailable."
+      ]
+    },
+    {
+      "learning_id": "learn_38336d15cb697bdf",
+      "title": "ALFRED vintages prevent macro backtests from seeing later revisions",
+      "domain": "finance-data-vintages",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "FRED series/observations API supports realtime_start and realtime_end for point-in-time vintages, vintage_dates for selected historical release dates, and output_type 1-4 including initial-release-only observations; API key is required.",
+      "decision": "For historical macro strategy tests, reconstruct what was actually known on each decision date using ALFRED real-time parameters or initial-release output_type=4. Never backtest a strategy on today's revised macro series as if those values were known then.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_4ae564a6ee3e67fc"
+      ],
+      "outcome": "pending",
+      "next_measurement": "With an authorized FRED API key, retrieve initial-release and latest-vintage GDP/CPI observations for a fixed historical window; quantify revision impact on a simple signal and compare point-in-time versus revised-data backtests.",
+      "failure_history": [
+        "No API key used; only official documentation reviewed."
+      ],
+      "fallback_history": [
+        "Use ALFRED public downloads or BEA/BLS archived releases if API key access is unavailable; record exact release dates and do not label an unvintaged series point-in-time."
+      ]
+    },
+    {
+      "learning_id": "learn_65dc43853af59db4",
+      "title": "Financial risk pooling spreads risk but does not eliminate systemic risk",
+      "domain": "finance-education-behavioral-risk",
+      "plan_tags": [
+        "finance"
+      ],
+      "learned_at": "2026-12-01T19:32:03Z",
+      "claim": "The Open Yale Courses transcript for Robert Shiller's ECON 252 Lecture 1 (2008), read on 1 Dec 2026, frames finance as a global technology that should be analyzed alongside psychology, sociology and politics; it introduces risk pooling and hedging as spreading risk across participants, not making aggregate risk disappear.",
+      "decision": "Include behavioral, political and institutional context in macro-financial scenarios. In portfolio and crisis analysis, distinguish diversification of idiosyncratic risk from correlated/systemic risk; never assume correlations remain low during stress.",
+      "evidence_status": "verified",
+      "provenance": "verified",
+      "source_ids": [
+        "src_e53eb6d5a37225a8"
+      ],
+      "outcome": "pending",
+      "next_measurement": "Compare rolling asset correlations in calm and stress regimes; measure whether a portfolio's apparent diversification benefit collapses during major drawdowns after realistic transaction costs.",
+      "failure_history": [],
+      "fallback_history": [
+        "If cross-asset history is incomplete, label stress-correlation evidence unavailable rather than assume risk pooling removes systemic exposure."
+      ]
     }
   ],
   "schema_version": 1,
