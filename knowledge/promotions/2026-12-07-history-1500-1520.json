@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSED",
+  "plan_tags": [
+    "finance"
+  ],
+  "research_date": "2026-12-07",
+  "period": "1500–1520",
+  "coverage": "partial: European merchant banking; Ottoman and Asian systems pending",
+  "learnings": [
+    {
+      "learning_id": "learn_fin_history_fugger_1519",
+      "claim": "Fugger combined merchant trade, mining rights and sovereign lending; financed roughly two thirds of Charles V election funds in 1519.",
+      "sources": [
+        "https://academic.oup.com/reference/62416/reference-article-abstract/571642614",
+        "https://www.fugger.de/en/history/history-of-the-fugger-family-since-1367",
+        "https://blog.nationalmuseum.ch/en/2020/03/jakob-fugger-money-and-spirit-around-1500/"
+      ],
+      "decision": "Research sovereign exposure, collateral enforceability and political concentration; no automatic investment signal.",
+      "falsifier": "Collateral rights do not ensure repayment; election causality not established.",
+      "outcome": "pending"
+    },
+    {
+      "learning_id": "learn_fin_history_welser_1514",
+      "claim": "Welser shifted pepper trade toward Lisbon–Antwerp from 1505; two insured cargoes were shipwrecked in 1514.",
+      "sources": [
+        "https://fis.uni-bamberg.de/server/api/core/bitstreams/e4069140-cef7-4c82-8889-c3ebc9734a06/content#page=12",
+        "https://doi.org/10.1017/S0963926824000129"
+      ],
+      "decision": "Study trade route changes and insurance coverage separately from commodity price risk.",
+      "falsifier": "Insurance recovery and profitability not established by shipment evidence.",
+      "outcome": "pending"
+    }
+  ],
+  "next": "Complete 1500–1520 Ottoman, Asian, monetary and accounting coverage before advancing.",
+  "bridge_failure": true
+}
