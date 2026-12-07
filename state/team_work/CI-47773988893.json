@@ -1,0 +1,39 @@
+{
+  "handoff_id": "CI-47773988893",
+  "source": "ci-bekci",
+  "run_id": "47774116520",
+  "task": "CI failure in 'backup-supervisor' run 47773988893: jobs supervise[Persist status and intake patches only]; first error: Process completed with exit code 1.",
+  "generated_at": "2026-12-07T07:43:37+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47773988893",
+    "evidence": [
+      {
+        "path": ".github/workflows/backup-supervisor.yml",
+        "observation": "CI run 47773988893 failed in job supervise[Persist status and intake patches only] with error: Process completed with exit code 1."
+      }
+    ],
+    "factual_findings": [
+      "CI run 47773988893 for workflow backup-supervisor failed.",
+      "The failure occurred specifically in job matrix variant 'supervise[Persist status and intake patches only]'.",
+      "The primary error reported is 'Process completed with exit code 1.'"
+    ],
+    "hypotheses": [
+      "The script or process handling patch intake and status persistence encountered an unhandled exception or failed assertion, causing exit code 1.",
+      "A required environment variable, secret, or artifact payload expected by the 'Persist status and intake patches only' job variant was missing or malformed."
+    ],
+    "recommendation": "Review step-level stdout/stderr logs for CI run 47773988893 and inspect task definitions in '.github/workflows/backup-supervisor.yml'.",
+    "confidence": 0.6,
+    "next_action": "Download detailed step logs for run 47773988893 and inspect '.github/workflows/backup-supervisor.yml' for the command executed under 'Persist status and intake patches only'.",
+    "timing": {
+      "started_at": "2026-12-07T07:43:41.031547+00:00",
+      "duration_ms": 9063
+    },
+    "usage": {
+      "input_tokens": 140,
+      "output_tokens": 337,
+      "total_tokens": 2019
+    }
+  }
+}
