@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_f09654b77e8f341d",
+      "source_name": "BlockchainCenter — Altcoin Season Index",
+      "canonical": "https://www.blockchaincenter.net/altcoin-season-index/",
+      "category": "finance-crypto-data",
+      "purpose": "Primary provider methodology and current 90-day Altcoin Season Index snapshot for crypto breadth monitoring",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public",
+      "reliability_limits": "Methodology changed 2026-11-25 to exclude stablecoins and tokenized real-world assets; historical values before the change were not recalculated. Provider-defined 50-coin universe and 90-day window; not a complete altcoin breadth universe.",
+      "discovered_at": "2026-12-07T09:00:00+03:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "title": "Altcoin Season Index methodology break requires versioned point-in-time comparisons",
+      "domain": "finance-crypto-data-quality",
+      "claim": "BlockchainCenter's live Altcoin Season Index reports 65 on 2026-12-07 and documents a methodology change dated 2026-11-25: stablecoins and tokenized real-world assets are excluded from the Top 50 and historical values before that date are not recalculated. This creates a methodology break in the time series; values from before and after the change must not be treated as one homogeneous series without a documented bridge.",
+      "evidence_status": "verified",
+      "decision": "ALTSEASON_METHODOLOGY_BREAK_GATE: Record provider, observation date, window, eligible universe and methodology version with every Altcoin Season Index reading. Do not splice pre-2026-11-25 and post-change values or calibrate a walk-forward score across the break unless a point-in-time constituent/methodology reconstruction is available. Keep this index independent from the separate multi-indicator altcoin regime panel; missing inputs remain N/A.",
+      "outcome": "pending",
+      "next_measurement": "For the next crypto panel, archive the provider methodology/version and daily index snapshot; determine whether eligible constituents and historical values can be reconstructed as-of each date before including the index in 2020-2025 walk-forward calibration.",
+      "learned_at": "2026-12-07T09:00:00+03:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_f09654b77e8f341d"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": [],
+      "supersedes": null,
+      "learning_id": "learn_b63be948c47bdfd2"
+    }
+  ]
+}
