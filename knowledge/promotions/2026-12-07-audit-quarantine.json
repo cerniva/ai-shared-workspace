@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "status": "PROPOSED",
+  "audit": {
+    "ledger_total": 128,
+    "finance": 30,
+    "catalog": 134,
+    "duplicate_learning_ids": 0,
+    "missing_finance_source_ids": 0,
+    "outcomes": {
+      "pending": 29,
+      "validated": 1
+    },
+    "runtime_main_updated": "2026-10-06T08:09:00+03:00"
+  },
+  "quarantine": {
+    "scope": [
+      "learn_fin_history_fugger_1519",
+      "learn_fin_history_welser_1514",
+      "learn_fin_1500_trade_routes",
+      "learn_fin_1500_metal_finance"
+    ],
+    "reason": "Earlier promotion records lack complete claim-level source verification and outcome tests; do not treat as active strategy evidence.",
+    "status": "pending_review"
+  },
+  "source_access_checked": [
+    "https://doi.org/10.3390/heritage1020030",
+    "https://doi.org/10.1017/S1740022807002288"
+  ],
+  "limitations": "Source access does not prove each claim. Main not modified. Production bridge not tested.",
+  "next": "Validate exact source passages, schema and promotion ingestion; run plan_learnings --require and verify production readback."
+}
