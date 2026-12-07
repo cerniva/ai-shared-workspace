@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T14:39:13+00:00",
+  "generated_at": "2026-12-07T17:28:42+00:00",
   "provider_available": true,
   "domains": {
     "finance": {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "status": "model_unavailable"
+      "status": "already_in_ledger"
     },
     "video_shopify": {
       "source": "https://shopify.dev/changelog/feed.xml",
@@ -12,7 +12,7 @@
     },
     "system": {
       "source": "https://github.blog/changelog/feed/",
-      "status": "model_unavailable"
+      "status": "already_in_ledger"
     }
   }
 }
