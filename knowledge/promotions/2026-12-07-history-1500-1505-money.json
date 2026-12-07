@@ -1,0 +1,31 @@
+{
+  "status": "PROPOSED",
+  "plan_tags": [
+    "finance"
+  ],
+  "period": "1500–1504",
+  "coverage": "partial",
+  "learnings": [
+    {
+      "learning_id": "learn_fin_history_ottoman_ming_money_1500",
+      "claim": "Around 1500 Ottoman silver akce coexisted with copper and gold sultani, while Ming private commerce had shifted away from paper toward weighed silver and copper. Earlier Ottoman debasements and Ming paper decline illustrate distinct responses to monetary constraints.",
+      "sources": [
+        "https://en.darphane.gov.tr/history",
+        "https://assets.cambridge.org/052144/1978/frontmatter/0521441978_frontmatter.pdf",
+        "https://www.jstor.org/stable/jj.5233106.9",
+        "https://doi.org/10.1017/S1053837213000229",
+        "https://smarthistory.org/ming-banknote/"
+      ],
+      "decision": "Separate unit of account, settlement medium, fiscal acceptance and purchasing power; no investment signal.",
+      "limitations": "No annual 1500–1504 prices or decision records; no causal comparison or modern backtest.",
+      "outcome": "pending"
+    }
+  ],
+  "next_period": "1505–1509",
+  "open_gaps": [
+    "Ottoman annual fiscal records",
+    "India and Africa",
+    "previous trade write verification"
+  ],
+  "bridge_failure": true
+}
