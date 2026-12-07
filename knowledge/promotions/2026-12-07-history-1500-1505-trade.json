@@ -1,0 +1,33 @@
+{
+  "status": "PROPOSED",
+  "plan_tags": [
+    "finance"
+  ],
+  "period": "1500–1505",
+  "coverage": "partial",
+  "records": [
+    {
+      "id": "learn_fin_1500_trade_routes",
+      "claim": "Portuguese crown built regulated Asian trade infrastructure; Casa da Índia dates to 1500, large spice cargo arrived 1503. Venetian observers disagreed about durability of Cape route; Welser shifted sourcing to Lisbon and Antwerp from 1505.",
+      "sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe",
+        "https://doi.org/10.1017/S1740022807002288",
+        "https://discovery.ucl.ac.uk/id/eprint/10118027/1/Biedermann%20ORE%20Estado%20da%20India%202020.pdf",
+        "https://rime.cnr.it/index.php/rime/article/download/631/838/"
+      ],
+      "lesson": "Compare incumbent expectations, state infrastructure and private supplier diversification; avoid assuming permanent monopoly.",
+      "outcome": "pending"
+    },
+    {
+      "id": "learn_fin_1500_metal_finance",
+      "claim": "Portuguese royal factory acquired 354.4 kg silver from Nuremberg in 1498–1505; Antwerp linked German metal suppliers and finance to Asian trade from 1501.",
+      "sources": [
+        "https://doi.org/10.3390/heritage1020030"
+      ],
+      "lesson": "Physical supply and settlement financing constrain trade expansion; historical quantity is not total national reserves.",
+      "outcome": "pending"
+    }
+  ],
+  "next": "Ottoman and Asian domestic monetary systems; then 1505–1510",
+  "bridge_failure": true
+}
