@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "source_name": "Federal Reserve Board press releases RSS",
+      "canonical": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "category": "finance-news",
+      "purpose": "Keyless primary feed for finance research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed headline only; item body not read by the agent.",
+      "discovered_at": "2026-12-10T21:16:37+00:00",
+      "provenance": "unverified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_a4a09e07b0668605",
+      "title": "Federal Reserve Board press releases RSS: Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "domain": "finance-news",
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-10 lists as newest item: \"Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system\" (Thu, 10 Dec 2026 16:45:00 GMT). Not independently verified.",
+      "evidence_status": "unverified",
+      "decision": "REVIEW_ONLY: The 'finance' plan should review the newly issued final rules to evaluate their long-term impact on regulatory capital requirements and ensure compliance readiness without initiating any immediate implementation actions.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-10T21:16:37+00:00",
+      "provenance": "unverified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ]
+}
