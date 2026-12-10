@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T20:55:49+00:00",
+  "generated_at": "2026-12-10T10:22:52+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 48380368929,
+          "id": 48403273465,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T18:58:58Z",
-          "event": "schedule"
+          "created_at": "2026-12-09T20:55:51Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 48231046632,
+          "id": 48403291031,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T04:46:50Z",
+          "created_at": "2026-12-09T20:55:56Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 48241360143,
+          "id": 48412197671,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T06:08:22Z",
+          "created_at": "2026-12-09T21:42:43Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 48386448279,
+          "id": 48506313845,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T19:29:14Z",
+          "created_at": "2026-12-10T08:37:10Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml (başarısız) ve shorts-free-render.yml (hiç çalıştırılmamış) otomasyonları sağlıksız görünmektedir. Diğer tüm projelerdeki (finance, knowledge, system) iş akışları sorunsuz çalışmaktadır. Sağlıksız otomasyonların hata günlükleri ve tetikleme ayarları incelenmelidir."
+  "model_summary": "Başarısız olan youtube-upload.yml iş akışının loglarını inceleyin ve shorts-free-render.yml otomasyonunun tetikleyici konfigürasyonunu kontrol edin."
 }
