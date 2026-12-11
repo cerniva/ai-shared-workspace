@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T10:22:52+00:00",
+  "generated_at": "2026-12-11T05:51:09+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 48403273465,
+          "id": 48645326046,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T20:55:51Z",
-          "event": "workflow_dispatch"
+          "created_at": "2026-12-10T20:54:42Z",
+          "event": "schedule"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 48403291031,
+          "id": 48524401094,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T20:55:56Z",
+          "created_at": "2026-12-10T10:22:59Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 48412197671,
+          "id": 48715547575,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-09T21:42:43Z",
+          "created_at": "2026-12-11T04:45:00Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 48506313845,
+          "id": 48695199848,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-10T08:37:10Z",
+          "created_at": "2026-12-11T02:04:09Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "Başarısız olan youtube-upload.yml iş akışının loglarını inceleyin ve shorts-free-render.yml otomasyonunun tetikleyici konfigürasyonunu kontrol edin."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla (failure) sonuçlandığı için sağlıksız görünmektedir. Ayrıca aynı projede yer alan shorts-free-render.yml iş akışı henüz hiç çalıştırılmamıştır (never_run). Diğer tüm projelerdeki otomasyonlar ise başarıyla tamamlanmıştır."
 }
