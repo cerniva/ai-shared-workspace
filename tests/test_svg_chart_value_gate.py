@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "projects" / "finance"))
 import svg_chart  # noqa: E402
 
-SERIES = {"title": "t", "source_url": "https://example.org/data", "as_of": "2026-10-17", "points": [["2026-01", 1.0], ["2026-02", 3.0], ["2026-03", 2.0]]}
+SERIES = {"title": "Quarterly GDP Trend 2026", "source_url": "https://example.org/data", "as_of": "2026-10-17", "points": [["2026-01", 1.0], ["2026-02", 3.0], ["2026-03", 2.0]]}
 
 
 class SvgChartValueGateTests(unittest.TestCase):
@@ -26,6 +26,20 @@ class SvgChartValueGateTests(unittest.TestCase):
         out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
         res = svg_chart.chart_gate(out, SERIES)
         self.assertEqual(res["status"], "PASS", res)
+
+    def test_stale_title_is_rejected(self):
+        out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
+        txt = out.read_text().replace(">Quarterly GDP Trend 2026</text>", ">Stale chart title</text>")
+        out.write_text(txt)
+        res = svg_chart.chart_gate(out, SERIES)
+        self.assertTrue(any("title not printed" in r for r in res.get("reasons", [])), res)
+
+    def test_stale_as_of_is_rejected(self):
+        out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
+        txt = out.read_text().replace("2026-10-17", "2026-10-16")
+        out.write_text(txt)
+        res = svg_chart.chart_gate(out, SERIES)
+        self.assertTrue(any("as_of not printed" in r for r in res.get("reasons", [])), res)
 
     def test_tampered_y_value_is_rejected(self):
         out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
