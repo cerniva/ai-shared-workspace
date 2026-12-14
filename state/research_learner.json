@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T20:16:18+00:00",
+  "generated_at": "2026-12-14T23:16:45+00:00",
   "provider_available": true,
   "domains": {
     "finance": {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "staged",
-      "path": "intake/promotions/2026-12-13-research-learner-finance.json",
-      "learning_id": "learn_2332594c3f3607e8",
+      "path": "intake/promotions/2026-12-14-research-learner-finance.json",
+      "learning_id": "learn_01adca1bddf26bd0",
       "source_id": "src_97656cefc7b0673b"
     },
     "video_shopify": {
@@ -16,8 +16,8 @@
     "system": {
       "source": "https://github.blog/changelog/feed/",
       "status": "staged",
-      "path": "intake/promotions/2026-12-13-research-learner-system.json",
-      "learning_id": "learn_ee8b3c68d6b6574d",
+      "path": "intake/promotions/2026-12-14-research-learner-system.json",
+      "learning_id": "learn_5de9414a1c4042c2",
       "source_id": "src_c47bbcd15b32d194"
     }
   }
