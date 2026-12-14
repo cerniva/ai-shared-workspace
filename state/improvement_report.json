@@ -1,113 +1,105 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:03:34+00:00",
-  "week": "2026W50",
+  "generated_at": "2026-12-14T22:56:22+00:00",
+  "week": "2026W51",
   "window_days": 7,
   "inputs": {
-    "workflow_runs": 1000,
+    "workflow_runs": 938,
     "bot_prs": 53,
-    "health_snapshots": 14
+    "health_snapshots": 13
   },
   "bottlenecks": {
     "slowest_workflows": [
       {
-        "workflow": "knowledge-promotion-pr-gate",
-        "path": ".github/workflows/knowledge-promotion-pr-gate.yml",
-        "runs": 2,
-        "failures": 1,
-        "median_s": 2722.5,
-        "max_s": 5445.0,
-        "failure_rate": 0.5
-      },
-      {
         "workflow": "auto-merge-gate",
         "path": ".github/workflows/auto-merge-gate.yml",
-        "runs": 16,
-        "failures": 1,
-        "median_s": 205.0,
-        "max_s": 5445.0,
-        "failure_rate": 0.062
+        "runs": 12,
+        "failures": 0,
+        "median_s": 193.5,
+        "max_s": 308.0,
+        "failure_rate": 0.0
       },
       {
         "workflow": "CodeQL code scanning",
         "path": ".github/workflows/codeql.yml",
         "runs": 1,
         "failures": 0,
-        "median_s": 64.0,
-        "max_s": 64.0,
+        "median_s": 65.0,
+        "max_s": 65.0,
+        "failure_rate": 0.0
+      },
+      {
+        "workflow": "worker-orchestration-tests",
+        "path": ".github/workflows/worker-orchestration-tests.yml",
+        "runs": 11,
+        "failures": 0,
+        "median_s": 49.0,
+        "max_s": 79.0,
         "failure_rate": 0.0
       }
     ],
-    "most_failing_workflow": {
-      "workflow": "takipci-denetci",
-      "path": ".github/workflows/takipci-denetci.yml",
-      "runs": 5,
-      "failures": 3,
-      "median_s": 12.0,
-      "max_s": 5445.0,
-      "failure_rate": 0.6
-    },
+    "most_failing_workflow": null,
     "longest_open_handoff": {
       "id": "HO-20261009-08",
       "to": "auditor",
       "status": "open",
-      "age_h": 1559.1,
+      "age_h": 1585.9,
       "task": "Furkan'a yükselt: Shorts upload için YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN Actions secret'ları (kalan tek madde). TinyFish kısmı çözüldü: profil id'leri config"
     },
     "most_down_provider": {
       "provider": "cerebras",
-      "down_h": 159.6,
-      "no_key_h": 159.6,
+      "down_h": 162.1,
+      "no_key_h": 162.1,
       "billing_h": 0.0,
       "quota_h": 0.0
     },
     "providers_down": [
       {
         "provider": "cerebras",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       },
       {
         "provider": "deepseek",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       },
       {
         "provider": "groq",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       },
       {
         "provider": "local",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       },
       {
         "provider": "mistral",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       },
       {
         "provider": "openai",
-        "down_h": 159.6,
+        "down_h": 162.1,
         "no_key_h": 0.0,
         "billing_h": 0.0,
-        "quota_h": 159.6
+        "quota_h": 162.1
       },
       {
         "provider": "openrouter_free",
-        "down_h": 159.6,
-        "no_key_h": 159.6,
+        "down_h": 162.1,
+        "no_key_h": 162.1,
         "billing_h": 0.0,
         "quota_h": 0.0
       }
@@ -116,7 +108,7 @@
       "number": 158,
       "branch": "bot/telegram-model-fallback-20261011",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/158",
-      "wait_h": 1534.7
+      "wait_h": 1561.6
     },
     "yapamadim_count": 37
   },
@@ -312,378 +304,378 @@
       "id": "HO-20261009-08",
       "to": "auditor",
       "status": "open",
-      "age_h": 1559.1,
+      "age_h": 1585.9,
       "task": "Furkan'a yükselt: Shorts upload için YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN Actions secret'ları (kalan tek madde). TinyFish kısmı çözüldü: profil id'leri config"
     },
     {
       "id": "HO-IMP-20261019-slow-shorts-free-smoke-once",
       "to": "auditor",
       "status": "open",
-      "age_h": 1334.2,
+      "age_h": 1361.1,
       "task": "[.github/workflows/shorts-free-smoke-once.yml] .github/workflows/shorts-free-smoke-once.yml iş akışındaki 66 saniyelik medyan çalışma süresini kısaltmak için; p"
     },
     {
       "id": "CI-39269730285",
       "to": "grok",
       "status": "open",
-      "age_h": 1325.5,
+      "age_h": 1352.4,
       "task": "CI failure in 'archive-heal' run 39269730285: jobs heal[Commit healed archives only]; first error: Process completed with exit code 1."
     },
     {
       "id": "HO-IMP-20261020-slow-tinyfish-youtube-analytics",
       "to": "auditor",
       "status": "open",
-      "age_h": 1310.2,
+      "age_h": 1337.1,
       "task": "[.github/workflows/tinyfish-youtube-analytics.yml] 'tinyfish-youtube-analytics' medyan 99 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari "
     },
     {
       "id": "CI-39382139527",
       "to": "grok",
       "status": "open",
-      "age_h": 1309.3,
+      "age_h": 1336.2,
       "task": "CI failure in 'archive-heal' run 39382139527: jobs heal[Commit healed archives only]; first error: Process completed with exit code 1."
     },
     {
       "id": "HO-IMP-20261021-slow-auto-merge-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 1286.2,
+      "age_h": 1313.1,
       "task": "[.github/workflows/auto-merge-gate.yml] 'auto-merge-gate' medyan 58 sn (44 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atl"
     },
     {
       "id": "CI-39568642118",
       "to": "grok",
       "status": "open",
-      "age_h": 1283.7,
+      "age_h": 1310.5,
       "task": "CI failure in 'archive-heal' run 39568642118: jobs heal[Commit healed archives only]; first error: Process completed with exit code 1."
     },
     {
       "id": "CI-39592612716",
       "to": "grok",
       "status": "open",
-      "age_h": 1280.5,
+      "age_h": 1307.4,
       "task": "CI failure in 'archive-heal' run 39592612716: jobs heal[Commit healed archives only]; first error: Process completed with exit code 1."
     },
     {
       "id": "CI-39617972568",
       "to": "grok",
       "status": "open",
-      "age_h": 1277.4,
+      "age_h": 1304.3,
       "task": "CI failure in 'archive-heal' run 39617972568: jobs heal[Heal archives from git history (fail-closed)]; first error: Process completed with exit code 1."
     },
     {
       "id": "HO-IMP-20261022-slow-shorts-render-tests",
       "to": "auditor",
       "status": "open",
-      "age_h": 1262.2,
+      "age_h": 1289.1,
       "task": "[.github/workflows/shorts-render-tests.yml] 'shorts-render-tests' medyan 57 sn (3 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresi"
     },
     {
       "id": "CI-39733548992",
       "to": "grok",
       "status": "open",
-      "age_h": 1261.6,
+      "age_h": 1288.5,
       "task": "CI failure in 'archive-heal' run 39733548992: jobs heal[Commit healed archives only]; first error: Process completed with exit code 1."
     },
     {
       "id": "CI-39755405014",
       "to": "grok",
       "status": "open",
-      "age_h": 1258.6,
+      "age_h": 1285.5,
       "task": "CI failure in 'archive-heal' run 39755405014: jobs heal[Heal archives from git history (fail-closed)]; first error: Traceback (most recent call last):"
     },
     {
       "id": "HO-IMP-20261023-slow-archive-heal",
       "to": "auditor",
       "status": "open",
-      "age_h": 1238.2,
+      "age_h": 1265.1,
       "task": "[.github/workflows/archive-heal.yml] .github/workflows/archive-heal.yml workflow'undaki 68 saniyelik medyan süreyi düşürmek amacıyla, pip ve apt bağımlılık pake"
     },
     {
       "id": "HO-IMP-20261024-slow-worker-orchestration-tests",
       "to": "auditor",
       "status": "open",
-      "age_h": 1214.2,
+      "age_h": 1241.1,
       "task": "[.github/workflows/worker-orchestration-tests.yml] .github/workflows/worker-orchestration-tests.yml workflow'undaki 56 saniyelik darboğazı gidermek için Pip ve "
     },
     {
       "id": "CI-40086311263",
       "to": "grok",
       "status": "open",
-      "age_h": 1209.5,
+      "age_h": 1236.4,
       "task": "CI failure in 'shorts-free-smoke-once' run 40086311263: jobs smoke[Run free-first unit tests]; first error: test_cerno_30s_cap_and_broadcast_clips_block_without"
     },
     {
       "id": "CI-40115771434",
       "to": "grok",
       "status": "open",
-      "age_h": 1202.7,
+      "age_h": 1229.5,
       "task": "CI failure in 'shorts-render-tests' run 40115771434: jobs test[?]; first error: tests/test_shorts_atomic_gate.py::AtomicShortsGateTests::test_audio_rejection_le"
     },
     {
       "id": "HO-IMP-20261025-slow-codeql-code-scanning",
       "to": "auditor",
       "status": "open",
-      "age_h": 1190.2,
+      "age_h": 1217.1,
       "task": "[.github/workflows/codeql.yml] 'CodeQL code scanning' medyan 70 sn (32 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, b"
     },
     {
       "id": "HO-IMP-20261027-slow-research-learner",
       "to": "auditor",
       "status": "open",
-      "age_h": 1137.4,
+      "age_h": 1164.2,
       "task": "[.github/workflows/research-learner.yml] .github/workflows/research-learner.yml iş akışındaki 85 saniyelik darboğazı gidermek için; Pip ve APT paket kurulum adı"
     },
     {
       "id": "HO-IMP-20261028-provider-cerebras",
       "to": "auditor",
       "status": "open",
-      "age_h": 1112.6,
+      "age_h": 1139.5,
       "task": "[config/model_providers.json] GitHub Actions CI/CD hatlarındaki darboğazı gidermek amacıyla, `config/model_providers.json` dosyasında `cerebras` sağlayıcısı, so"
     },
     {
       "id": "HO-IMP-20261029-slow-improvement-bot",
       "to": "auditor",
       "status": "open",
-      "age_h": 1088.5,
+      "age_h": 1115.3,
       "task": "[.github/workflows/improvement-bot.yml] .github/workflows/improvement-bot.yml dosyasındaki 49 saniyelik derleme darboğazını gidermek için pip ve apt adımlarına "
     },
     {
       "id": "HO-IMP-20261030-fail-shorts-cdc-source-audit",
       "to": "auditor",
       "status": "open",
-      "age_h": 1064.6,
+      "age_h": 1091.5,
       "task": "[.github/workflows/shorts-cdc-source-audit.yml] GitHub Actions üzerindeki darboğazı çözmek ve 'shorts-cdc-source-audit' iş akışındaki %100 başarısızlık oranını "
     },
     {
       "id": "HO-IMP-20261031-slow-worker-orchestration-tests",
       "to": "auditor",
       "status": "open",
-      "age_h": 1041.1,
+      "age_h": 1068.0,
       "task": "[.github/workflows/worker-orchestration-tests.yml] .github/workflows/worker-orchestration-tests.yml iş akışındaki medyan 51 saniyelik darboğazı gidermek için Pi"
     },
     {
       "id": "HO-IMP-20261101-slow-codeql-code-scanning",
       "to": "auditor",
       "status": "open",
-      "age_h": 1016.2,
+      "age_h": 1043.0,
       "task": "[.github/workflows/codeql.yml] .github/workflows/codeql.yml dosyasındaki medyan 62 saniyelik CodeQL code scanning darboğazını gidermek için pip ve apt adımların"
     },
     {
       "id": "HO-IMP-20261102-fail-takipci-denetci",
       "to": "auditor",
       "status": "open",
-      "age_h": 990.4,
+      "age_h": 1017.3,
       "task": "[.github/workflows/takipci-denetci.yml] .github/workflows/takipci-denetci.yml iş akışındaki %50'lik (8/16) başarısızlık oranını azaltmak ve iş hattı darboğazını"
     },
     {
       "id": "HO-IMP-20261103-slow-tinyfish-youtube-analytics",
       "to": "auditor",
       "status": "open",
-      "age_h": 967.2,
+      "age_h": 994.1,
       "task": "[.github/workflows/tinyfish-youtube-analytics.yml] `.github/workflows/tinyfish-youtube-analytics.yml` workflow'undaki 137 saniyelik çalışma süresini düşürmek am"
     },
     {
       "id": "HO-IMP-20261104-provider-cerebras",
       "to": "auditor",
       "status": "open",
-      "age_h": 943.0,
+      "age_h": 969.8,
       "task": "[config/model_providers.json] GitHub Actions iş akışlarındaki 160.3 saatlik gecikme ve darboğazı ortadan kaldırmak için `config/model_providers.json` yapılandır"
     },
     {
       "id": "HO-IMP-20261105-slow-improvement-bot",
       "to": "auditor",
       "status": "open",
-      "age_h": 918.7,
+      "age_h": 945.6,
       "task": "[.github/workflows/improvement-bot.yml] 'improvement-bot' medyan 57 sn (5 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla"
     },
     {
       "id": "HO-IMP-20261106-handoff-ho-20261009-08",
       "to": "auditor",
       "status": "open",
-      "age_h": 895.0,
+      "age_h": 921.9,
       "task": "[state/handoffs.json] GitHub Actions süreçlerindeki darboğazları gidermek için paket yöneticisi bağımlılıklarının (`actions/cache` ile npm/pip/cargo) önbelleğe "
     },
     {
       "id": "HO-IMP-20261107-slow-auto-merge-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 872.2,
+      "age_h": 899.1,
       "task": "[.github/workflows/auto-merge-gate.yml] .github/workflows/auto-merge-gate.yml iş akışındaki 136 saniyelik medyan darboğazı gidermek için pip ve apt bağımlılık k"
     },
     {
       "id": "HO-IMP-20261108-slow-codeql-code-scanning",
       "to": "auditor",
       "status": "open",
-      "age_h": 848.1,
+      "age_h": 874.9,
       "task": "[.github/workflows/codeql.yml] .github/workflows/codeql.yml dosyasındaki CodeQL tarama süresini düşürmek için pip ve paket kurulum adımlarına actions/cache ente"
     },
     {
       "id": "HO-IMP-20261109-fail-takipci-denetci",
       "to": "auditor",
       "status": "claimed",
-      "age_h": 822.0,
+      "age_h": 848.9,
       "task": "[.github/workflows/takipci-denetci.yml] .github/workflows/takipci-denetci.yml iş akışındaki %50 (6/12) başarısızlık oranını düşürmek ve derleme darboğazını çözm"
     },
     {
       "id": "HO-IMP-20261110-slow-tinyfish-youtube-analytics",
       "to": "auditor",
       "status": "open",
-      "age_h": 798.5,
+      "age_h": 825.3,
       "task": "[.github/workflows/tinyfish-youtube-analytics.yml] .github/workflows/tinyfish-youtube-analytics.yml iş akışındaki 143 saniyelik darboğazı gidermek için pip ve a"
     },
     {
       "id": "HO-IMP-20261111-pr-158",
       "to": "auditor",
       "status": "claimed",
-      "age_h": 775.3,
+      "age_h": 802.1,
       "task": "[bot/telegram-model-fallback-20261011] GitHub Actions boru hattını hızlandırmak için iş akışlarına bağımlılık önbellekleme (actions/cache) uygulanmalı, gereksiz"
     },
     {
       "id": "HO-IMP-20261112-slow-improvement-bot",
       "to": "auditor",
       "status": "open",
-      "age_h": 750.2,
+      "age_h": 777.1,
       "task": "[.github/workflows/improvement-bot.yml] .github/workflows/improvement-bot.yml iş akışındaki 72 saniyelik medyan çalışma süresini optimize etmek için Pip ve apt "
     },
     {
       "id": "HO-IMP-20261113-provider-cerebras",
       "to": "auditor",
       "status": "open",
-      "age_h": 726.8,
+      "age_h": 753.7,
       "task": "[config/model_providers.json] GitHub Actions iş akışlarındaki darboğazı gidermek için 'config/model_providers.json' dosyasındaki fallback zincirinden 'cerebras'"
     },
     {
       "id": "HO-IMP-20261114-slow-research-learner",
       "to": "auditor",
       "status": "open",
-      "age_h": 703.8,
+      "age_h": 730.6,
       "task": "[.github/workflows/research-learner.yml] `.github/workflows/research-learner.yml` iş akışındaki 62 saniyelik medyan çalışma süresini düşürmek için; pip ve apt b"
     },
     {
       "id": "HO-IMP-20261115-slow-codeql-code-scanning",
       "to": "auditor",
       "status": "open",
-      "age_h": 679.2,
+      "age_h": 706.1,
       "task": "[.github/workflows/codeql.yml] `.github/workflows/codeql.yml` iş akışını hızlandırmak için `on.push` ve `on.pull_request` tetikleyicilerine `paths-ignore` eklen"
     },
     {
       "id": "HO-IMP-20261116-slow-auto-merge-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 654.3,
+      "age_h": 681.2,
       "task": "[.github/workflows/auto-merge-gate.yml] .github/workflows/auto-merge-gate.yml dosyasinda tespit edilen 151 saniyelik medyan sureyi dusurmek amaciyla; pip ve apt"
     },
     {
       "id": "HO-IMP-20261117-slow-tinyfish-youtube-analytics",
       "to": "auditor",
       "status": "open",
-      "age_h": 629.4,
+      "age_h": 656.3,
       "task": "[.github/workflows/tinyfish-youtube-analytics.yml] 'tinyfish-youtube-analytics' medyan 235 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari"
     },
     {
       "id": "HO-IMP-20261118-slow-knowledge-promotion-pr-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 605.8,
+      "age_h": 632.7,
       "task": "[.github/workflows/knowledge-promotion-pr-gate.yml] 'knowledge-promotion-pr-gate' medyan 1452 sn (6 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adiml"
     },
     {
       "id": "HO-IMP-20261119-fail-takipci-denetci",
       "to": "auditor",
       "status": "open",
-      "age_h": 581.5,
+      "age_h": 608.4,
       "task": "[.github/workflows/takipci-denetci.yml] 'takipci-denetci' basarisizlik orani %75 (9/12). Son kirik kosularin logundaki ilk hatayi duzelt; flaky adima retry/time"
     },
     {
       "id": "HO-IMP-20261120-provider-cerebras",
       "to": "auditor",
       "status": "open",
-      "age_h": 557.9,
+      "age_h": 584.8,
       "task": "[config/model_providers.json] 'cerebras' 7 gunde 163.2 saat dustu (no_key 163.2, billing 0.0, quota 0.0). Fallback sirasinda geri al veya anahtar/kota duzelene "
     },
     {
       "id": "HO-IMP-20261121-fail-knowledge-promotion-pr-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 534.5,
+      "age_h": 561.4,
       "task": "[.github/workflows/knowledge-promotion-pr-gate.yml] 'knowledge-promotion-pr-gate' basarisizlik orani %86 (6/7). Son kirik kosularin logundaki ilk hatayi duzelt;"
     },
     {
       "id": "HO-IMP-20261122-slow-improvement-bot",
       "to": "auditor",
       "status": "open",
-      "age_h": 510.6,
+      "age_h": 537.5,
       "task": "[.github/workflows/improvement-bot.yml] 'improvement-bot' medyan 90 sn (5 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla"
     },
     {
       "id": "HO-IMP-20261123-slow-auto-merge-gate",
       "to": "auditor",
       "status": "open",
-      "age_h": 483.9,
+      "age_h": 510.8,
       "task": "[.github/workflows/auto-merge-gate.yml] 'auto-merge-gate' medyan 196 sn (29 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle at"
     },
     {
       "id": "CI-45340603299",
       "to": "grok",
       "status": "open",
-      "age_h": 469.6,
+      "age_h": 496.4,
       "task": "CI failure in 'agents-reporter' run 45340603299: jobs agent[Persist agent output only]; first error: Process completed with exit code 1."
     },
     {
       "id": "HO-IMP-20261124-slow-tinyfish-youtube-analytics",
       "to": "auditor",
       "status": "open",
-      "age_h": 460.1,
+      "age_h": 487.0,
       "task": "[.github/workflows/tinyfish-youtube-analytics.yml] .github/workflows/tinyfish-youtube-analytics.yml workflow'unun 117 saniyelik medyan süresini kısaltmak için p"
     },
     {
       "id": "HO-IMP-20261127-slow-automation-runner",
       "to": "auditor",
       "status": "open",
-      "age_h": 388.8,
+      "age_h": 415.7,
       "task": "[.github/workflows/automation-runner.yml] `.github/workflows/automation-runner.yml` iş akışında tespit edilen 76 saniyelik darboğazı gidermek amacıyla; pip ve a"
     },
     {
       "id": "CI-46716537405",
       "to": "grok",
       "status": "open",
-      "age_h": 289.4,
+      "age_h": 316.3,
       "task": "CI failure in 'worker-orchestration-tests' run 46716537405: jobs test[Unit and integration tests/Knowledge integrity and race tests]; first error: test_real_rep"
     },
     {
       "id": "CI-46716419601",
       "to": "grok",
       "status": "open",
-      "age_h": 289.4,
+      "age_h": 316.3,
       "task": "CI failure in 'knowledge-lint' run 46716419601: jobs test[Knowledge / lessons integrity + lesson-learner tests]; first error: test_real_repo_promotions_apply_an"
     },
     {
       "id": "CI-46738654589",
       "to": "grok",
       "status": "open",
-      "age_h": 287.5,
+      "age_h": 314.4,
       "task": "CI failure in 'worker-orchestration-tests' run 46738654589: jobs test[Unit and integration tests]; first error: no error line matched"
     },
     {
       "id": "HO-IMP-20261201-fail-knowledge-lint",
       "to": "auditor",
       "status": "open",
-      "age_h": 284.1,
+      "age_h": 310.9,
       "task": "[.github/workflows/knowledge-lint.yml] `.github/workflows/knowledge-lint.yml` dosyasındaki flaky adıma `timeout-minutes: 5` sınırı eklenmeli, geçici ağ ve bağım"
     },
     {
       "id": "HO-IMP-20261203-fail-worker-orchestration-tests",
       "to": "auditor",
       "status": "open",
-      "age_h": 254.8,
+      "age_h": 281.7,
       "task": "[.github/workflows/worker-orchestration-tests.yml] 'worker-orchestration-tests' basarisizlik orani %82 (31/38). Son kirik kosularin logundaki ilk hatayi duzelt;"
     },
     {
       "id": "CI-47546400781",
       "to": "grok",
       "status": "open",
-      "age_h": 194.8,
+      "age_h": 221.7,
       "task": "CI failure in 'provider-health' run 47546400781: jobs check[Persist state/provider_health.json only]; first error: Process completed with exit code 1."
     }
   ],
@@ -692,407 +684,395 @@
       "number": 158,
       "branch": "bot/telegram-model-fallback-20261011",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/158",
-      "wait_h": 1534.7
+      "wait_h": 1561.6
     },
     {
       "number": 265,
       "branch": "bot/CI-39218921179-39219028905",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/265",
-      "wait_h": 1332.1
+      "wait_h": 1359.0
     },
     {
       "number": 267,
       "branch": "bot/CI-39269730285-39269909672",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/267",
-      "wait_h": 1325.5
+      "wait_h": 1352.4
     },
     {
       "number": 271,
       "branch": "bot/CI-39364890322-39364989642",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/271",
-      "wait_h": 1312.5
+      "wait_h": 1339.4
     },
     {
       "number": 275,
       "branch": "bot/CI-39382139527-39382253704",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/275",
-      "wait_h": 1309.3
+      "wait_h": 1336.2
     },
     {
       "number": 277,
       "branch": "bot/CI-39456475383-39456639571",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/277",
-      "wait_h": 1299.7
+      "wait_h": 1326.6
     },
     {
       "number": 279,
       "branch": "bot/CI-39458487246-39458632717",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/279",
-      "wait_h": 1299.5
+      "wait_h": 1326.3
     },
     {
       "number": 286,
       "branch": "bot/CI-39568642118-39568760132",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/286",
-      "wait_h": 1283.7
+      "wait_h": 1310.5
     },
     {
       "number": 288,
       "branch": "bot/CI-39591667571-39591813281",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/288",
-      "wait_h": 1280.6
+      "wait_h": 1307.5
     },
     {
       "number": 290,
       "branch": "bot/CI-39592612716-39592712349",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/290",
-      "wait_h": 1280.5
+      "wait_h": 1307.4
     },
     {
       "number": 292,
       "branch": "bot/CI-39617972568-39618168443",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/292",
-      "wait_h": 1277.4
+      "wait_h": 1304.3
     },
     {
       "number": 294,
       "branch": "bot/HO-IMP-20261022-slow-shorts-render-tests-39730491018",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/294",
-      "wait_h": 1262.2
-    },
-    {
-      "number": 298,
-      "branch": "bot/CI-39733548992-39733655968",
-      "url": "https://github.com/cerniva/ai-shared-workspace/pull/298",
-      "wait_h": 1261.7
+      "wait_h": 1289.1
     },
     {
       "number": 296,
       "branch": "bot/CI-39733346498-39733433084",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/296",
-      "wait_h": 1261.7
+      "wait_h": 1288.6
+    },
+    {
+      "number": 298,
+      "branch": "bot/CI-39733548992-39733655968",
+      "url": "https://github.com/cerniva/ai-shared-workspace/pull/298",
+      "wait_h": 1288.5
     },
     {
       "number": 302,
       "branch": "bot/CI-39755405014-39755603005",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/302",
-      "wait_h": 1258.6
+      "wait_h": 1285.5
     },
     {
       "number": 300,
       "branch": "bot/CI-39755284076-39755400923",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/300",
-      "wait_h": 1258.6
+      "wait_h": 1285.5
     },
     {
       "number": 305,
       "branch": "bot/HO-IMP-20261023-slow-archive-heal-39908301440",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/305",
-      "wait_h": 1238.1
+      "wait_h": 1265.0
     },
     {
       "number": 311,
       "branch": "bot/CI-39925351995-39925547310",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/311",
-      "wait_h": 1235.5
+      "wait_h": 1262.4
     },
     {
       "number": 313,
       "branch": "bot/CI-39961063903-39961195602",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/313",
-      "wait_h": 1230.6
+      "wait_h": 1257.5
     },
     {
       "number": 316,
       "branch": "bot/CI-39995132216-39995320554",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/316",
-      "wait_h": 1226.6
+      "wait_h": 1253.5
     },
     {
       "number": 363,
       "branch": "bot/CI-40449518705-40449615655",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/363",
-      "wait_h": 1143.2
+      "wait_h": 1170.1
     },
     {
       "number": 372,
       "branch": "bot/CI-40641794188-40641904207",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/372",
-      "wait_h": 1117.9
+      "wait_h": 1144.8
     },
     {
       "number": 381,
       "branch": "bot/CI-40806810609-40806923713",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/381",
-      "wait_h": 1097.5
+      "wait_h": 1124.4
     },
     {
       "number": 386,
       "branch": "bot/CI-40922447912-40922528962",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/386",
-      "wait_h": 1082.5
+      "wait_h": 1109.3
     },
     {
       "number": 385,
       "branch": "bot/CI-40922469080-40922631635",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/385",
-      "wait_h": 1082.5
+      "wait_h": 1109.3
     },
     {
       "number": 387,
       "branch": "bot/HO-IMP-20261030-fail-shorts-cdc-source-audit-41048343027",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/387",
-      "wait_h": 1064.6
+      "wait_h": 1091.4
     },
     {
       "number": 388,
       "branch": "bot/HO-IMP-20261031-slow-worker-orchestration-tests-41194981907",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/388",
-      "wait_h": 1041.0
+      "wait_h": 1067.9
     },
     {
       "number": 390,
       "branch": "bot/HO-IMP-20261102-fail-takipci-denetci-41454864036",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/390",
-      "wait_h": 990.4
+      "wait_h": 1017.3
     },
     {
       "number": 392,
       "branch": "bot/HO-IMP-20261104-provider-cerebras-41835250467",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/392",
-      "wait_h": 942.9
+      "wait_h": 969.8
     },
     {
       "number": 394,
       "branch": "bot/HO-IMP-20261106-handoff-ho-20261009-08-42222303837",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/394",
-      "wait_h": 895.0
+      "wait_h": 921.9
     },
     {
       "number": 396,
       "branch": "bot/CI-42365072900-42365113240",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/396",
-      "wait_h": 873.3
+      "wait_h": 900.2
     },
     {
       "number": 411,
       "branch": "bot/HO-IMP-20261114-slow-research-learner-43594135991",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/411",
-      "wait_h": 703.7
+      "wait_h": 730.6
     },
     {
       "number": 412,
       "branch": "bot/HO-IMP-20261115-slow-codeql-code-scanning-43715955149",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/412",
-      "wait_h": 679.2
+      "wait_h": 706.1
     },
     {
       "number": 422,
       "branch": "bot/HO-IMP-20261121-fail-knowledge-promotion-pr-gate-44909655684",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/422",
-      "wait_h": 534.4
+      "wait_h": 561.3
     },
     {
       "number": 424,
       "branch": "bot/CI-44995068615-44995113555",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/424",
-      "wait_h": 517.3
+      "wait_h": 544.2
     },
     {
       "number": 425,
       "branch": "bot/HO-IMP-20261122-slow-improvement-bot-45027688420",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/425",
-      "wait_h": 510.6
+      "wait_h": 537.4
     },
     {
       "number": 426,
       "branch": "bot/HO-IMP-20261123-slow-auto-merge-gate-45213903003",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/426",
-      "wait_h": 483.8
+      "wait_h": 510.7
     },
     {
       "number": 428,
       "branch": "bot/CI-45340603299-45340675551",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/428",
-      "wait_h": 469.6
+      "wait_h": 496.4
     },
     {
       "number": 429,
       "branch": "bot/HO-IMP-20261124-slow-tinyfish-youtube-analytics-45432048265",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/429",
-      "wait_h": 460.0
-    },
-    {
-      "number": 434,
-      "branch": "bot/lessons-pr-404",
-      "url": "https://github.com/cerniva/ai-shared-workspace/pull/434",
-      "wait_h": 452.2
+      "wait_h": 486.9
     },
     {
       "number": 436,
       "branch": "bot/CI-45513868158-45514068225",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/436",
-      "wait_h": 452.1
+      "wait_h": 479.0
+    },
+    {
+      "number": 434,
+      "branch": "bot/lessons-pr-404",
+      "url": "https://github.com/cerniva/ai-shared-workspace/pull/434",
+      "wait_h": 479.0
     },
     {
       "number": 437,
       "branch": "bot/HO-IMP-20261127-slow-automation-runner-46023623400",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/437",
-      "wait_h": 388.7
+      "wait_h": 415.6
     },
     {
       "number": 442,
       "branch": "bot/CI-46716419601-46716523839",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/442",
-      "wait_h": 289.4
+      "wait_h": 316.3
     },
     {
       "number": 441,
       "branch": "bot/CI-46716537405-46716757542",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/441",
-      "wait_h": 289.4
+      "wait_h": 316.3
     },
     {
       "number": 445,
       "branch": "bot/CI-46738654589-46738922003",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/445",
-      "wait_h": 287.5
+      "wait_h": 314.4
     },
     {
       "number": 449,
       "branch": "bot/HO-IMP-20261201-fail-knowledge-lint-46775066437",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/449",
-      "wait_h": 283.8
+      "wait_h": 310.7
     },
     {
       "number": 456,
       "branch": "bot/HO-IMP-20261203-fail-worker-orchestration-tests-47041308405",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/456",
-      "wait_h": 254.8
+      "wait_h": 281.7
     },
     {
       "number": 459,
       "branch": "bot/CI-47279038309-47279119813",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/459",
-      "wait_h": 229.9
+      "wait_h": 256.8
     },
     {
       "number": 461,
       "branch": "bot/CI-47280185238-47280317577",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/461",
-      "wait_h": 229.7
+      "wait_h": 256.6
     },
     {
       "number": 467,
       "branch": "bot/CI-47617078411-47617108206",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/467",
-      "wait_h": 181.8
+      "wait_h": 208.6
     },
     {
       "number": 466,
       "branch": "bot/CI-47617078473-47617104584",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/466",
-      "wait_h": 181.8
+      "wait_h": 208.6
     },
     {
       "number": 469,
       "branch": "bot/CI-47629615564-47629654242",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/469",
-      "wait_h": 179.3
+      "wait_h": 206.1
     },
     {
       "number": 473,
       "branch": "bot/lessons-pr-472",
       "url": "https://github.com/cerniva/ai-shared-workspace/pull/473",
-      "wait_h": 166.1
+      "wait_h": 192.9
     }
   ],
   "suggestions": [
     {
-      "key": "slow-knowledge-promotion-pr-gate",
-      "kind": "speedup",
-      "target": ".github/workflows/knowledge-promotion-pr-gate.yml",
-      "text": "'knowledge-promotion-pr-gate' medyan 2722 sn (2 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
-    },
-    {
       "key": "slow-auto-merge-gate",
       "kind": "speedup",
       "target": ".github/workflows/auto-merge-gate.yml",
-      "text": "'auto-merge-gate' medyan 205 sn (16 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
+      "text": "'auto-merge-gate' medyan 194 sn (12 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
       "key": "slow-codeql-code-scanning",
       "kind": "speedup",
       "target": ".github/workflows/codeql.yml",
-      "text": "'CodeQL code scanning' medyan 64 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
+      "text": "'CodeQL code scanning' medyan 65 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
-      "key": "fail-takipci-denetci",
-      "kind": "reliability",
-      "target": ".github/workflows/takipci-denetci.yml",
-      "text": "'takipci-denetci' basarisizlik orani %60 (3/5). Son kirik kosularin logundaki ilk hatayi duzelt; flaky adima retry/timeout ekle."
+      "key": "slow-worker-orchestration-tests",
+      "kind": "speedup",
+      "target": ".github/workflows/worker-orchestration-tests.yml",
+      "text": "'worker-orchestration-tests' medyan 49 sn (11 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
       "key": "provider-cerebras",
       "kind": "provider",
       "target": "config/model_providers.json",
-      "text": "'cerebras' 7 gunde 159.6 saat dustu (no_key 159.6, billing 0.0, quota 0.0). Fallback sirasinda geri al veya anahtar/kota duzelene kadar zincirden cikar."
+      "text": "'cerebras' 7 gunde 162.1 saat dustu (no_key 162.1, billing 0.0, quota 0.0). Fallback sirasinda geri al veya anahtar/kota duzelene kadar zincirden cikar."
     },
     {
       "key": "handoff-ho-20261009-08",
       "kind": "handoff",
       "target": "state/handoffs.json",
-      "text": "HO-20261009-08 (auditor, open) 1559.1 saattir acik; sahibine hatirlat veya kapat."
+      "text": "HO-20261009-08 (auditor, open) 1585.9 saattir acik; sahibine hatirlat veya kapat."
     },
     {
       "key": "pr-158",
       "kind": "review",
       "target": "bot/telegram-model-fallback-20261011",
-      "text": "bot PR #158 (bot/telegram-model-fallback-20261011) 1534.7 saattir bekliyor; incele/birlestir/kapat."
+      "text": "bot PR #158 (bot/telegram-model-fallback-20261011) 1561.6 saattir bekliyor; incele/birlestir/kapat."
     }
   ],
   "ranked_speedups": [
     {
-      "key": "slow-knowledge-promotion-pr-gate",
-      "kind": "speedup",
-      "target": ".github/workflows/knowledge-promotion-pr-gate.yml",
-      "text": "'knowledge-promotion-pr-gate' medyan 2722 sn (2 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
-    },
-    {
       "key": "slow-auto-merge-gate",
       "kind": "speedup",
       "target": ".github/workflows/auto-merge-gate.yml",
-      "text": "'auto-merge-gate' medyan 205 sn (16 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
+      "text": "'auto-merge-gate' medyan 194 sn (12 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
       "key": "slow-codeql-code-scanning",
       "kind": "speedup",
       "target": ".github/workflows/codeql.yml",
-      "text": "'CodeQL code scanning' medyan 64 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
+      "text": "'CodeQL code scanning' medyan 65 sn (1 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
-      "key": "fail-takipci-denetci",
-      "kind": "reliability",
-      "target": ".github/workflows/takipci-denetci.yml",
-      "text": "'takipci-denetci' basarisizlik orani %60 (3/5). Son kirik kosularin logundaki ilk hatayi duzelt; flaky adima retry/timeout ekle."
+      "key": "slow-worker-orchestration-tests",
+      "kind": "speedup",
+      "target": ".github/workflows/worker-orchestration-tests.yml",
+      "text": "'worker-orchestration-tests' medyan 49 sn (11 kosu). Pip/apt adimlarina actions/cache ekle, gereksiz adimlari paths filtresiyle atla, bagimsiz test adimlarini paralel job'a bol."
     },
     {
       "key": "provider-cerebras",
       "kind": "provider",
       "target": "config/model_providers.json",
-      "text": "'cerebras' 7 gunde 159.6 saat dustu (no_key 159.6, billing 0.0, quota 0.0). Fallback sirasinda geri al veya anahtar/kota duzelene kadar zincirden cikar."
+      "text": "'cerebras' 7 gunde 162.1 saat dustu (no_key 162.1, billing 0.0, quota 0.0). Fallback sirasinda geri al veya anahtar/kota duzelene kadar zincirden cikar."
     },
     {
       "key": "handoff-ho-20261009-08",
       "kind": "handoff",
       "target": "state/handoffs.json",
-      "text": "HO-20261009-08 (auditor, open) 1559.1 saattir acik; sahibine hatirlat veya kapat."
+      "text": "HO-20261009-08 (auditor, open) 1585.9 saattir acik; sahibine hatirlat veya kapat."
     },
     {
       "key": "pr-158",
       "kind": "review",
       "target": "bot/telegram-model-fallback-20261011",
-      "text": "bot PR #158 (bot/telegram-model-fallback-20261011) 1534.7 saattir bekliyor; incele/birlestir/kapat."
+      "text": "bot PR #158 (bot/telegram-model-fallback-20261011) 1561.6 saattir bekliyor; incele/birlestir/kapat."
     }
   ],
   "speedup": null,
