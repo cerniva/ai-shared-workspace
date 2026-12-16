@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:29:26+00:00",
+  "generated_at": "2026-12-16T16:16:54+00:00",
   "provider_available": true,
   "domains": {
     "finance": {
@@ -15,10 +15,7 @@
     },
     "system": {
       "source": "https://github.blog/changelog/feed/",
-      "status": "staged",
-      "path": "intake/promotions/2026-12-16-research-learner-system.json",
-      "learning_id": "learn_4631b429d1d318d7",
-      "source_id": "src_c47bbcd15b32d194"
+      "status": "model_unavailable"
     }
   }
 }
