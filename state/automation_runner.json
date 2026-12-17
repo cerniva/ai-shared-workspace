@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T00:03:14+00:00",
+  "generated_at": "2026-12-17T05:50:23+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 49856181505,
+          "id": 49937541926,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-16T17:13:05Z",
+          "created_at": "2026-12-17T00:03:15Z",
           "event": "workflow_dispatch"
         }
       },
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 49856199018,
+          "id": 49937553221,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-16T17:13:09Z",
+          "created_at": "2026-12-17T00:03:20Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 49924265736,
+          "id": 49968444277,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-16T22:45:52Z",
+          "created_at": "2026-12-17T03:32:15Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 49881018256,
+          "id": 49947931082,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-16T19:10:27Z",
+          "created_at": "2026-12-17T01:08:46Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla (failure) sonuçlandığı için sağlıksız görünmektedir. Ayrıca aynı projedeki shorts-free-render.yml iş akışının hiç çalıştırılmadığı (never_run) gözlemlenmiştir. Diğer tüm projelerdeki otomasyonlar başarıyla tamamlanmıştır."
+  "model_summary": null
 }
