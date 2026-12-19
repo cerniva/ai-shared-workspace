@@ -27,6 +27,15 @@ class SvgChartValueGateTests(unittest.TestCase):
         res = svg_chart.chart_gate(out, SERIES)
         self.assertEqual(res["status"], "PASS", res)
 
+    def test_missing_as_of_label_is_rejected(self):
+        out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
+        txt = out.read_text()
+        txt = txt.replace(f" | {SERIES['as_of']}", "")
+        out.write_text(txt)
+        res = svg_chart.chart_gate(out, SERIES)
+        self.assertEqual(res["status"], "FAIL", res)
+        self.assertIn("as_of not printed on chart", res["reasons"])
+
     def test_tampered_y_value_is_rejected(self):
         out = svg_chart.render_line_svg(SERIES, self.tmp_path / "c.svg")
         txt = out.read_text()
