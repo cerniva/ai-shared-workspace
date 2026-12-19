@@ -1,0 +1,39 @@
+{
+  "handoff_id": "CI-47617078473",
+  "source": "ci-bekci",
+  "run_id": "47617104584",
+  "task": "CI failure in 'knowledge-lint' run 47617078473: jobs test[Knowledge / lessons integrity + lesson-learner tests]; first error: test_real_repo_promotions_apply_and_are_idempotent (tests.test_knowledge_integrity.IntegrityTests.test_real_repo_promotions_apply_and_are_idempotent)",
+  "generated_at": "2026-12-06T06:17:01+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47617078473",
+    "evidence": [
+      {
+        "path": "tests/test_knowledge_integrity.py",
+        "observation": "CI run 47617078473 reported a failure in test_real_repo_promotions_apply_and_are_idempotent under IntegrityTests."
+      }
+    ],
+    "factual_findings": [
+      "CI run 47617078473 failed in job 'test[Knowledge / lessons integrity + lesson-learner tests]' within tests/test_knowledge_integrity.py.",
+      "The failed test IntegrityTests.test_real_repo_promotions_apply_and_are_idempotent resides in tests/test_knowledge_integrity.py.",
+      "The test in tests/test_knowledge_integrity.py evaluates lesson promotion workflows against repository knowledge files under .agent-knowledge/ and knowledge/."
+    ],
+    "hypotheses": [
+      "A candidate lesson in .agent-knowledge/ or knowledge/ has missing or invalid metadata fields causing promotion execution in tests/test_knowledge_integrity.py to fail.",
+      "Applying promotions twice in tests/test_knowledge_integrity.py modifies target files in .agent-knowledge/ or knowledge/ non-identically, violating idempotency expectations."
+    ],
+    "recommendation": "Run `pytest tests/test_knowledge_integrity.py -k test_real_repo_promotions_apply_and_are_idempotent` locally to inspect the exact assertion failure diff.",
+    "confidence": 0.85,
+    "next_action": "Execute `pytest tests/test_knowledge_integrity.py -k test_real_repo_promotions_apply_and_are_idempotent -vv` locally and check candidate files in .agent-knowledge/.",
+    "timing": {
+      "started_at": "2026-12-06T06:17:02.133326+00:00",
+      "duration_ms": 11566
+    },
+    "usage": {
+      "input_tokens": 184,
+      "output_tokens": 413,
+      "total_tokens": 2742
+    }
+  }
+}

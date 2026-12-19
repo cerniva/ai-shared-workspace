@@ -1356,6 +1356,23 @@
       "notes": [
         "2026-12-05T17:15:17+00:00 team-worker: research-learner (team-research): Provision or update at least one valid API key in GitHub Secrets / environment config (e.g., top up OpenAI quota or refresh Gemini / Claude / Groq credentials) and trigger a re-run of the provider-health workflow. | sonraki: Update repo secrets with valid API credentials for at least one supported provider (e.g., Gemini or OpenAI) and verify state/provider_health.json generation."
       ]
+    },
+    {
+      "id": "CI-47617078473",
+      "from": "auditor",
+      "to": "grok",
+      "task": "CI failure in 'knowledge-lint' run 47617078473: jobs test[Knowledge / lessons integrity + lesson-learner tests]; first error: test_real_repo_promotions_apply_and_are_idempotent (tests.test_knowledge_integrity.IntegrityTests.test_real_repo_promotions_apply_and_are_idempotent)",
+      "reason_cannot_do": "ci-bekci: kirmizi CI otomatik onarim isi",
+      "evidence": "ci-bekci dispatch CI-47617078473",
+      "status": "claimed",
+      "created_at": "2026-12-06T06:17:01+00:00",
+      "updated_at": "2026-12-06T06:17:01+00:00",
+      "claimed_at": "2026-12-06T06:17:01+00:00",
+      "notes": [
+        "2026-12-06T06:17:01+00:00 grok: team-worker devraldi",
+        "2026-12-06T06:17:01+00:00 team-worker: model sonucu state/team_work/CI-47617078473.json (gemini/gemini-3.6-flash), PR bekliyor"
+      ],
+      "claimed_by": "team-worker"
     }
   ]
 }
