@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T18:58:58+00:00",
+  "generated_at": "2026-12-24T00:20:21+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 51330822461,
+          "id": 51413072872,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-23T12:20:51Z",
-          "event": "schedule"
+          "created_at": "2026-12-23T18:58:59Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 51320964745,
+          "id": 51413083825,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-23T11:28:18Z",
+          "created_at": "2026-12-23T18:59:03Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 51403725751,
+          "id": 51463978675,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-23T18:12:50Z",
+          "created_at": "2026-12-23T23:30:25Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 51404361237,
+          "id": 51464582660,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-23T18:15:53Z",
+          "created_at": "2026-12-23T23:34:02Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad modülündeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmıştır. Ayrıca aynı modüldeki shorts-free-render.yml iş akışı hiç çalıştırılmamıştır. Diğer tüm modüllerdeki iş akışları ise sorunsuz bir şekilde tamamlanmıştır."
+  "model_summary": null
 }
