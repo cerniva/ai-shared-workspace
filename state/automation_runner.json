@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T05:58:06+00:00",
+  "generated_at": "2026-12-25T13:44:24+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 51681622500,
+          "id": 51783488455,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-24T22:52:31Z",
-          "event": "workflow_dispatch"
+          "created_at": "2026-12-25T12:15:20Z",
+          "event": "schedule"
         }
       },
       "dispatched": [
@@ -58,10 +58,10 @@
     "knowledge": {
       "workflows": {
         "knowledge-promote.yml": {
-          "id": 47707228083,
+          "id": 51737944531,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-06T21:59:13Z",
+          "created_at": "2026-12-25T06:15:07Z",
           "event": "push"
         }
       },
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 51681633280,
+          "id": 51735761616,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-24T22:52:36Z",
+          "created_at": "2026-12-25T05:58:12Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 51688712411,
+          "id": 51743506615,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-24T23:46:26Z",
+          "created_at": "2026-12-25T06:57:55Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 51712004980,
+          "id": 51763923797,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-25T02:47:53Z",
+          "created_at": "2026-12-25T09:35:12Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısız sonuçlandığı ve shorts-free-render.yml henüz hiç çalıştırılmadığı için sağlıksız görünmektedir. Ayrıca finans bölümünde runner workflow'unun repoda eksik olduğu belirtilmiştir. Diğer tüm otomasyonlar sorunsuz şekilde başarıyla tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışının hata loglarını inceleyin ve shorts-free-render.yml tetikleme durumunu kontrol edin."
 }
