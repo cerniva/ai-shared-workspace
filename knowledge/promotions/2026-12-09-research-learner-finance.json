@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "source_name": "Federal Reserve Board press releases RSS",
+      "canonical": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "category": "finance-news",
+      "purpose": "Keyless primary feed for finance research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed gives headline/link only; figures in this learning were read from the linked release page https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm. Survey data is triennial and backward-looking.",
+      "discovered_at": "2026-10-09T22:36:57+00:00",
+      "provenance": "verified",
+      "last_successful_use": "2026-10-10T03:30:00+03:00",
+      "failure_note": null
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_e22b7eb78dadd5de",
+      "title": "Federal Reserve Board press releases RSS: Federal Reserve issues FOMC statement",
+      "domain": "finance-news",
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-09 lists as newest item: \"Federal Reserve issues FOMC statement\" (Wed, 9 Dec 2026 19:00:00 GMT). Intake reviewer opened the primary release on 2026-12-25 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm, titled \"Federal Reserve issues FOMC statement\", dated December 09, 2026, for release at 2:00 p.m. EST; the statement says the Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, approved by a 12-0 vote. Feed https://www.federalreserve.gov/feeds/press_all.xml re-fetched 2026-12-25 (HTTP 200, sha256 03d9767b44f826f3c4acda79854cba87ea297f564f4b44a51fd6948f7e4dadcd) still lists this item, no longer as newest.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The finance plan should review the newly issued Federal Reserve FOMC statement to evaluate potential impacts on monetary policy, interest rates, and financial projections without executing any immediate capital allocation or operational changes.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-09T19:21:12+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ],
+  "source_refreshes": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "verified_at": "2026-12-25T06:20:00+00:00"
+    }
+  ]
+}

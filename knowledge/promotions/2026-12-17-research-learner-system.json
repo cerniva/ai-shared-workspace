@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "source_name": "GitHub changelog feed",
+      "canonical": "https://github.blog/changelog/feed",
+      "category": "github-platform",
+      "purpose": "Keyless primary feed for system research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed and item page fetched and read in full on 2026-10-25 (newest item 2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode). Changelog items describe GitHub product changes only; they do not prove this workspace uses the feature.",
+      "discovered_at": "2026-10-25T06:03:22+00:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_32b7aa8dea98b2ef",
+      "title": "GitHub changelog feed: GitHub Copilot is now generally available in Xcode",
+      "domain": "github-platform",
+      "claim": "GitHub changelog feed fetched 2026-12-17 lists as newest item: \"GitHub Copilot is now generally available in Xcode\" (Thu, 17 Dec 2026 01:09:56 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/, titled \"GitHub Copilot is now generally available in Xcode\", dated December 16, 2026.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The system plan should log and review the general availability of GitHub Copilot in Xcode to evaluate its potential impact on developer productivity, security compliance, and licensing requirements without initiating any operational changes.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-17T11:52:53+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "plan_tags": [
+        "system"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ],
+  "source_refreshes": [
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "verified_at": "2026-12-25T06:20:00+00:00"
+    }
+  ]
+}
