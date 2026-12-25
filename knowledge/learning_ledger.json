@@ -111,6 +111,27 @@
       "title": "HO-06 Gumroad draft-first ürün kapısı"
     },
     {
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-11 lists as newest item: \"Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank\" (Fri, 11 Dec 2026 16:00:00 GMT). Intake reviewer opened the primary release on 2026-12-25 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm, titled \"Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank\", dated December 11, 2026, for release at 11:00 a.m. EST. Feed re-fetched 2026-12-25 (HTTP 200) still lists this item, no longer as newest.",
+      "decision": "REVIEW_ONLY: The 'finance' plan should review and document this Federal Reserve enforcement notice to track regulatory compliance trends among regional banking institutions, requiring no active operational changes at this time.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-11T22:19:53+00:00",
+      "learning_id": "learn_12294d42874089f4",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve Board press releases RSS: Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee"
+    },
+    {
       "claim": "GitHub changelog page 2026-11-25-copilot-code-review-billing-will-default-to-the-organization (feed pubDate Wed, 25 Nov 2026 22:18:03 +0000; read 2026-11-27) states that if no billing choice is saved for Copilot code review of members with a Copilot license, those reviews will be billed to the organization starting December 30, 2026; selecting Member before then keeps current billing. Applies to organizations and enterprises with Copilot Business or Enterprise. Existing Member or Organization choices stay. Accounts without AI Credits paid usage, with a billing lock, or with no billable customer are set to Member instead. The separate setting for members without a Copilot license does not change. Organization billing requires AI Credits paid usage and can increase spending.",
       "decision": "REVIEW_ONLY: if the system plan has Copilot Business/Enterprise org settings, review and explicitly choose Member or Organization before 2026-12-30; no automated policy change.",
       "domain": "github-platform",
@@ -266,6 +287,27 @@
       "title": "Video-filtered subscriber metrics are watch-page only"
     },
     {
+      "claim": "GitHub changelog feed fetched 2026-12-10 lists as newest item: \"Issue statuses and repository boards preview improvements\" (Thu, 10 Dec 2026 19:43:04 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/, titled \"Issue statuses and repository boards preview improvements\", dated December 10, 2026.",
+      "decision": "REVIEW_ONLY: The 'system' plan should review the preview improvements for issue statuses and repository boards to evaluate their potential impact on project tracking workflows without taking any implementation action.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-10T21:16:37+00:00",
+      "learning_id": "learn_1e791d5294c4d12b",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Issue statuses and repository boards preview improvements"
+    },
+    {
       "claim": "GitHub REST API list endpoints can return only the first page (often 30 records; most endpoints cap per_page at 100); a successful HTTP 200 is not proof of an exhaustive inventory, and the Link rel=next header identifies additional pages.",
       "decision": "GITHUB_REST_PAGINATION_COMPLETENESS_GATE: for list-based PR/issue/workflow/commit inventories, follow Link rel=next until exhausted or explicitly mark result PARTIAL with last cursor, pages scanned, and observed count; never assert all-green or full inventory from a connector known to return only page one. This does not apply to direct complete JSON source_catalog/learning_ledger file reads. Use fail-closed consumer test with >100 synthetic records and verify all IDs and no silent truncation.",
       "domain": "github-rest-pagination-integrity",
@@ -290,6 +332,27 @@
       "status": "active",
       "supersedes": null,
       "title": "GitHub REST inventory completeness requires following next-page links"
+    },
+    {
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-24 lists as newest item: \"Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin\" (Mon, 21 Dec 2026 21:00:00 GMT). Intake reviewer opened the primary release on 2026-12-25 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm. The full title is \"Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect\", dated December 21, 2026, for release at 4:00 p.m. EST. Feed re-fetched 2026-12-25 (HTTP 200) still lists this item as newest.",
+      "decision": "REVIEW_ONLY: The finance plan should maintain current 2026 capital requirement baseline assumptions and buffer allocations through December 31, 2027, while monitoring Federal Reserve announcements for the release of the final rule.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-24T12:45:00+00:00",
+      "learning_id": "learn_1fa05742685bc26a",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve Board press releases RSS: Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026"
     },
     {
       "claim": "YouTube highlights intro, top-moment, spike and dip labels only when they are detected, and the video should be at least 60 seconds long and have at least 100 views. Audience retention data typically takes 1-2 days. A 25-30 second Short should not be expected to receive those highlighted labels even when video-level retention exists.",
@@ -422,6 +485,27 @@
       "title": "Shopify developer changelog feed: Start Sidekick conversations from your app"
     },
     {
+      "claim": "GitHub changelog feed fetched 2026-12-14 lists as newest item: \"npm to end direct publishing with bypass-2FA tokens\" (Mon, 14 Dec 2026 20:10:38 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/, titled \"npm to end direct publishing with bypass-2FA tokens\", dated December 14, 2026. The page says npm is targeting February 28, 2027 to end direct publishing with granular access tokens that bypass 2FA.",
+      "decision": "REVIEW_ONLY: The system plan should audit all automated CI/CD publishing workflows to identify legacy npm bypass-2FA tokens and schedule their migration to Granular Access Tokens or supported authentication methods prior to enforcement.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-14T23:16:45+00:00",
+      "learning_id": "learn_285e1d354e901d49",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: npm to end direct publishing with bypass-2FA tokens"
+    },
+    {
       "claim": "URLs in Shorts descriptions and comments are non-clickable; a Related video link can be clickable in the Shorts player when advanced-feature access and eligibility are verified.",
       "decision": "Do not design a conversion CTA that depends on a raw description or comment URL; prefer native Related video only after access read-back.",
       "domain": "youtube-shorts-routing",
@@ -483,6 +567,27 @@
       ],
       "supersedes": null,
       "title": "Federal Reserve Board press releases RSS: Federal Reserve Board announces approval of application by First Bancorp"
+    },
+    {
+      "claim": "GitHub changelog feed fetched 2026-12-17 lists as newest item: \"GitHub Copilot is now generally available in Xcode\" (Thu, 17 Dec 2026 01:09:56 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/, titled \"GitHub Copilot is now generally available in Xcode\", dated December 16, 2026.",
+      "decision": "REVIEW_ONLY: The system plan should log and review the general availability of GitHub Copilot in Xcode to evaluate its potential impact on developer productivity, security compliance, and licensing requirements without initiating any operational changes.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-17T11:52:53+00:00",
+      "learning_id": "learn_32b7aa8dea98b2ef",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: GitHub Copilot is now generally available in Xcode"
     },
     {
       "claim": "Shopify developer changelog entry 'Test app network access configuration on dev stores' (feed pubDate Wed, 04 Nov 2026 18:00:00 +0000; read 2026-11-06) states dev stores created with the network_access_testing feature preview let apps test their [network_access] settings: links to hosts not in allowed_navigation_hosts show the exit warning, and the browser console warns when a storefront page loads from or sends requests to a server not in allowed_sources. The preview only warns and blocks nothing. Any app whose code links to or contacts external servers from a storefront can use it, and Shopify recommends all such apps configure these settings to avoid navigation warnings on merchant sites.",
@@ -620,6 +725,27 @@
       "title": "1990-2009 red-team: Gold fails in acute liquidity shocks and EM crises are led by external-balance deterioration"
     },
     {
+      "claim": "GitHub changelog feed fetched 2026-12-09 lists as newest item: \"Dependabot self-hosted runners will require Docker 23+\" (Tue, 08 Dec 2026 22:21:55 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/, titled \"Dependabot self-hosted runners will require Docker 23+\", dated December 8, 2026. The page says that starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher.",
+      "decision": "REVIEW_ONLY: The system plan should review current self-hosted runner environments and schedule Docker upgrades to version 23 or higher to ensure uninterrupted Dependabot operations.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-09T19:21:12+00:00",
+      "learning_id": "learn_3f92f3dbf5cfb71f",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Dependabot self-hosted runners will require Docker 23+"
+    },
+    {
       "claim": "GitHub push rulesets can restrict file paths and also apply to REST API create blob, create tree, and create or update file contents endpoints; private/internal push rulesets require an eligible plan and can block legitimate append writers without a tested bypass.",
       "decision": "ARCHIVE_REST_PUSH_RULESET_GATE: Verify repository visibility, plan, ruleset availability and writer permissions before proposing enforcement. Evaluate mode is NON-BLOCKING telemetry and must never be treated as a successful rejection test. If an eligible push ruleset can be activated safely with explicit approval, validate blocking only on disposable synthetic paths and confirm legitimate append writers remain operational; do not attempt a destructive overwrite of live archives. Until enforcement is proven, use append-only prewrite validation, expected blob SHA, prefix/length checks, and postwrite read-back; CI alone does not prevent direct API overwrite.",
       "domain": "github-archive-push-ruleset",
@@ -688,6 +814,27 @@
       ],
       "supersedes": null,
       "title": "GitHub changelog: S3 audit log streaming with OpenID Connect expands to GHE.com"
+    },
+    {
+      "claim": "GitHub changelog feed fetched 2026-12-12 lists as newest item: \"Decision models in GitHub Copilot\" (Sat, 12 Dec 2026 20:14:56 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/, titled \"Decision models in GitHub Copilot\", dated December 12, 2026. The page says decision models are in public preview in the Copilot SDK and noninteractive GitHub Copilot CLI.",
+      "decision": "REVIEW_ONLY: The system should document and monitor the 'Decision models in GitHub Copilot' headline for contextual intelligence while maintaining a strictly passive status without taking any execution or implementation steps.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-12T20:59:24+00:00",
+      "learning_id": "learn_4800461dcdb5d0ed",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Decision models in GitHub Copilot"
     },
     {
       "claim": "Per-workflow concurrency groups prevent duplicate runs of one workflow but do not serialize different workflows that push to the same branch.",
@@ -996,6 +1143,27 @@
       "title": "Reporting privacy-suppressed dimensions preserve aggregate metrics"
     },
     {
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-10 lists as newest item: \"Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system\" (Thu, 10 Dec 2026 16:45:00 GMT). Intake reviewer opened the primary release on 2026-12-25 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm, titled \"Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system\", dated December 10, 2026, for release at 11:45 a.m. EST. Feed re-fetched 2026-12-25 (HTTP 200) still lists this item, no longer as newest.",
+      "decision": "REVIEW_ONLY: The 'finance' plan should review the newly issued final rules to evaluate their long-term impact on regulatory capital requirements and ensure compliance readiness without initiating any immediate implementation actions.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-10T21:16:37+00:00",
+      "learning_id": "learn_6157d60762bd29ed",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve Board press releases RSS: Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
+    },
+    {
       "claim": "YouTube Studio Advanced Mode exported reports contain at most 500 rows; a 500-row export must not be treated as complete when the underlying report could contain more rows, and YouTube Reporting API is the documented bulk alternative.",
       "decision": "YOUTUBE_STUDIO_EXPORT_500_ROW_GATE: A Studio Advanced Mode export containing 500 data rows reaches the documented limit; label completeness UNKNOWN/POSSIBLY_TRUNCATED rather than COMPLETE. Do not assume the unexported rows exist or calculate full-channel totals by summing that potentially capped file. If complete row-level bulk data is needed, use the YouTube Reporting API only after authorization and report compatibility are verified. Keep this separate from the Reporting API header-only no-data and privacy-suppression gates.",
       "domain": "youtube-studio-analytics-export",
@@ -1153,6 +1321,27 @@
       ],
       "supersedes": null,
       "title": "Federal Reserve official RSS for speeches and rates"
+    },
+    {
+      "claim": "GitHub changelog feed fetched 2026-12-18 lists as newest item: \"Corrected VS Code agent counts in Copilot usage metrics\" (Fri, 18 Dec 2026 00:58:37 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/, titled \"Corrected VS Code agent counts in Copilot usage metrics\", dated December 17, 2026.",
+      "decision": "REVIEW_ONLY: The system should review the corrected VS Code agent count metrics to evaluate any impact on historical usage data and reporting dashboards without making operational system changes.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-18T11:34:17+00:00",
+      "learning_id": "learn_6e82a4edd62f7611",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Corrected VS Code agent counts in Copilot usage metrics"
     },
     {
       "claim": "Federal Reserve press release orders20261109a (feed pubDate Mon, 9 Nov 2026 21:00:00 GMT; page last updated November 09, 2026; read 2026-11-11) states the Board on Monday announced approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc., both of Chicago, Illinois. The approvals allow the banking organization to have a new top-tier holding company, MFB Bancorp, Inc., which would become a savings and loan holding company by acquiring Mutual Federal Bank, of Chicago. Category: Orders on Banking Applications; a routine structural approval, not a monetary policy action.",
@@ -1544,6 +1733,27 @@
       ],
       "supersedes": null,
       "title": "GitHub changelog: GitHub Desktop adds short-lived authentication tokens"
+    },
+    {
+      "claim": "GitHub changelog feed fetched 2026-12-24 lists as newest item: \"Secret scanning adds CrowdStrike and GoDaddy detectors\" (Wed, 23 Dec 2026 18:35:45 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/, titled \"Secret scanning adds CrowdStrike and GoDaddy detectors\", dated December 23, 2026. Feed re-fetched 2026-12-25 (HTTP 200) lists this item second; newest is \"Automations cron trigger and more in Copilot for JetBrains\" (Thu, 24 Dec 2026 19:35:18 +0000), published after the 2026-12-24T12:45:00+00:00 fetch.",
+      "decision": "REVIEW_ONLY: The system plan should review existing repository scanning configurations to evaluate and incorporate the new CrowdStrike and GoDaddy secret detectors to prevent potential credential exposure.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-24T12:45:00+00:00",
+      "learning_id": "learn_8f7636e476b31714",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Secret scanning adds CrowdStrike and GoDaddy detectors"
     },
     {
       "claim": "Shopify developer changelog page shop-sdk-lead-capture-now-supports-rich-authorization-requests (28 Oct 2026, flag New, surface Tools, read 2026-10-31, HTTP 200) states Shop SDK lead capture accepts an authorizationDetails attribute (serialized JSON array, type urn:shopify:shop_app:data-sharing:v1) listing requested fields as required or optional; given name, family name, phone number and birthdate can be requested, and Shop prompts users for missing values before authorization. RAR is opt-in; existing integrations need no changes. Existing scopes shop_app:user:profile and shop_app:user:phone do not prompt for missing values.",
@@ -2090,6 +2300,27 @@
       "title": "GitHub changelog: Issue types and issue fields are generally available for personal-account repositories"
     },
     {
+      "claim": "GitHub changelog feed fetched 2026-12-16 lists as newest item: \"GitHub Copilot models deprecated on December 14, 2026\" (Tue, 15 Dec 2026 21:59:30 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/, titled \"GitHub Copilot models deprecated on December 14, 2026\", dated December 15, 2026.",
+      "decision": "REVIEW_ONLY: The system plan should flag the December 14, 2026 deprecation date for periodic review and schedule an assessment of alternative GitHub Copilot models well ahead of the deadline without taking immediate operational action.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-16T01:29:26+00:00",
+      "learning_id": "learn_bd1057a4cb006660",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: GitHub Copilot models deprecated on December 14, 2026"
+    },
+    {
       "claim": "YouTube Analytics reports.query now documents an additional requirement for https://www.googleapis.com/auth/youtube.readonly. The same page still lists yt-analytics.readonly for activity reports. Samples on that page still request only yt-analytics.readonly.",
       "decision": "YOUTUBE_ANALYTICS_DUAL_SCOPE_GATE: before verified_connected, require a successful reports.query under the current documented authorization. Do not treat yt-analytics.readonly alone as sufficient while the reports.query banner requires youtube.readonly. If the token lacks youtube.readonly, classify blocked/auth_scope and do not blind-retry 401/403. Human learning_id learn_youtube_analytics_dual_scope_gate_20261003.",
       "domain": "youtube-analytics",
@@ -2245,6 +2476,27 @@
       "title": "Shopify changelog: currententrychange event.from returns the previous page in customer account full-page extensions (2027-01)"
     },
     {
+      "claim": "GitHub changelog feed fetched 2026-12-23 lists as newest item: \"Secret scanning adds a detector for Confluent\" (Tue, 22 Dec 2026 17:07:53 +0000). Intake reviewer opened the primary changelog page on 2026-12-25 (HTTP 200): https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/, titled \"Secret scanning adds a detector for Confluent\", dated December 22, 2026. Feed https://github.blog/changelog/feed re-fetched 2026-12-25 (HTTP 200, sha256 981479cd0ae3723a1306c7e7f8248ad371900d2be34d714aaf4f5a2477d72b48) still lists this item, no longer as newest.",
+      "decision": "REVIEW_ONLY: The 'system' plan should review the new Confluent secret scanning detector to evaluate its applicability to organization codebases and update internal secret management guidance, taking no automated action.",
+      "domain": "github-platform",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-23T12:38:11+00:00",
+      "learning_id": "learn_df9ceb65e7a43438",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "system"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "supersedes": null,
+      "title": "GitHub changelog feed: Secret scanning adds a detector for Confluent"
+    },
+    {
       "claim": "Official Gumroad docs (fetched 2026-10-10) state POST /v2/products requires the edit_products or account scope and publishes immediately unless draft=true or published=false; if publishing is blocked the product is saved as a draft with a warning field; GET /v2/products lists products (sales_count only with view_sales/account) and PUT /v2/products/:id/enable publishes. A personal access token is generated from an application in Gumroad advanced settings and does not expire until revoked.",
       "decision": "Request the narrowest scope that works (edit_products for draft create/read; add view_sales only if sales counts are needed). Always send draft=true, then read back with GET /v2/products/:id and require published=false before reporting success; treat a warning field as informational, not as published. Store the token as a secret and plan manual revocation since it never expires.",
       "domain": "gumroad-api",
@@ -2265,6 +2517,27 @@
       ],
       "supersedes": null,
       "title": "Gumroad draft create requires edit_products token and draft=true"
+    },
+    {
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-09 lists as newest item: \"Federal Reserve issues FOMC statement\" (Wed, 9 Dec 2026 19:00:00 GMT). Intake reviewer opened the primary release on 2026-12-25 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm, titled \"Federal Reserve issues FOMC statement\", dated December 09, 2026, for release at 2:00 p.m. EST; the statement says the Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, approved by a 12-0 vote. Feed https://www.federalreserve.gov/feeds/press_all.xml re-fetched 2026-12-25 (HTTP 200, sha256 03d9767b44f826f3c4acda79854cba87ea297f564f4b44a51fd6948f7e4dadcd) still lists this item, no longer as newest.",
+      "decision": "REVIEW_ONLY: The finance plan should review the newly issued Federal Reserve FOMC statement to evaluate potential impacts on monetary policy, interest rates, and financial projections without executing any immediate capital allocation or operational changes.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2026-12-09T19:21:12+00:00",
+      "learning_id": "learn_e22b7eb78dadd5de",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve Board press releases RSS: Federal Reserve issues FOMC statement"
     },
     {
       "claim": "DEEP_ENGAGEMENT_GATE: when authorized mature Analytics data is available, evaluate shares and net playlist-add events (videosAddedToPlaylists minus videosRemovedFromPlaylists) alongside engagedViews, retention and subscriber conversion. Normalize per 1000 engaged views when the denominator is available. Playlist metrics are absolute event counts, include Watch Later, exclude automatic uploads/history lists, and are not unique viewers, purchases, or recommendation causality.",
@@ -2870,5 +3143,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T21:59:23+00:00"
+  "updated_at": "2026-12-25T06:15:22+00:00"
 }
