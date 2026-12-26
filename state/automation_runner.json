@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T18:51:14+00:00",
+  "generated_at": "2026-12-26T23:39:41+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 51951180868,
+          "id": 51992660791,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T12:59:51Z",
+          "created_at": "2026-12-26T18:51:15Z",
           "event": "workflow_dispatch"
         }
       },
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 51951190142,
+          "id": 51992668623,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T12:59:57Z",
+          "created_at": "2026-12-26T18:51:19Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 51971184808,
+          "id": 52004111735,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T15:53:34Z",
+          "created_at": "2026-12-26T20:27:18Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 51961301802,
+          "id": 52022780614,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T14:29:03Z",
+          "created_at": "2026-12-26T23:09:08Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad modülünde youtube-upload.yml iş akışı başarısız olmuş ve shorts-free-render.yml hiç çalıştırılmamıştır. Diğer tüm modüllerdeki otomasyonlar başarıyla tamamlanmış durumdadır. Dolayısıyla yalnızca bu iki iş akışı sağlıksız görünmektedir."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla (failure) sonuçlandığı ve shorts-free-render.yml hiç çalışmadığı (never_run) için sağlıksız görünmektedir. Finance, knowledge ve system projelerindeki diğer tüm iş akışları başarıyla tamamlanmıştır. Başarısız olan youtube-upload.yml iş akışının hata günlüklerinin incelenmesi önerilir."
 }
