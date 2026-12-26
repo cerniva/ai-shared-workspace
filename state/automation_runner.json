@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:59:50+00:00",
+  "generated_at": "2026-12-26T18:51:14+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 51942698455,
+          "id": 51951180868,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T11:42:20Z",
-          "event": "schedule"
+          "created_at": "2026-12-26T12:59:51Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 51905399237,
+          "id": 51951190142,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T05:51:27Z",
+          "created_at": "2026-12-26T12:59:57Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 51925617059,
+          "id": 51971184808,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T09:04:06Z",
+          "created_at": "2026-12-26T15:53:34Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 51918047058,
+          "id": 51961301802,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-26T07:52:20Z",
+          "created_at": "2026-12-26T14:29:03Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla (failure) sonuçlandığı için sağlıksız görünmektedir. Ayrıca aynı gruptaki shorts-free-render.yml iş akışının henüz hiç çalıştırılmadığı (never_run) tespit edilmiştir. Finans, bilgi ve sistem projelerindeki diğer tüm otomasyonlar ise başarıyla tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad modülünde youtube-upload.yml iş akışı başarısız olmuş ve shorts-free-render.yml hiç çalıştırılmamıştır. Diğer tüm modüllerdeki otomasyonlar başarıyla tamamlanmış durumdadır. Dolayısıyla yalnızca bu iki iş akışı sağlıksız görünmektedir."
 }
