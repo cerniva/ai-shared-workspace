@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan": "Finans",
-  "updated_at": "2026-10-06T08:09:00+03:00",
+  "updated_at": "2026-12-01T22:00:00+03:00",
   "status": "active",
   "payoutlens_scope": "excluded",
   "persistence_contract": {
@@ -65,6 +65,94 @@
       "purpose": "Separate crude-flow recovery from refined-product and logistics bottlenecks",
       "last_verified": "2026-10-06T08:09:00+03:00",
       "reliability_limits": "Reuters synthesis of shipping data; flow recovery is volatile and does not prove logistics/refining normalization."
+    },
+    {
+      "source_id": "src_9d3604a0c6942515",
+      "source_name": "Federal Reserve History — The Smithsonian Agreement",
+      "canonical": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+      "category": "finance-monetary-regime",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Official historical account of the December 1971 agreement, its constraints and collapse",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "The account is retrospective; it does not quantify a complete cross-asset return series."
+    },
+    {
+      "source_id": "src_3e5fe1b083c6052d",
+      "source_name": "Federal Reserve History — Oil Shock of 1973–74",
+      "canonical": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+      "category": "finance-energy-inflation",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Oil price shock chronology, price magnitude and competing inflation drivers",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Historical synthesis; asset returns and country-specific impacts require separate data."
+    },
+    {
+      "source_id": "src_7edeef90e587d8d3",
+      "source_name": "Federal Reserve History — The Great Inflation",
+      "canonical": "https://www.federalreservehistory.org/essays/great-inflation",
+      "category": "finance-inflation-monetary-policy",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Long-run US inflation regime and policy context",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Historical narrative; not a substitute for original CPI, wage, productivity and rate series."
+    },
+    {
+      "source_id": "src_d69be701d0156132",
+      "source_name": "Federal Reserve Board — The Reform of October 1979",
+      "canonical": "https://www.federalreserve.gov/econres/feds/the-reform-of-october-1979-how-it-happened-and-why.htm",
+      "category": "finance-monetary-policy",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Contemporaneous evidence and analysis of the October 1979 operating-procedure change",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Research paper by Fed staff; authors' views do not necessarily represent the Board."
+    },
+    {
+      "source_id": "src_27b2053fcb6f4f58",
+      "source_name": "Federal Reserve Board — FOMC communication history 1975–2002",
+      "canonical": "https://www.federalreserve.gov/monetarypolicy/files/FOMC20030624memo01.pdf",
+      "category": "finance-monetary-policy",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "FOMC historical record of the October 1979–September 1982 nonborrowed-reserves procedure",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Historical memo; interpret together with FOMC records and realized macro data."
+    },
+    {
+      "source_id": "src_fe32b48f20adb755",
+      "source_name": "World Bank — Turkey economic stabilization and structural adjustment",
+      "canonical": "https://documents1.worldbank.org/curated/en/648401468174267608/pdf/multi_page.pdf",
+      "category": "finance-turkiye-external-sector",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Retrospective account of 1970s external shocks, short-term borrowing and 1977 slowdown",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Retrospective report; year-level summary, not a monthly asset-price dataset."
+    },
+    {
+      "source_id": "src_6b6f31faab48f076",
+      "source_name": "IMF — Economic Stabilization and Structural Adjustment: The Case of Turkey",
+      "canonical": "https://www.elibrary.imf.org/display/book/9781451970005/ch005.xml",
+      "category": "finance-turkiye-stabilization",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Turkey's 1977–80 stabilization attempts, 24 January 1980 shift and debt rescheduling",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "Historical case study; policy interpretation should be cross-checked with alternative research."
+    },
+    {
+      "source_id": "src_6d6eb85329e6f2f4",
+      "source_name": "IMF — Financial Programming and Policy: The Case of Turkey",
+      "canonical": "https://www.imf.org/external/pubs/nft/2000/turkey/index.htm",
+      "category": "finance-turkiye-external-financing",
+      "evidence_tier": "official",
+      "access_status": "verified-public",
+      "purpose": "Dresdner deposits, short-term external borrowing, arrears, capital-flow stop and 1979–80 recession",
+      "last_verified": "2026-12-01",
+      "reliability_limits": "IMF country case; historical interpretation should be triangulated with World Bank and Turkish sources."
     }
   ],
   "learnings": [
@@ -144,6 +232,63 @@
       ],
       "outcome": "active",
       "next_measurement": "Compare Gulf crude/refined flows, freight/insurance and Brent/WTI on the next run."
+    },
+    {
+      "learning_id": "learn_fin_1970s_stagflation_multifactor_20261201",
+      "title": "1970s stagflation was multi-causal; oil shocks amplified existing inflation pressures",
+      "claim": "The 1970s inflation episode cannot be attributed to oil shocks alone. Dollar devaluation, strong demand, commodity and food price pressures, capacity constraints, productivity weakness and monetary-policy credibility all contributed to the persistence and severity of inflation.",
+      "decision": "When evaluating a supply shock, separate the initial relative-price shock from pre-existing demand/inflation conditions and second-round expectations. Test bonds and equities jointly because stagflation can pressure both; do not assume conventional stock-bond diversification will hold.",
+      "domain": "finance-historical-inflation",
+      "evidence_status": "verified",
+      "source_ids": [
+        "src_3e5fe1b083c6052d",
+        "src_7edeef90e587d8d3",
+        "src_9d3604a0c6942515"
+      ],
+      "failure_history": [],
+      "fallback_history": [
+        "If country-specific price or asset-return data are unavailable, report mechanism only and mark quantitative effect as not established."
+      ],
+      "outcome": "active",
+      "next_measurement": "Build a monthly 1970–1982 panel for CPI, oil, food/commodity prices, wages/productivity, policy rates, bond yields, equities and gold; distinguish first release from revised data."
+    },
+    {
+      "learning_id": "learn_fin_turkiye_external_maturity_1977_20261201",
+      "title": "Türkiye's 1970s growth concealed short-term external-financing and rollover vulnerability",
+      "claim": "Türkiye maintained growth through public investment and external financing, increasingly short-term borrowing. When inflows stopped and commercial-debt arrears emerged in 1977, import shortages and production disruption followed; the end-1970s crisis reflected external shocks plus domestic fiscal, monetary, political and maturity vulnerabilities.",
+      "decision": "For sovereign/FX risk, assess external debt maturity, rollover needs, reserve adequacy, current account, import dependence, public-sector financing and currency mismatch alongside debt/GDP. Strong current growth is not proof that external financing is sustainable.",
+      "domain": "finance-turkiye-external-sector",
+      "evidence_status": "verified",
+      "source_ids": [
+        "src_fe32b48f20adb755",
+        "src_6b6f31faab48f076",
+        "src_6d6eb85329e6f2f4"
+      ],
+      "failure_history": [],
+      "fallback_history": [
+        "When original monthly debt and reserve data cannot be reconciled, retain the retrospective chronology and avoid fabricated point estimates."
+      ],
+      "outcome": "active",
+      "next_measurement": "Collect Türkiye 1970–1982 monthly FX, reserves, imports, external debt maturity, inflation and production data; reconcile differing historical definitions."
+    },
+    {
+      "learning_id": "learn_fin_volcker_oct1979_regime_shift_20261201",
+      "title": "October 1979 marked a change in the Fed's anti-inflation operating regime",
+      "claim": "On 6 October 1979 the FOMC shifted operating emphasis toward nonborrowed reserves and monetary aggregates, accepting more short-term federal funds rate fluctuation after gradualist policy had failed to reverse inflation expectations.",
+      "decision": "Identify policy-regime shifts rather than treating a central-bank rate series as a uniform process. In a disinflation regime transition, duration risk and recession risk can rise before longer-run inflation credibility improves.",
+      "domain": "finance-monetary-policy-history",
+      "evidence_status": "verified",
+      "source_ids": [
+        "src_d69be701d0156132",
+        "src_27b2053fcb6f4f58",
+        "src_7edeef90e587d8d3"
+      ],
+      "failure_history": [],
+      "fallback_history": [
+        "Do not attribute every 1980–82 asset move to the October 1979 procedure change; use contemporaneous rate, inflation, output and market data."
+      ],
+      "outcome": "active",
+      "next_measurement": "Compare monthly Fed funds, Treasury yields, CPI, unemployment, S&P total returns and gold from 1977–1985 using release/vintage-aware series."
     }
   ],
   "verification": {
