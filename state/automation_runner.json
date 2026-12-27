@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-27T13:14:30+00:00",
+  "generated_at": "2026-12-27T18:52:03+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 52104033633,
+          "id": 52113977909,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-27T11:49:18Z",
-          "event": "schedule"
+          "created_at": "2026-12-27T13:14:31Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 52064359875,
+          "id": 52113984641,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-27T05:43:19Z",
+          "created_at": "2026-12-27T13:14:35Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 52069544808,
+          "id": 52119154505,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-27T06:34:08Z",
+          "created_at": "2026-12-27T13:58:20Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 52089140909,
+          "id": 52139289925,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-27T09:37:02Z",
+          "created_at": "2026-12-27T16:41:11Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": "video_shorts_shopify_gumroad projesinde youtube-upload.yml iş akışı başarısız olmuş ve shorts-free-render.yml hiç çalıştırılmamıştır. Ayrıca finance projesinde finans runner iş akışının depoda bulunmadığı not edilmiştir. Diğer otomasyonlar ise sorunsuz bir şekilde başarıyla tamamlanmıştır."
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısız olduğu için, shorts-free-render.yml ise hiç çalıştırılmadığı için sağlıksız görünmektedir. Diğer tüm projelerdeki otomasyonlar sorunsuz bir şekilde tamamlanmıştır."
 }
