@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "source_name": "GitHub changelog feed",
+      "canonical": "https://github.blog/changelog/feed",
+      "category": "github-platform",
+      "purpose": "Keyless primary feed for system research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed and item page fetched and read in full on 2026-10-25 (newest item 2026-10-23-usage-metrics-api-adds-usage-from-tools-like-opencode). Changelog items describe GitHub product changes only; they do not prove this workspace uses the feature.",
+      "discovered_at": "2026-10-25T06:03:22+00:00",
+      "provenance": "verified"
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_b1f73c9e1aa03fbb",
+      "title": "GitHub changelog feed: Secret scanning adds Anthropic and Baseten detectors",
+      "domain": "github-platform",
+      "claim": "GitHub changelog feed fetched 2026-12-27 lists as newest item: \"Secret scanning adds Anthropic and Baseten detectors\" (Sat, 26 Dec 2026 20:43:11 +0000). Intake reviewer opened the primary changelog page on 2026-12-28 (HTTP 200): https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/, titled \"Secret scanning adds Anthropic and Baseten detectors\", dated December 26, 2026. The page says secret scanning now alerts on Anthropic OAuth tokens and client secrets, Baseten API keys, LogicMonitor SCIM tokens, and Stone Pagamentos Transactional PRD API keys, and that when push protection is enabled it now blocks Anthropic OAuth tokens and client secrets by default. Feed re-fetched 2026-12-28 (HTTP 200) still lists this item as newest.",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The system should review and incorporate the new Anthropic and Baseten secret scanning patterns into its security monitoring rules to ensure potential credential leaks are automatically flagged.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-27T12:01:13+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_c47bbcd15b32d194"
+      ],
+      "plan_tags": [
+        "system"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ],
+  "source_refreshes": [
+    {
+      "source_id": "src_c47bbcd15b32d194",
+      "verified_at": "2026-12-28T06:20:00+00:00"
+    }
+  ]
+}
