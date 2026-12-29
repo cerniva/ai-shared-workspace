@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T14:46:28+00:00",
+  "generated_at": "2026-12-29T13:54:20+00:00",
   "provider_available": true,
   "domains": {
     "finance": {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "staged",
-      "path": "intake/promotions/2026-12-28-research-learner-finance.json",
-      "learning_id": "learn_3ec427b9dfba1693",
+      "path": "intake/promotions/2026-12-29-research-learner-finance.json",
+      "learning_id": "learn_256aeef89890e923",
       "source_id": "src_97656cefc7b0673b"
     },
     "video_shopify": {
