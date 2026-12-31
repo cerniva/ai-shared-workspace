@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T17:53:57+00:00",
+  "generated_at": "2026-12-31T23:36:08+00:00",
   "github_api": true,
   "automations": {
     "finance": {
       "workflows": {
         "plan-learnings-check.yml": {
-          "id": 52970317409,
+          "id": 53012144642,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-31T13:08:44Z",
-          "event": "schedule"
+          "created_at": "2026-12-31T17:53:58Z",
+          "event": "workflow_dispatch"
         }
       },
       "dispatched": [
@@ -71,24 +71,24 @@
     "system": {
       "workflows": {
         "worker-orchestration-tests.yml": {
-          "id": 52939236403,
+          "id": 53012154153,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-31T09:24:43Z",
+          "created_at": "2026-12-31T17:54:02Z",
           "event": "workflow_dispatch"
         },
         "handoff-audit.yml": {
-          "id": 52993146609,
+          "id": 53046685631,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-31T15:44:47Z",
+          "created_at": "2026-12-31T22:13:08Z",
           "event": "schedule"
         },
         "desk-notify.yml": {
-          "id": 52993730213,
+          "id": 53042166920,
           "status": "completed",
           "conclusion": "success",
-          "created_at": "2026-12-31T15:48:41Z",
+          "created_at": "2026-12-31T21:36:10Z",
           "event": "schedule"
         }
       },
@@ -98,5 +98,5 @@
       "mode": "dispatch+observe"
     }
   },
-  "model_summary": null
+  "model_summary": "video_shorts_shopify_gumroad projesindeki youtube-upload.yml iş akışı başarısızlıkla sonuçlanmış (failure) ve shorts-free-render.yml hiç çalıştırılmamıştır (never_run). finance, knowledge ve system projelerindeki diğer tüm otomasyonlar başarıyla tamamlanmıştır. Bu nedenle yalnızca video_shorts_shopify_gumroad bünyesindeki bu iki otomasyon sağlıksız görünmektedir."
 }
