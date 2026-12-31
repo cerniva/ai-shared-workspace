@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T02:39:20+00:00",
+  "ts": "2026-12-31T10:49:27+00:00",
   "schema_version": 1,
   "providers": [
     {
@@ -7,7 +7,7 @@
       "env": "GITHUB_TOKEN",
       "status": "error",
       "http": 200,
-      "latency_ms": 122,
+      "latency_ms": 270,
       "reason": "non_json_2xx"
     },
     {
@@ -42,8 +42,8 @@
       "name": "gemini",
       "env": "GEMINI_API_KEY",
       "status": "error",
-      "http": 503,
-      "latency_ms": 1188
+      "http": null,
+      "latency_ms": 20027
     },
     {
       "name": "deepseek",
@@ -57,21 +57,21 @@
       "env": "ANTHROPIC_API_KEY",
       "status": "auth",
       "http": 401,
-      "latency_ms": 91
+      "latency_ms": 146
     },
     {
       "name": "openai",
       "env": "OPENAI_API_KEY",
       "status": "quota",
       "http": 429,
-      "latency_ms": 932
+      "latency_ms": 927
     },
     {
       "name": "grok",
       "env": "XAI_API_KEY",
       "status": "auth",
       "http": 403,
-      "latency_ms": 46
+      "latency_ms": 135
     },
     {
       "name": "local",
