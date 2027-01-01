@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "source_name": "Federal Reserve Board press releases RSS",
+      "canonical": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "category": "finance-news",
+      "purpose": "Keyless primary feed for finance research-learner agent",
+      "evidence_tier": "primary",
+      "access_status": "verified-public",
+      "cost_quota": "free public feed; no API key",
+      "reliability_limits": "Feed gives headline/link only; figures in this learning were read from the linked release page https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm. Survey data is triennial and backward-looking.",
+      "discovered_at": "2026-10-09T22:36:57+00:00",
+      "provenance": "verified",
+      "last_successful_use": "2026-10-10T03:30:00+03:00",
+      "failure_note": null
+    }
+  ],
+  "learnings": [
+    {
+      "learning_id": "learn_7bb57597234be26d",
+      "title": "Federal Reserve Board press releases RSS: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "domain": "finance-news",
+      "claim": "Federal Reserve Board press releases RSS fetched 2026-12-30 lists as newest item: \"Agencies release annual asset-size thresholds under Community Reinvestment Act regulations\" (Tue, 29 Dec 2026 19:00:00 GMT). Intake reviewer opened the primary release on 2027-01-01 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm. The page is dated December 29, 2026, for release at 2:00 p.m. EST, issued by the Federal Reserve Board and the Federal Deposit Insurance Corporation. It says they announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds. The thresholds are adjusted annually based on the average change in the CPI-W; the release cites a 3.49 percent increase in the CPI-W for the period ending in November 2026. A small bank is an institution that, as of December 31 of either of the prior two calendar years, had assets of less than $1.707 billion. An intermediate small bank is an institution with assets of at least $426 million as of December 31 of both of the prior two calendar years and less than $1.707 billion as of December 31 of either of the prior two calendar years. These thresholds are in effect from January 1, 2027 through December 31, 2027. Feed re-fetched 2027-01-01 (HTTP 200): the CRA item is still listed, and the newest item is now \"Minutes of the Federal Open Market Committee, December 8-9, 2026\" (Wed, 30 Dec 2026 19:00:00 GMT).",
+      "evidence_status": "verified",
+      "decision": "REVIEW_ONLY: The finance plan should review the newly released Community Reinvestment Act annual asset-size thresholds to evaluate whether the institution's CRA examination category or reporting requirements are affected, while taking no operational action at this time.",
+      "outcome": "pending",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "learned_at": "2026-12-30T13:05:54+00:00",
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "plan_tags": [
+        "finance"
+      ],
+      "failure_history": [],
+      "fallback_history": []
+    }
+  ],
+  "source_refreshes": [
+    {
+      "source_id": "src_97656cefc7b0673b",
+      "verified_at": "2027-01-01T06:20:00+00:00"
+    }
+  ]
+}
