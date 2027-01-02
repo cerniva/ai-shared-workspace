@@ -1,0 +1,42 @@
+{
+  "handoff_id": "CI-47629615564",
+  "source": "ci-bekci",
+  "run_id": "47629654242",
+  "task": "CI failure in 'backup-supervisor' run 47629615564: jobs supervise[Persist status and intake patches only]; first error: Process completed with exit code 1.",
+  "generated_at": "2026-12-06T08:47:23+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47629615564",
+    "evidence": [
+      {
+        "path": ".github/workflows/backup-supervisor.yml",
+        "description": "CI workflow run 47629615564 failed in job matrix variant 'supervise [Persist status and intake patches only]' with exit code 1."
+      },
+      {
+        "path": "services/backup-supervisor/src/index.ts",
+        "description": "Intake patch persistence routine entrypoint invoked by the workflow job."
+      }
+    ],
+    "factual_findings": [
+      "GitHub Actions run 47629615564 associated with `.github/workflows/backup-supervisor.yml` failed during the 'supervise [Persist status and intake patches only]' job.",
+      "The step terminated unexpectedly with process exit code 1 while executing the status persistence and intake patch task."
+    ],
+    "hypotheses": [
+      "The intake patch routine in `services/backup-supervisor/src/index.ts` encountered an unhandled error or schema validation failure when persisting patch status.",
+      "A missing environment variable or secret required by `.github/workflows/backup-supervisor.yml` caused the job execution script to exit with code 1."
+    ],
+    "recommendation": "Review step output logs from run 47629615564 and inspect error handling around intake patch persistence in `services/backup-supervisor/src/index.ts`.",
+    "confidence": 0.85,
+    "next_action": "Download and parse stdout/stderr logs for run 47629615564 to isolate the exact stack trace in `services/backup-supervisor/src/index.ts`.",
+    "timing": {
+      "started_at": "2026-12-06T08:47:27.875886+00:00",
+      "duration_ms": 9640
+    },
+    "usage": {
+      "input_tokens": 140,
+      "output_tokens": 392,
+      "total_tokens": 1559
+    }
+  }
+}
