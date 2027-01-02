@@ -1756,6 +1756,27 @@
       "title": "1979–1982 Volcker rate shock transmitted into emerging-market sovereign debt crises via floating-rate USD debt"
     },
     {
+      "claim": "Federal Reserve Board press releases RSS fetched 2027-01-01 lists as newest item: \"Minutes of the Federal Open Market Committee, December 8-9, 2026\" (Wed, 30 Dec 2026 19:00:00 GMT). Intake reviewer opened the primary release on 2027-01-02 (HTTP 200): https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm, titled \"Minutes of the Federal Open Market Committee, December 8-9, 2026\", dated December 30, 2026, for release at 2:00 p.m. EST. The release says the Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8-9, 2026, and links the minutes at https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm. Those minutes (HTTP 200, sha256 060ad5252ad53f9ae4029477a7fbab4f63b3607e032fe99880a28a51245e5ec9) say all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent and reaffirmed the policy of maintaining ample reserves; the accompanying statement was approved by a 12-0 vote. Feed https://www.federalreserve.gov/feeds/press_all.xml re-fetched 2027-01-02 (HTTP 200, sha256 ec82b489cc4bc8fe3869da5b250d1466d3a9ac8e95e851fdc8b8e808ba04bf32) still lists this minutes item as newest.",
+      "decision": "REVIEW_ONLY: The finance plan should review the December 8-9, 2026 FOMC minutes headline to evaluate monetary policy trends and macroeconomic context for risk forecasting without executing any immediate financial actions.",
+      "domain": "finance-news",
+      "evidence_status": "verified",
+      "failure_history": [],
+      "fallback_history": [],
+      "learned_at": "2027-01-01T13:54:54+00:00",
+      "learning_id": "learn_8721e992919bc236",
+      "next_measurement": "Reviewer opens the item link and confirms relevance before promotion.",
+      "outcome": "pending",
+      "plan_tags": [
+        "finance"
+      ],
+      "provenance": "verified",
+      "source_ids": [
+        "src_97656cefc7b0673b"
+      ],
+      "supersedes": null,
+      "title": "Federal Reserve Board press releases RSS: Minutes of the Federal Open Market Committee, December 8-9, 2026"
+    },
+    {
       "claim": "GitHub changelog page 2026-11-03-github-desktop-adds-short-lived-authentication-tokens (dated November 2, 2026, Improvement; feed pubDate Tue, 03 Nov 2026 07:55:58 +0000; read 2026-11-04, HTTP 200) states that when signing in to GitHub Desktop 3.6.10 or later, eligible accounts can use short-lived, automatically refreshing authentication tokens, refreshed by Desktop for GitHub API requests and Git operations. Rollout is gradual on github.com including GitHub Enterprise Cloud, not available to everyone yet, and excludes GitHub Enterprise Server. Existing sessions stay signed in after upgrading and existing tokens are not automatically migrated; short-lived tokens are issued during sign-in once the rollout reaches the installation.",
       "decision": "REVIEW_ONLY: affects only humans using GitHub Desktop; bots on the box use MCP/PAT/Actions tokens and are unaffected. No code or operational change without approval.",
       "domain": "github-platform",
@@ -3227,5 +3248,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T06:16:20+00:00"
+  "updated_at": "2027-01-02T06:11:12+00:00"
 }
