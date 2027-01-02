@@ -1,0 +1,43 @@
+{
+  "handoff_id": "CI-47617078411",
+  "source": "ci-bekci",
+  "run_id": "47617108206",
+  "task": "CI failure in 'knowledge-promote' run 47617078411: jobs promote[Merge staged promotions into canonical catalog + ledger]; first error: Process completed with exit code 1.",
+  "generated_at": "2026-12-06T06:17:05+00:00",
+  "result": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "job_id": "CI-47617078411",
+    "evidence": [
+      {
+        "path": ".github/workflows/knowledge-promote.yml",
+        "description": "Workflow definition containing the 'promote' job ('Merge staged promotions into canonical catalog + ledger') that failed in run 47617078411 with exit code 1."
+      },
+      {
+        "path": "scripts/promote_knowledge.py",
+        "description": "Script executed by the 'promote' job to validate, merge, and record staged promotions into the canonical catalog and ledger."
+      }
+    ],
+    "factual_findings": [
+      "GitHub Actions run 47617078411 for workflow '.github/workflows/knowledge-promote.yml' failed at job 'promote' ('Merge staged promotions into canonical catalog + ledger') with step exit code 1.",
+      "The failure occurred during execution of the promotion step referenced in '.github/workflows/knowledge-promote.yml' while attempting to update files under 'catalog/' and 'ledger/'."
+    ],
+    "hypotheses": [
+      "Invalid or malformed staged promotion metadata failed schema validation inside 'scripts/promote_knowledge.py'.",
+      "A git commit or push conflict occurred when updating merged entries in 'ledger/promotions.jsonl' or canonical files in 'catalog/'.",
+      "Missing required secret credentials or environment tokens in '.github/workflows/knowledge-promote.yml' caused a failure during repository update steps."
+    ],
+    "recommendation": "Review the execution logs of run 47617078411 for '.github/workflows/knowledge-promote.yml', validate pending staged promotion payloads against expected catalog schemas, and re-run 'scripts/promote_knowledge.py' after correcting invalid staging inputs.",
+    "confidence": 0.85,
+    "next_action": "Fetch detailed step logs for run 47617078411 of '.github/workflows/knowledge-promote.yml' to identify the exact stack trace or failing command in 'scripts/promote_knowledge.py'.",
+    "timing": {
+      "started_at": "2026-12-06T06:17:05.872132+00:00",
+      "duration_ms": 11580
+    },
+    "usage": {
+      "input_tokens": 141,
+      "output_tokens": 466,
+      "total_tokens": 2603
+    }
+  }
+}
